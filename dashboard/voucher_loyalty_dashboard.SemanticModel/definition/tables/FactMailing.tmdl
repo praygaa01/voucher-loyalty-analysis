@@ -1,0 +1,39 @@
+table FactMailing
+	lineageTag: 6043dfa4-cf37-455f-b587-2f9f0e90e1cb
+
+	column campaign_id
+		dataType: int64
+		isHidden
+		lineageTag: 7bc7795f-ef29-4ee5-a15f-ff082f5a81b2
+		summarizeBy: none
+		sourceColumn: campaign_id
+
+	column household_id
+		dataType: int64
+		isHidden
+		lineageTag: bc321d29-4afa-496f-b0f9-0c5ae421224b
+		summarizeBy: none
+		sourceColumn: household_id
+
+	column redemptions
+		dataType: int64
+		lineageTag: bc3ccaa6-147b-4f80-9ffd-ce2a384435a2
+		summarizeBy: none
+		sourceColumn: redemptions
+
+	column redeemed
+		dataType: int64
+		lineageTag: f6c85b46-125e-4047-a2e1-d3d9349e7ea0
+		summarizeBy: none
+		sourceColumn: redeemed
+
+	partition FactMailing = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_mailing.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"campaign_id", Int64.Type}, {"household_id", Int64.Type}, {"redemptions", Int64.Type}, {"redeemed", Int64.Type}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "v01_textbox",
+  "position": {
+    "x": 16,
+    "y": 8,
+    "z": 100,
+    "width": 892,
+    "height": 76,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Retention and loyalty: do customers come back?",
+                    "textStyle": {
+                      "fontSize": "18pt",
+                      "color": "#1F2937",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "About nine in ten active households return the next month. Households first seen later in the year drop off faster.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#6B7280",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

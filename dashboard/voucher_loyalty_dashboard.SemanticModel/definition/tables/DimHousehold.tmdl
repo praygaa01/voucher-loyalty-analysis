@@ -1,0 +1,82 @@
+table DimHousehold
+	lineageTag: 8fa609d8-c094-4cc1-8185-622e4fc2e7e2
+
+	column household_id
+		dataType: int64
+		isHidden
+		lineageTag: b9ae740d-526a-4f20-8eb6-9b3365c0786e
+		summarizeBy: none
+		sourceColumn: household_id
+
+	column segment
+		dataType: string
+		lineageTag: ec151ba1-dedc-4c67-b4bd-c6406f8b21c2
+		summarizeBy: none
+		sourceColumn: segment
+		sortByColumn: segment_order
+
+	column segment_order
+		dataType: int64
+		isHidden
+		lineageTag: 0b279030-1234-44c2-97f6-f50cf31b44f5
+		summarizeBy: none
+		sourceColumn: segment_order
+
+	column promo_group
+		dataType: string
+		lineageTag: c4313742-55ea-4855-9015-889e50db2f84
+		summarizeBy: none
+		sourceColumn: promo_group
+
+	column r_score
+		dataType: int64
+		lineageTag: 59711875-e837-40c0-8867-acf14126eb60
+		summarizeBy: none
+		sourceColumn: r_score
+
+	column f_score
+		dataType: int64
+		lineageTag: ae84a142-b5e3-4162-9720-94b21e0bca0c
+		summarizeBy: none
+		sourceColumn: f_score
+
+	column m_score
+		dataType: int64
+		lineageTag: b972fbd5-4218-429c-ac61-b332dd10804d
+		summarizeBy: none
+		sourceColumn: m_score
+
+	column recency_days
+		dataType: int64
+		lineageTag: e60115f1-d8b7-4b14-acc8-aee8f54f6376
+		summarizeBy: none
+		sourceColumn: recency_days
+
+	column age
+		dataType: string
+		lineageTag: ce8f2aa8-59b1-4e3b-90d9-7a58f298365c
+		summarizeBy: none
+		sourceColumn: age
+
+	column income
+		dataType: string
+		lineageTag: 92a701d3-44ae-4f8e-aab1-29b57676fd08
+		summarizeBy: none
+		sourceColumn: income
+
+	column household_size
+		dataType: string
+		lineageTag: ba9920c3-f1c7-49d2-b646-98170bfa9c4e
+		summarizeBy: none
+		sourceColumn: household_size
+
+	partition DimHousehold = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_household.csv"), [Delimiter = ",", Columns = 11, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"household_id", Int64.Type}, {"segment", type text}, {"segment_order", Int64.Type}, {"promo_group", type text}, {"r_score", Int64.Type}, {"f_score", Int64.Type}, {"m_score", Int64.Type}, {"recency_days", Int64.Type}, {"age", type text}, {"income", type text}, {"household_size", type text}}, "en-US")
+				in
+				    Typed
+

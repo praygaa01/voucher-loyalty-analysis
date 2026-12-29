@@ -1,0 +1,47 @@
+week,window,group,spend
+-16,Matching,Mailed,29.359
+-15,Matching,Mailed,27.379
+-14,Matching,Mailed,30.204
+-13,Matching,Mailed,30.468
+-12,Matching,Mailed,29.756
+-11,Matching,Mailed,29.576
+-10,Matching,Mailed,31.186
+-9,Matching,Mailed,28.816
+-8,Baseline,Mailed,33.357
+-7,Baseline,Mailed,30.081
+-6,Baseline,Mailed,33.798
+-5,Baseline,Mailed,34.277
+-4,Baseline,Mailed,33.829
+-3,Baseline,Mailed,33.121
+-2,Baseline,Mailed,32.266
+-1,Baseline,Mailed,35.609
+0,Campaign,Mailed,35.024
+1,Campaign,Mailed,33.612
+2,Campaign,Mailed,33.326
+3,Campaign,Mailed,36.269
+4,Campaign,Mailed,35.434
+5,Campaign,Mailed,34.292
+6,Campaign,Mailed,30.746
+-16,Matching,Not mailed,25.814
+-15,Matching,Not mailed,26.965
+-14,Matching,Not mailed,33.763
+-13,Matching,Not mailed,33.455
+-12,Matching,Not mailed,27.748
+-11,Matching,Not mailed,28.676
+-10,Matching,Not mailed,28.479
+-9,Matching,Not mailed,31.821
+-8,Baseline,Not mailed,27.028
+-7,Baseline,Not mailed,24.753
+-6,Baseline,Not mailed,27.084
+-5,Baseline,Not mailed,27.428
+-4,Baseline,Not mailed,26.844
+-3,Baseline,Not mailed,24.791
+-2,Baseline,Not mailed,25.053
+-1,Baseline,Not mailed,28.968
+0,Campaign,Not mailed,28.388
+1,Campaign,Not mailed,26.448
+2,Campaign,Not mailed,25.994
+3,Campaign,Not mailed,29.039
+4,Campaign,Not mailed,26.638
+5,Campaign,Not mailed,25.383
+6,Campaign,Not mailed,24.493

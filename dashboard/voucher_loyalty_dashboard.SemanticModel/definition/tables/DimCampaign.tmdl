@@ -1,0 +1,63 @@
+table DimCampaign
+	lineageTag: 0278f2c0-3626-4b6b-9bb0-8ac687542241
+
+	column campaign_id
+		dataType: int64
+		isHidden
+		lineageTag: e2624ac1-1037-405f-aeee-925fbcd6d16d
+		summarizeBy: none
+		sourceColumn: campaign_id
+
+	column campaign_name
+		dataType: string
+		lineageTag: 84ef2271-7fd7-4d96-8a37-a70f86319e08
+		summarizeBy: none
+		sourceColumn: campaign_name
+		sortByColumn: campaign_id
+
+	column campaign_type
+		dataType: string
+		lineageTag: 4b5ad507-a31a-40d4-8c31-6c4afd8ca786
+		summarizeBy: none
+		sourceColumn: campaign_type
+
+	column start_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 30ea8d99-5ee8-43e5-b77f-b0ac1c68bcf1
+		summarizeBy: none
+		sourceColumn: start_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column end_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 19c0a00d-8eff-4f0d-b505-0dc2cb4ecd4f
+		summarizeBy: none
+		sourceColumn: end_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column duration_days
+		dataType: int64
+		lineageTag: fe120c1d-ea2d-43f3-acc9-c53ebe3866b7
+		summarizeBy: none
+		sourceColumn: duration_days
+
+	column fully_observed
+		dataType: string
+		lineageTag: 25c4f858-f4da-4635-b74f-80cbe262347f
+		summarizeBy: none
+		sourceColumn: fully_observed
+
+	partition DimCampaign = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_campaign.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"campaign_id", Int64.Type}, {"campaign_name", type text}, {"campaign_type", type text}, {"start_date", type date}, {"end_date", type date}, {"duration_days", Int64.Type}, {"fully_observed", type text}}, "en-US")
+				in
+				    Typed
+

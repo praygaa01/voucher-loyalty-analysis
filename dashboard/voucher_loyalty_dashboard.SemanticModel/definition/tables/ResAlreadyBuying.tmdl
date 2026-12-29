@@ -1,0 +1,31 @@
+table ResAlreadyBuying
+	lineageTag: 90964ef8-3610-40e9-9508-7d29a4d3e602
+
+	column coupon_scope
+		dataType: string
+		lineageTag: b3deadf6-ab9d-464d-bbd7-539534f3fcc4
+		summarizeBy: none
+		sourceColumn: coupon_scope
+
+	column buyer_status
+		dataType: string
+		lineageTag: 6c122bae-6e38-4706-a006-ea8b39f3d680
+		summarizeBy: none
+		sourceColumn: buyer_status
+
+	column redemption_share
+		dataType: double
+		lineageTag: c22790bc-8106-483d-9b6a-0698a4b3cd11
+		summarizeBy: none
+		sourceColumn: redemption_share
+
+	partition ResAlreadyBuying = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "res_already_buying.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"coupon_scope", type text}, {"buyer_status", type text}, {"redemption_share", type number}}, "en-US")
+				in
+				    Typed
+

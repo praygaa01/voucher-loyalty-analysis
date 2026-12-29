@@ -1,0 +1,2470 @@
+household_id,segment,segment_order,promo_group,r_score,f_score,m_score,recency_days,age,income,household_size
+1,Loyal Customers,2,"Mailed, redeemed",5,3,4,1,65+,35-49K,2
+2,Lost Customers,7,"Mailed, never redeemed",1,2,3,28,Unknown,Unknown,Unknown
+3,Hibernating,6,"Mailed, never redeemed",2,2,3,10,Unknown,Unknown,Unknown
+4,Hibernating,6,"Mailed, never redeemed",2,2,2,23,Unknown,Unknown,Unknown
+5,Lost Customers,7,Not mailed,1,2,1,61,Unknown,Unknown,Unknown
+6,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+7,Loyal Customers,2,"Mailed, never redeemed",3,2,4,6,45-54,50-74K,2
+8,Loyal Customers,2,"Mailed, redeemed",3,4,5,4,25-34,25-34K,3
+9,Potential Loyalists,3,Not mailed,3,1,2,4,Unknown,Unknown,Unknown
+10,Lost Customers,7,Not mailed,1,1,1,153,Unknown,Unknown,Unknown
+11,Lost Customers,7,Not mailed,1,1,1,238,Unknown,Unknown,Unknown
+12,Lost Customers,7,Not mailed,1,1,1,146,Unknown,Unknown,Unknown
+13,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,75-99K,4
+14,Champions,1,"Mailed, redeemed",5,4,4,1,Unknown,Unknown,Unknown
+15,Potential Loyalists,3,Not mailed,3,3,2,6,Unknown,Unknown,Unknown
+16,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,2,45-54,50-74K,1
+17,At Risk,5,"Mailed, never redeemed",2,3,4,10,65+,Under 15K,2
+18,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,100-124K,2
+19,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,15-24K,1
+20,Champions,1,"Mailed, never redeemed",4,5,5,2,25-34,75-99K,2
+21,Lost Customers,7,Not mailed,1,2,2,46,Unknown,Unknown,Unknown
+22,Champions,1,"Mailed, redeemed",5,4,5,1,45-54,75-99K,2
+23,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,Unknown,Unknown,Unknown
+24,Potential Loyalists,3,Not mailed,4,2,1,2,Unknown,Unknown,Unknown
+25,Loyal Customers,2,"Mailed, never redeemed",4,3,4,2,35-44,50-74K,1
+26,Loyal Customers,2,"Mailed, never redeemed",3,3,3,9,Unknown,Unknown,Unknown
+27,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,25-34K,1
+28,Loyal Customers,2,"Mailed, never redeemed",3,4,3,9,Unknown,Unknown,Unknown
+29,Potential Loyalists,3,"Mailed, redeemed",5,3,2,1,Unknown,Unknown,Unknown
+30,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+31,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,35-44,35-49K,2
+32,Loyal Customers,2,"Mailed, never redeemed",3,3,3,4,Unknown,Unknown,Unknown
+33,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+34,Hibernating,6,Not mailed,2,1,1,23,Unknown,Unknown,Unknown
+35,Hibernating,6,Not mailed,2,3,2,13,Unknown,Unknown,Unknown
+36,Champions,1,"Mailed, never redeemed",4,5,4,2,Unknown,Unknown,Unknown
+37,Loyal Customers,2,"Mailed, never redeemed",3,3,4,4,Unknown,Unknown,Unknown
+38,Lost Customers,7,"Mailed, never redeemed",1,1,1,99,Unknown,Unknown,Unknown
+39,Loyal Customers,2,"Mailed, never redeemed",3,2,4,6,35-44,125-149K,2
+40,Champions,1,"Mailed, redeemed",4,5,5,3,45-54,Under 15K,2
+41,Loyal Customers,2,"Mailed, never redeemed",3,3,4,5,Unknown,Unknown,Unknown
+42,Loyal Customers,2,"Mailed, never redeemed",3,3,3,4,65+,50-74K,1
+43,Loyal Customers,2,"Mailed, never redeemed",3,4,2,8,35-44,15-24K,5+
+44,Hibernating,6,Not mailed,2,2,2,22,Unknown,Unknown,Unknown
+45,Lost Customers,7,"Mailed, never redeemed",1,2,1,63,Unknown,Unknown,Unknown
+46,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,150-174K,5+
+47,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,Unknown,Unknown,Unknown
+48,Hibernating,6,"Mailed, never redeemed",2,3,2,11,19-24,35-49K,2
+49,Champions,1,"Mailed, never redeemed",4,4,5,2,35-44,35-49K,2
+50,Lost Customers,7,Not mailed,1,1,1,72,Unknown,Unknown,Unknown
+51,At Risk,5,"Mailed, never redeemed",2,3,4,22,Unknown,Unknown,Unknown
+52,Champions,1,"Mailed, never redeemed",4,4,5,2,45-54,50-74K,2
+53,At Risk,5,Not mailed,2,3,3,18,Unknown,Unknown,Unknown
+54,Lost Customers,7,Not mailed,1,1,1,155,Unknown,Unknown,Unknown
+55,Loyal Customers,2,"Mailed, never redeemed",4,4,2,3,65+,35-49K,2
+56,Champions,1,"Mailed, redeemed",4,5,5,3,55-64,100-124K,4
+57,Loyal Customers,2,"Mailed, never redeemed",3,5,4,4,45-54,35-49K,2
+58,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,150-174K,4
+59,Potential Loyalists,3,Not mailed,3,2,3,5,Unknown,Unknown,Unknown
+60,New Customers,4,Not mailed,4,1,1,3,Unknown,Unknown,Unknown
+61,Lost Customers,7,Not mailed,1,1,1,175,Unknown,Unknown,Unknown
+62,Hibernating,6,Not mailed,2,2,1,16,Unknown,Unknown,Unknown
+63,Lost Customers,7,Not mailed,1,1,1,35,Unknown,Unknown,Unknown
+64,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+65,Loyal Customers,2,"Mailed, never redeemed",3,4,3,6,Unknown,Unknown,Unknown
+66,Lost Customers,7,Not mailed,1,1,1,40,Unknown,Unknown,Unknown
+67,Champions,1,"Mailed, redeemed",4,5,5,3,45-54,Under 15K,5+
+68,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+69,Loyal Customers,2,"Mailed, never redeemed",3,5,5,5,Unknown,Unknown,Unknown
+70,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+71,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,35-44,25-34K,2
+72,Loyal Customers,2,"Mailed, never redeemed",3,3,5,9,Unknown,Unknown,Unknown
+73,Champions,1,"Mailed, never redeemed",4,5,4,2,Unknown,Unknown,Unknown
+74,Loyal Customers,2,"Mailed, never redeemed",3,4,3,4,65+,15-24K,2
+75,Hibernating,6,Not mailed,2,3,2,10,Unknown,Unknown,Unknown
+76,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+77,Loyal Customers,2,"Mailed, redeemed",3,3,4,8,35-44,100-124K,5+
+78,Champions,1,"Mailed, never redeemed",4,5,4,2,55-64,25-34K,1
+79,Loyal Customers,2,"Mailed, redeemed",3,5,4,8,Unknown,Unknown,Unknown
+80,Champions,1,"Mailed, redeemed",5,4,4,1,45-54,50-74K,2
+81,At Risk,5,"Mailed, never redeemed",2,4,3,18,Unknown,Unknown,Unknown
+82,Potential Loyalists,3,Not mailed,4,2,1,2,Unknown,Unknown,Unknown
+83,Loyal Customers,2,"Mailed, never redeemed",3,4,2,5,Unknown,Unknown,Unknown
+84,Potential Loyalists,3,Not mailed,3,3,2,8,Unknown,Unknown,Unknown
+85,Champions,1,"Mailed, never redeemed",4,5,4,2,25-34,35-49K,1
+86,At Risk,5,"Mailed, never redeemed",2,2,4,15,65+,35-49K,1
+87,Potential Loyalists,3,Not mailed,3,2,2,9,Unknown,Unknown,Unknown
+88,Loyal Customers,2,"Mailed, redeemed",3,5,5,5,Unknown,Unknown,Unknown
+89,Hibernating,6,Not mailed,2,1,1,12,Unknown,Unknown,Unknown
+90,Lost Customers,7,Not mailed,1,1,1,67,Unknown,Unknown,Unknown
+91,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+92,At Risk,5,"Mailed, never redeemed",2,3,3,13,Unknown,Unknown,Unknown
+93,At Risk,5,"Mailed, redeemed",1,3,4,99,Unknown,Unknown,Unknown
+94,Hibernating,6,Not mailed,2,2,1,10,Unknown,Unknown,Unknown
+95,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+96,Lost Customers,7,"Mailed, never redeemed",1,1,1,245,Unknown,Unknown,Unknown
+97,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,75-99K,1
+98,Champions,1,"Mailed, never redeemed",4,5,4,3,35-44,35-49K,2
+99,Loyal Customers,2,"Mailed, redeemed",3,5,5,5,Unknown,Unknown,Unknown
+100,Lost Customers,7,Not mailed,1,2,3,33,Unknown,Unknown,Unknown
+101,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,Under 15K,4
+103,Hibernating,6,"Mailed, never redeemed",2,1,1,16,Unknown,Unknown,Unknown
+104,Champions,1,"Mailed, redeemed",5,4,5,1,35-44,35-49K,5+
+105,Loyal Customers,2,"Mailed, redeemed",3,4,4,4,25-34,Under 15K,3
+106,Loyal Customers,2,Not mailed,5,3,3,1,Unknown,Unknown,Unknown
+107,Lost Customers,7,Not mailed,1,1,1,39,Unknown,Unknown,Unknown
+108,Loyal Customers,2,"Mailed, never redeemed",3,3,3,5,Unknown,Unknown,Unknown
+109,At Risk,5,"Mailed, never redeemed",2,4,4,19,25-34,15-24K,2
+110,At Risk,5,"Mailed, never redeemed",2,4,4,15,25-34,35-49K,1
+111,Potential Loyalists,3,"Mailed, never redeemed",5,2,2,1,Unknown,Unknown,Unknown
+112,Loyal Customers,2,"Mailed, never redeemed",3,3,3,8,Unknown,Unknown,Unknown
+113,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,125-149K,4
+114,At Risk,5,"Mailed, never redeemed",2,3,3,14,25-34,35-49K,2
+115,Champions,1,"Mailed, redeemed",4,5,5,2,Unknown,Unknown,Unknown
+116,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,2,Unknown,Unknown,Unknown
+117,Loyal Customers,2,"Mailed, redeemed",4,3,3,2,65+,35-49K,2
+118,Loyal Customers,2,"Mailed, never redeemed",3,3,4,6,45-54,35-49K,1
+119,Loyal Customers,2,"Mailed, never redeemed",4,3,4,2,45-54,125-149K,1
+120,Lost Customers,7,Not mailed,1,1,1,172,Unknown,Unknown,Unknown
+121,At Risk,5,"Mailed, never redeemed",2,4,3,11,45-54,25-34K,3
+122,Hibernating,6,"Mailed, never redeemed",2,3,2,19,Unknown,Unknown,Unknown
+123,Champions,1,"Mailed, never redeemed",4,4,4,3,45-54,35-49K,2
+124,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+125,Champions,1,"Mailed, redeemed",4,5,5,3,Unknown,Unknown,Unknown
+126,Lost Customers,7,Not mailed,1,1,1,30,Unknown,Unknown,Unknown
+127,Champions,1,"Mailed, redeemed",4,5,5,2,45-54,25-34K,1
+128,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+129,Hibernating,6,Not mailed,2,2,2,21,Unknown,Unknown,Unknown
+130,Lost Customers,7,Not mailed,1,1,1,312,Unknown,Unknown,Unknown
+131,Champions,1,"Mailed, never redeemed",4,5,4,2,45-54,50-74K,2
+132,At Risk,5,"Mailed, never redeemed",2,4,3,12,Unknown,Unknown,Unknown
+133,At Risk,5,"Mailed, never redeemed",2,3,4,10,45-54,Under 15K,2
+134,At Risk,5,"Mailed, never redeemed",2,3,4,24,55-64,25-34K,2
+135,Potential Loyalists,3,Not mailed,4,3,1,3,Unknown,Unknown,Unknown
+136,At Risk,5,"Mailed, never redeemed",1,3,4,31,45-54,50-74K,1
+137,Hibernating,6,"Mailed, never redeemed",2,2,1,24,Unknown,Unknown,Unknown
+138,At Risk,5,"Mailed, never redeemed",2,3,4,10,Unknown,Unknown,Unknown
+139,Loyal Customers,2,"Mailed, redeemed",3,4,4,9,35-44,75-99K,1
+140,Lost Customers,7,"Mailed, never redeemed",1,3,2,26,Unknown,Unknown,Unknown
+141,Lost Customers,7,Not mailed,1,2,1,65,Unknown,Unknown,Unknown
+142,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,Unknown,Unknown,Unknown
+143,At Risk,5,"Mailed, redeemed",2,5,5,13,Unknown,Unknown,Unknown
+144,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+145,Lost Customers,7,"Mailed, never redeemed",1,2,2,33,Unknown,Unknown,Unknown
+146,Lost Customers,7,Not mailed,1,2,2,44,Unknown,Unknown,Unknown
+147,Hibernating,6,Not mailed,2,1,2,10,Unknown,Unknown,Unknown
+148,Hibernating,6,Not mailed,2,2,2,12,Unknown,Unknown,Unknown
+149,Champions,1,"Mailed, never redeemed",4,5,5,2,45-54,35-49K,2
+150,Lost Customers,7,Not mailed,1,1,1,42,Unknown,Unknown,Unknown
+151,Hibernating,6,"Mailed, never redeemed",2,1,2,13,Unknown,Unknown,Unknown
+152,Hibernating,6,Not mailed,2,2,2,11,Unknown,Unknown,Unknown
+153,At Risk,5,Not mailed,2,3,3,20,Unknown,Unknown,Unknown
+154,Hibernating,6,Not mailed,2,1,1,13,Unknown,Unknown,Unknown
+155,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,2,35-44,50-74K,3
+156,Champions,1,"Mailed, redeemed",5,5,4,1,Unknown,Unknown,Unknown
+157,At Risk,5,"Mailed, never redeemed",1,4,3,27,19-24,15-24K,2
+158,Loyal Customers,2,"Mailed, redeemed",3,5,3,4,45-54,50-74K,1
+159,Loyal Customers,2,Not mailed,3,3,3,8,45-54,Under 15K,2
+160,Potential Loyalists,3,"Mailed, never redeemed",4,2,2,2,Unknown,Unknown,Unknown
+161,Champions,1,"Mailed, never redeemed",5,5,5,1,19-24,75-99K,3
+162,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,Unknown,Unknown,Unknown
+163,Lost Customers,7,Not mailed,1,1,1,74,Unknown,Unknown,Unknown
+164,Champions,1,"Mailed, redeemed",5,4,4,1,45-54,35-49K,2
+165,Champions,1,"Mailed, redeemed",5,5,3,1,55-64,35-49K,2
+166,Champions,1,"Mailed, never redeemed",5,4,4,1,25-34,50-74K,3
+167,Lost Customers,7,Not mailed,1,1,2,43,Unknown,Unknown,Unknown
+168,Lost Customers,7,Not mailed,1,2,1,57,Unknown,Unknown,Unknown
+169,Lost Customers,7,Not mailed,1,1,1,43,Unknown,Unknown,Unknown
+170,Lost Customers,7,Not mailed,1,2,3,33,25-34,100-124K,4
+171,Hibernating,6,Not mailed,2,2,2,11,Unknown,Unknown,Unknown
+172,Loyal Customers,2,Not mailed,3,5,3,5,Unknown,Unknown,Unknown
+173,Lost Customers,7,Not mailed,1,1,1,256,Unknown,Unknown,Unknown
+174,Lost Customers,7,Not mailed,1,1,2,166,Unknown,Unknown,Unknown
+175,At Risk,5,Not mailed,2,3,3,24,Unknown,Unknown,Unknown
+176,Lost Customers,7,Not mailed,1,1,2,39,Unknown,Unknown,Unknown
+177,At Risk,5,Not mailed,2,3,3,11,Unknown,Unknown,Unknown
+178,Loyal Customers,2,Not mailed,5,4,3,1,25-34,25-34K,5+
+179,Lost Customers,7,"Mailed, never redeemed",1,2,1,128,Unknown,Unknown,Unknown
+180,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+181,Lost Customers,7,"Mailed, never redeemed",1,1,2,58,Unknown,Unknown,Unknown
+182,Hibernating,6,Not mailed,2,2,2,25,Unknown,Unknown,Unknown
+183,Loyal Customers,2,"Mailed, never redeemed",5,4,2,1,Unknown,Unknown,Unknown
+184,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,25-34K,1
+185,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+186,Lost Customers,7,Not mailed,1,1,1,261,Unknown,Unknown,Unknown
+187,Hibernating,6,"Mailed, never redeemed",2,2,1,20,Unknown,Unknown,Unknown
+188,Lost Customers,7,"Mailed, never redeemed",1,2,3,29,Unknown,Unknown,Unknown
+189,Hibernating,6,Not mailed,2,2,2,10,Unknown,Unknown,Unknown
+190,Lost Customers,7,Not mailed,1,1,2,55,Unknown,Unknown,Unknown
+191,Hibernating,6,Not mailed,2,2,1,12,Unknown,Unknown,Unknown
+192,At Risk,5,"Mailed, redeemed",2,3,4,10,45-54,35-49K,2
+193,Loyal Customers,2,"Mailed, never redeemed",3,4,4,6,45-54,75-99K,2
+194,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,4,Unknown,Unknown,Unknown
+195,At Risk,5,"Mailed, never redeemed",1,3,4,26,Unknown,Unknown,Unknown
+196,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+197,At Risk,5,Not mailed,2,3,3,16,Unknown,Unknown,Unknown
+198,Champions,1,"Mailed, never redeemed",4,5,5,2,35-44,Under 15K,3
+199,Hibernating,6,Not mailed,2,2,1,23,Unknown,Unknown,Unknown
+200,At Risk,5,"Mailed, never redeemed",2,4,2,11,Unknown,Unknown,Unknown
+201,Loyal Customers,2,Not mailed,4,3,3,2,45-54,15-24K,5+
+202,Lost Customers,7,Not mailed,1,1,1,49,Unknown,Unknown,Unknown
+203,Lost Customers,7,Not mailed,1,2,2,28,Unknown,Unknown,Unknown
+204,Hibernating,6,Not mailed,2,2,1,12,Unknown,Unknown,Unknown
+205,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+207,Hibernating,6,Not mailed,2,1,2,12,Unknown,Unknown,Unknown
+208,Champions,1,"Mailed, redeemed",4,4,4,3,45-54,50-74K,2
+209,Loyal Customers,2,"Mailed, never redeemed",3,5,5,4,45-54,25-34K,3
+210,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+211,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,65+,35-49K,2
+212,Loyal Customers,2,"Mailed, never redeemed",3,4,4,5,35-44,Under 15K,1
+213,Lost Customers,7,Not mailed,1,1,1,128,Unknown,Unknown,Unknown
+214,Loyal Customers,2,"Mailed, redeemed",5,3,4,1,55-64,Under 15K,2
+215,Loyal Customers,2,"Mailed, redeemed",4,4,3,3,Unknown,Unknown,Unknown
+216,Loyal Customers,2,"Mailed, never redeemed",3,4,4,6,35-44,50-74K,1
+217,Loyal Customers,2,"Mailed, never redeemed",3,3,3,5,Unknown,Unknown,Unknown
+218,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,15-24K,2
+219,Champions,1,"Mailed, never redeemed",4,5,5,2,55-64,150-174K,2
+220,At Risk,5,"Mailed, never redeemed",2,3,3,14,45-54,35-49K,2
+221,Loyal Customers,2,"Mailed, never redeemed",4,3,4,3,65+,15-24K,1
+222,Loyal Customers,2,"Mailed, redeemed",3,3,4,4,35-44,35-49K,2
+223,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+224,Loyal Customers,2,Not mailed,3,3,3,5,Unknown,Unknown,Unknown
+225,Hibernating,6,Not mailed,2,2,1,20,Unknown,Unknown,Unknown
+226,Hibernating,6,"Mailed, never redeemed",2,1,1,14,Unknown,Unknown,Unknown
+227,Loyal Customers,2,"Mailed, never redeemed",5,4,2,1,Unknown,Unknown,Unknown
+228,At Risk,5,"Mailed, never redeemed",2,3,4,15,Unknown,Unknown,Unknown
+229,Lost Customers,7,Not mailed,1,2,2,45,Unknown,Unknown,Unknown
+230,Champions,1,"Mailed, never redeemed",4,5,4,2,25-34,25-34K,1
+231,Lost Customers,7,Not mailed,1,1,1,197,Unknown,Unknown,Unknown
+232,Loyal Customers,2,"Mailed, redeemed",3,5,5,5,35-44,35-49K,2
+233,Potential Loyalists,3,Not mailed,3,1,1,4,Unknown,Unknown,Unknown
+234,Lost Customers,7,Not mailed,1,1,1,113,Unknown,Unknown,Unknown
+235,Champions,1,"Mailed, never redeemed",4,4,5,2,35-44,250K+,5+
+236,Potential Loyalists,3,"Mailed, never redeemed",4,1,2,2,Unknown,Unknown,Unknown
+237,Lost Customers,7,Not mailed,1,1,1,183,Unknown,Unknown,Unknown
+238,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+239,Loyal Customers,2,"Mailed, redeemed",3,5,4,4,45-54,50-74K,1
+240,Lost Customers,7,Not mailed,1,1,1,216,Unknown,Unknown,Unknown
+241,Lost Customers,7,Not mailed,1,1,1,46,Unknown,Unknown,Unknown
+242,Loyal Customers,2,"Mailed, never redeemed",4,3,4,3,45-54,75-99K,5+
+243,Loyal Customers,2,"Mailed, redeemed",3,5,5,5,65+,50-74K,2
+244,Potential Loyalists,3,Not mailed,3,2,3,8,Unknown,Unknown,Unknown
+245,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,3,Unknown,Unknown,Unknown
+246,Potential Loyalists,3,"Mailed, never redeemed",4,2,2,3,Unknown,Unknown,Unknown
+247,Loyal Customers,2,Not mailed,3,3,3,9,Unknown,Unknown,Unknown
+248,Loyal Customers,2,"Mailed, never redeemed",3,3,4,5,35-44,125-149K,4
+249,Loyal Customers,2,"Mailed, redeemed",3,4,4,8,35-44,Under 15K,3
+250,Loyal Customers,2,Not mailed,3,4,5,4,45-54,75-99K,4
+251,Loyal Customers,2,"Mailed, redeemed",3,3,3,5,Unknown,Unknown,Unknown
+252,Lost Customers,7,Not mailed,1,1,1,201,Unknown,Unknown,Unknown
+253,Loyal Customers,2,"Mailed, never redeemed",3,5,5,8,45-54,Under 15K,1
+254,Potential Loyalists,3,Not mailed,3,2,1,5,Unknown,Unknown,Unknown
+255,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+256,At Risk,5,"Mailed, redeemed",2,3,5,12,25-34,50-74K,2
+257,Loyal Customers,2,"Mailed, never redeemed",3,4,4,6,25-34,25-34K,3
+258,Loyal Customers,2,"Mailed, never redeemed",3,5,3,5,Unknown,Unknown,Unknown
+259,Hibernating,6,Not mailed,2,3,2,11,Unknown,Unknown,Unknown
+260,Hibernating,6,Not mailed,2,1,1,14,Unknown,Unknown,Unknown
+261,Lost Customers,7,"Mailed, never redeemed",1,2,2,114,Unknown,Unknown,Unknown
+262,Champions,1,"Mailed, redeemed",5,4,4,1,Unknown,Unknown,Unknown
+263,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,35-49K,2
+264,At Risk,5,"Mailed, never redeemed",2,3,3,22,45-54,75-99K,2
+265,Lost Customers,7,"Mailed, never redeemed",1,2,3,44,Unknown,Unknown,Unknown
+266,Hibernating,6,"Mailed, never redeemed",2,2,3,17,Unknown,Unknown,Unknown
+267,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+268,Hibernating,6,Not mailed,2,2,2,16,Unknown,Unknown,Unknown
+269,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+270,Lost Customers,7,Not mailed,1,2,2,34,Unknown,Unknown,Unknown
+271,Potential Loyalists,3,"Mailed, never redeemed",3,2,1,9,Unknown,Unknown,Unknown
+272,Lost Customers,7,Not mailed,1,1,1,193,Unknown,Unknown,Unknown
+273,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+274,Hibernating,6,Not mailed,2,1,1,20,Unknown,Unknown,Unknown
+275,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+276,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,35-49K,1
+277,Potential Loyalists,3,Not mailed,3,1,2,9,Unknown,Unknown,Unknown
+278,At Risk,5,"Mailed, never redeemed",2,3,3,22,Unknown,Unknown,Unknown
+279,Loyal Customers,2,"Mailed, redeemed",3,3,3,5,Unknown,Unknown,Unknown
+280,At Risk,5,"Mailed, never redeemed",2,4,3,10,Unknown,Unknown,Unknown
+281,Hibernating,6,"Mailed, never redeemed",2,3,2,14,35-44,50-74K,1
+282,Champions,1,"Mailed, redeemed",4,4,4,2,45-54,35-49K,1
+283,Champions,1,"Mailed, redeemed",4,3,5,2,25-34,50-74K,2
+284,Lost Customers,7,Not mailed,1,1,1,215,Unknown,Unknown,Unknown
+285,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+286,Hibernating,6,"Mailed, never redeemed",2,2,2,11,Unknown,Unknown,Unknown
+287,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+288,At Risk,5,"Mailed, never redeemed",2,3,3,13,Unknown,Unknown,Unknown
+289,Champions,1,"Mailed, never redeemed",4,5,5,2,45-54,100-124K,1
+290,Champions,1,"Mailed, never redeemed",5,5,5,1,25-34,35-49K,2
+291,At Risk,5,"Mailed, never redeemed",2,3,4,10,Unknown,Unknown,Unknown
+292,Hibernating,6,Not mailed,2,2,1,11,Unknown,Unknown,Unknown
+293,At Risk,5,"Mailed, never redeemed",2,4,4,12,Unknown,Unknown,Unknown
+294,Champions,1,"Mailed, redeemed",5,5,4,1,25-34,50-74K,4
+295,Lost Customers,7,Not mailed,1,1,1,204,Unknown,Unknown,Unknown
+296,Hibernating,6,Not mailed,2,1,1,21,Unknown,Unknown,Unknown
+297,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+298,Lost Customers,7,Not mailed,1,1,1,358,Unknown,Unknown,Unknown
+299,Lost Customers,7,Not mailed,1,1,1,109,Unknown,Unknown,Unknown
+300,Loyal Customers,2,"Mailed, never redeemed",4,3,4,3,55-64,Under 15K,2
+301,Champions,1,"Mailed, never redeemed",4,3,5,2,35-44,35-49K,4
+302,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,45-54,35-49K,3
+303,Loyal Customers,2,"Mailed, never redeemed",3,5,5,5,Unknown,Unknown,Unknown
+304,Champions,1,"Mailed, never redeemed",5,5,5,1,25-34,50-74K,2
+305,Champions,1,"Mailed, redeemed",4,4,4,3,Unknown,Unknown,Unknown
+306,Champions,1,"Mailed, redeemed",4,5,5,2,19-24,35-49K,4
+307,Champions,1,"Mailed, redeemed",4,5,3,3,Unknown,Unknown,Unknown
+308,Loyal Customers,2,"Mailed, never redeemed",3,4,3,4,Unknown,Unknown,Unknown
+309,Lost Customers,7,Not mailed,1,1,3,26,25-34,75-99K,2
+310,Lost Customers,7,Not mailed,1,1,1,99,Unknown,Unknown,Unknown
+311,Hibernating,6,Not mailed,2,2,2,22,Unknown,Unknown,Unknown
+312,Lost Customers,7,"Mailed, never redeemed",1,2,3,46,Unknown,Unknown,Unknown
+314,Loyal Customers,2,"Mailed, never redeemed",3,2,4,6,45-54,75-99K,3
+315,Hibernating,6,Not mailed,2,1,1,23,Unknown,Unknown,Unknown
+316,Potential Loyalists,3,Not mailed,4,2,2,3,Unknown,Unknown,Unknown
+317,Loyal Customers,2,"Mailed, never redeemed",3,2,5,8,45-54,75-99K,2
+318,Lost Customers,7,"Mailed, redeemed",1,3,2,28,Unknown,Unknown,Unknown
+319,At Risk,5,"Mailed, never redeemed",2,4,4,11,45-54,35-49K,4
+320,Potential Loyalists,3,Not mailed,4,1,1,2,Unknown,Unknown,Unknown
+321,Loyal Customers,2,"Mailed, redeemed",3,4,5,9,45-54,100-124K,2
+322,Lost Customers,7,"Mailed, never redeemed",1,2,3,34,Unknown,Unknown,Unknown
+323,Lost Customers,7,Not mailed,1,1,1,95,Unknown,Unknown,Unknown
+324,Champions,1,"Mailed, never redeemed",5,4,5,1,45-54,50-74K,1
+325,Loyal Customers,2,Not mailed,4,3,3,2,35-44,75-99K,4
+326,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+327,Lost Customers,7,Not mailed,1,1,1,236,Unknown,Unknown,Unknown
+328,Champions,1,"Mailed, never redeemed",4,5,5,3,Unknown,Unknown,Unknown
+329,Loyal Customers,2,"Mailed, never redeemed",3,4,4,5,25-34,75-99K,1
+330,At Risk,5,"Mailed, never redeemed",1,5,3,27,Unknown,Unknown,Unknown
+331,At Risk,5,"Mailed, never redeemed",1,3,3,41,Unknown,Unknown,Unknown
+332,Champions,1,"Mailed, never redeemed",4,4,5,3,35-44,125-149K,5+
+333,Lost Customers,7,"Mailed, never redeemed",1,2,2,71,Unknown,Unknown,Unknown
+334,Champions,1,"Mailed, redeemed",4,5,4,3,45-54,Under 15K,2
+335,Loyal Customers,2,"Mailed, never redeemed",3,4,4,4,Unknown,Unknown,Unknown
+336,At Risk,5,"Mailed, never redeemed",1,4,4,29,Unknown,Unknown,Unknown
+337,Lost Customers,7,"Mailed, never redeemed",1,3,2,33,Unknown,Unknown,Unknown
+338,Champions,1,"Mailed, never redeemed",5,5,3,1,Unknown,Unknown,Unknown
+339,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+340,Hibernating,6,Not mailed,2,1,2,23,Unknown,Unknown,Unknown
+341,Hibernating,6,Not mailed,2,1,1,13,Unknown,Unknown,Unknown
+342,Hibernating,6,"Mailed, never redeemed",2,2,3,11,Unknown,Unknown,Unknown
+343,Potential Loyalists,3,"Mailed, never redeemed",5,2,2,1,Unknown,Unknown,Unknown
+344,Hibernating,6,Not mailed,2,1,2,21,Unknown,Unknown,Unknown
+345,Loyal Customers,2,"Mailed, redeemed",3,5,5,5,Unknown,Unknown,Unknown
+346,Champions,1,"Mailed, redeemed",4,4,5,3,65+,50-74K,2
+347,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+348,Champions,1,"Mailed, never redeemed",4,5,4,2,Unknown,Unknown,Unknown
+349,Potential Loyalists,3,Not mailed,3,1,2,9,Unknown,Unknown,Unknown
+350,Loyal Customers,2,"Mailed, never redeemed",3,3,3,8,45-54,50-74K,4
+351,Champions,1,"Mailed, redeemed",4,5,5,2,45-54,50-74K,1
+352,New Customers,4,Not mailed,2,1,1,18,Unknown,Unknown,Unknown
+353,Loyal Customers,2,"Mailed, redeemed",3,4,4,6,45-54,150-174K,2
+354,Champions,1,"Mailed, redeemed",5,4,5,1,25-34,35-49K,5+
+355,Lost Customers,7,Not mailed,1,1,1,279,Unknown,Unknown,Unknown
+356,Champions,1,"Mailed, never redeemed",5,5,3,1,Unknown,Unknown,Unknown
+357,Potential Loyalists,3,Not mailed,4,1,3,2,Unknown,Unknown,Unknown
+358,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,50-74K,2
+360,Lost Customers,7,Not mailed,1,2,1,42,Unknown,Unknown,Unknown
+361,Loyal Customers,2,"Mailed, redeemed",3,5,5,4,45-54,50-74K,1
+362,Loyal Customers,2,"Mailed, redeemed",3,3,3,5,65+,50-74K,1
+363,Lost Customers,7,Not mailed,1,1,1,69,Unknown,Unknown,Unknown
+364,Loyal Customers,2,"Mailed, never redeemed",3,3,3,9,Unknown,Unknown,Unknown
+365,Loyal Customers,2,"Mailed, never redeemed",3,4,5,9,Unknown,Unknown,Unknown
+366,Lost Customers,7,Not mailed,1,2,1,30,Unknown,Unknown,Unknown
+367,Champions,1,"Mailed, redeemed",4,4,5,3,55-64,50-74K,2
+368,Potential Loyalists,3,"Mailed, never redeemed",3,1,1,4,Unknown,Unknown,Unknown
+369,Hibernating,6,"Mailed, never redeemed",2,2,2,22,Unknown,Unknown,Unknown
+370,At Risk,5,"Mailed, never redeemed",1,4,4,94,65+,50-74K,2
+371,Champions,1,"Mailed, never redeemed",4,5,5,2,35-44,75-99K,3
+372,Lost Customers,7,Not mailed,1,1,1,154,Unknown,Unknown,Unknown
+373,Lost Customers,7,Not mailed,1,1,1,87,Unknown,Unknown,Unknown
+374,Champions,1,"Mailed, never redeemed",4,4,5,3,Unknown,Unknown,Unknown
+375,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+376,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+377,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,45-54,50-74K,2
+378,Loyal Customers,2,"Mailed, redeemed",3,5,4,4,55-64,50-74K,2
+380,Loyal Customers,2,"Mailed, never redeemed",3,4,5,5,Unknown,Unknown,Unknown
+381,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,25-34,35-49K,2
+382,Lost Customers,7,Not mailed,1,1,1,55,Unknown,Unknown,Unknown
+383,At Risk,5,"Mailed, redeemed",2,4,5,17,45-54,50-74K,1
+384,Loyal Customers,2,"Mailed, never redeemed",4,3,4,3,Unknown,Unknown,Unknown
+385,Loyal Customers,2,Not mailed,3,2,4,8,25-34,50-74K,5+
+386,Champions,1,"Mailed, never redeemed",5,5,4,1,35-44,25-34K,1
+387,At Risk,5,"Mailed, redeemed",1,4,5,29,25-34,50-74K,1
+388,Potential Loyalists,3,Not mailed,3,2,2,4,Unknown,Unknown,Unknown
+389,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,150-174K,1
+390,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,45-54,25-34K,1
+391,At Risk,5,"Mailed, never redeemed",1,3,3,37,65+,25-34K,1
+392,Loyal Customers,2,"Mailed, never redeemed",3,4,5,4,35-44,250K+,3
+393,Champions,1,"Mailed, redeemed",5,5,4,1,Unknown,Unknown,Unknown
+394,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+395,Potential Loyalists,3,Not mailed,4,3,2,2,35-44,25-34K,1
+396,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,Unknown,Unknown,Unknown
+397,Champions,1,"Mailed, redeemed",4,5,5,3,Unknown,Unknown,Unknown
+398,At Risk,5,"Mailed, never redeemed",2,4,3,13,Unknown,Unknown,Unknown
+399,Lost Customers,7,Not mailed,1,1,1,124,Unknown,Unknown,Unknown
+400,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,150-174K,3
+401,Loyal Customers,2,Not mailed,3,4,3,8,Unknown,Unknown,Unknown
+402,Loyal Customers,2,"Mailed, never redeemed",3,3,3,6,Unknown,Unknown,Unknown
+403,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+404,Champions,1,"Mailed, never redeemed",4,5,4,3,25-34,25-34K,2
+405,Loyal Customers,2,"Mailed, never redeemed",3,4,4,8,Unknown,Unknown,Unknown
+406,Loyal Customers,2,Not mailed,4,3,3,3,Unknown,Unknown,Unknown
+407,Lost Customers,7,Not mailed,1,2,1,41,Unknown,Unknown,Unknown
+408,At Risk,5,"Mailed, never redeemed",2,3,4,10,Unknown,Unknown,Unknown
+409,Loyal Customers,2,"Mailed, never redeemed",3,4,4,9,19-24,25-34K,2
+410,At Risk,5,"Mailed, never redeemed",2,4,2,13,55-64,35-49K,5+
+411,Champions,1,"Mailed, never redeemed",4,5,5,3,35-44,Under 15K,2
+412,Loyal Customers,2,"Mailed, redeemed",3,4,3,8,65+,15-24K,2
+413,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,100-124K,1
+414,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+415,Lost Customers,7,Not mailed,1,1,1,45,Unknown,Unknown,Unknown
+416,Lost Customers,7,Not mailed,1,1,2,75,Unknown,Unknown,Unknown
+417,Loyal Customers,2,Not mailed,5,3,4,1,45-54,35-49K,2
+418,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,35-49K,3
+419,Potential Loyalists,3,"Mailed, never redeemed",3,2,3,9,Unknown,Unknown,Unknown
+420,Potential Loyalists,3,"Mailed, never redeemed",4,1,2,2,Unknown,Unknown,Unknown
+421,Champions,1,"Mailed, redeemed",4,4,4,2,Unknown,Unknown,Unknown
+422,Hibernating,6,Not mailed,2,1,2,25,Unknown,Unknown,Unknown
+423,Lost Customers,7,Not mailed,1,1,1,61,Unknown,Unknown,Unknown
+424,Loyal Customers,2,Not mailed,3,2,4,4,Unknown,Unknown,Unknown
+425,At Risk,5,"Mailed, never redeemed",2,4,4,22,Unknown,Unknown,Unknown
+426,Champions,1,"Mailed, redeemed",4,5,5,3,45-54,50-74K,2
+427,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+428,At Risk,5,"Mailed, never redeemed",1,3,4,30,19-24,50-74K,2
+429,Lost Customers,7,Not mailed,1,2,1,42,Unknown,Unknown,Unknown
+430,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+431,Lost Customers,7,Not mailed,1,2,1,30,Unknown,Unknown,Unknown
+432,Loyal Customers,2,"Mailed, never redeemed",3,5,4,4,19-24,25-34K,1
+433,Potential Loyalists,3,"Mailed, never redeemed",5,2,1,1,Unknown,Unknown,Unknown
+434,Champions,1,"Mailed, never redeemed",4,4,4,2,35-44,15-24K,3
+435,Potential Loyalists,3,Not mailed,3,3,2,5,Unknown,Unknown,Unknown
+436,Hibernating,6,"Mailed, never redeemed",2,1,3,11,Unknown,Unknown,Unknown
+437,At Risk,5,"Mailed, redeemed",2,3,4,18,25-34,50-74K,5+
+438,Champions,1,"Mailed, redeemed",4,3,5,2,35-44,50-74K,2
+439,Hibernating,6,"Mailed, never redeemed",2,1,1,21,Unknown,Unknown,Unknown
+440,Lost Customers,7,Not mailed,1,1,1,161,Unknown,Unknown,Unknown
+441,Loyal Customers,2,"Mailed, never redeemed",3,3,3,5,45-54,50-74K,1
+442,Champions,1,"Mailed, never redeemed",5,5,4,1,25-34,15-24K,2
+443,Loyal Customers,2,"Mailed, redeemed",3,4,4,4,45-54,25-34K,2
+444,Lost Customers,7,Not mailed,1,2,2,79,Unknown,Unknown,Unknown
+445,At Risk,5,"Mailed, never redeemed",2,5,4,14,Unknown,Unknown,Unknown
+446,Potential Loyalists,3,Not mailed,3,2,1,6,Unknown,Unknown,Unknown
+447,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,4,Unknown,Unknown,Unknown
+448,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+449,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+450,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,Unknown,Unknown,Unknown
+451,At Risk,5,"Mailed, never redeemed",2,4,3,10,25-34,Under 15K,2
+452,Lost Customers,7,Not mailed,1,1,2,120,Unknown,Unknown,Unknown
+453,Lost Customers,7,Not mailed,1,1,1,48,Unknown,Unknown,Unknown
+454,Champions,1,"Mailed, redeemed",4,5,5,2,55-64,35-49K,1
+455,Lost Customers,7,Not mailed,1,1,2,85,Unknown,Unknown,Unknown
+456,Loyal Customers,2,"Mailed, never redeemed",3,3,5,6,19-24,50-74K,2
+457,Potential Loyalists,3,Not mailed,5,3,2,1,Unknown,Unknown,Unknown
+458,At Risk,5,"Mailed, redeemed",2,4,3,15,55-64,35-49K,2
+459,Hibernating,6,"Mailed, never redeemed",2,3,2,14,Unknown,Unknown,Unknown
+460,Loyal Customers,2,"Mailed, redeemed",4,4,2,2,65+,25-34K,1
+461,Hibernating,6,Not mailed,2,2,2,10,Unknown,Unknown,Unknown
+462,Hibernating,6,"Mailed, never redeemed",2,3,2,11,65+,100-124K,1
+463,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+464,Champions,1,"Mailed, redeemed",4,4,4,3,65+,50-74K,2
+465,Hibernating,6,Not mailed,2,2,1,16,Unknown,Unknown,Unknown
+466,Potential Loyalists,3,Not mailed,4,1,2,3,Unknown,Unknown,Unknown
+467,Champions,1,"Mailed, never redeemed",4,5,4,3,Unknown,Unknown,Unknown
+468,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+469,Loyal Customers,2,"Mailed, redeemed",3,4,5,4,45-54,75-99K,1
+470,Loyal Customers,2,"Mailed, never redeemed",3,4,3,9,Unknown,Unknown,Unknown
+471,Hibernating,6,Not mailed,2,2,2,11,Unknown,Unknown,Unknown
+472,At Risk,5,"Mailed, redeemed",1,3,5,58,Unknown,Unknown,Unknown
+473,Loyal Customers,2,"Mailed, redeemed",4,3,4,2,45-54,50-74K,1
+474,Potential Loyalists,3,Not mailed,4,2,3,3,Unknown,Unknown,Unknown
+475,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,9,Unknown,Unknown,Unknown
+476,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,5,Unknown,Unknown,Unknown
+477,Potential Loyalists,3,Not mailed,3,2,1,4,Unknown,Unknown,Unknown
+478,Lost Customers,7,Not mailed,1,1,1,27,Unknown,Unknown,Unknown
+479,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,Unknown,Unknown,Unknown
+480,At Risk,5,"Mailed, never redeemed",2,3,3,20,Unknown,Unknown,Unknown
+481,Potential Loyalists,3,"Mailed, never redeemed",5,1,2,1,Unknown,Unknown,Unknown
+482,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,9,Unknown,Unknown,Unknown
+483,Loyal Customers,2,"Mailed, never redeemed",3,4,4,8,45-54,35-49K,1
+484,Loyal Customers,2,"Mailed, redeemed",3,4,4,9,25-34,15-24K,2
+485,Champions,1,"Mailed, redeemed",4,4,4,3,35-44,25-34K,1
+486,Hibernating,6,Not mailed,2,2,2,24,Unknown,Unknown,Unknown
+487,Lost Customers,7,Not mailed,1,1,1,47,Unknown,Unknown,Unknown
+488,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+489,Champions,1,"Mailed, never redeemed",5,5,5,1,55-64,150-174K,1
+490,Loyal Customers,2,"Mailed, redeemed",3,3,4,6,35-44,75-99K,5+
+491,Loyal Customers,2,"Mailed, never redeemed",3,4,4,4,45-54,75-99K,2
+492,At Risk,5,"Mailed, redeemed",2,4,5,17,45-54,50-74K,2
+493,Champions,1,"Mailed, never redeemed",4,5,5,2,55-64,50-74K,1
+495,Loyal Customers,2,"Mailed, never redeemed",3,3,4,8,Unknown,Unknown,Unknown
+496,New Customers,4,Not mailed,1,1,1,31,Unknown,Unknown,Unknown
+497,Potential Loyalists,3,Not mailed,3,2,1,8,Unknown,Unknown,Unknown
+498,Hibernating,6,"Mailed, never redeemed",2,3,2,13,Unknown,Unknown,Unknown
+499,Lost Customers,7,Not mailed,1,1,1,106,Unknown,Unknown,Unknown
+500,Lost Customers,7,Not mailed,1,1,1,197,Unknown,Unknown,Unknown
+501,Hibernating,6,Not mailed,2,1,2,10,Unknown,Unknown,Unknown
+502,Hibernating,6,"Mailed, never redeemed",2,2,3,12,Unknown,Unknown,Unknown
+503,Champions,1,"Mailed, redeemed",5,4,4,1,Unknown,Unknown,Unknown
+504,Lost Customers,7,Not mailed,1,1,2,30,Unknown,Unknown,Unknown
+505,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+506,Hibernating,6,Not mailed,2,2,2,13,Unknown,Unknown,Unknown
+507,Hibernating,6,"Mailed, never redeemed",2,2,2,20,Unknown,Unknown,Unknown
+508,Hibernating,6,"Mailed, never redeemed",2,2,2,18,Unknown,Unknown,Unknown
+509,Lost Customers,7,Not mailed,1,1,1,83,Unknown,Unknown,Unknown
+510,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,250K+,3
+511,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+513,Loyal Customers,2,"Mailed, never redeemed",3,4,5,5,45-54,75-99K,2
+514,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+515,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,Unknown,Unknown,Unknown
+516,Lost Customers,7,Not mailed,1,1,1,30,Unknown,Unknown,Unknown
+517,Champions,1,"Mailed, never redeemed",4,4,4,3,Unknown,Unknown,Unknown
+518,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,75-99K,2
+519,Hibernating,6,"Mailed, never redeemed",2,1,1,17,Unknown,Unknown,Unknown
+520,Loyal Customers,2,"Mailed, never redeemed",3,3,3,6,Unknown,Unknown,Unknown
+521,Potential Loyalists,3,Not mailed,3,2,2,5,Unknown,Unknown,Unknown
+522,Lost Customers,7,Not mailed,1,1,1,159,Unknown,Unknown,Unknown
+523,Champions,1,"Mailed, redeemed",4,5,5,3,65+,35-49K,1
+524,Hibernating,6,"Mailed, never redeemed",2,2,2,11,Unknown,Unknown,Unknown
+525,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+526,Champions,1,"Mailed, never redeemed",4,5,4,2,45-54,50-74K,1
+527,Loyal Customers,2,"Mailed, never redeemed",3,4,4,5,45-54,50-74K,1
+528,Potential Loyalists,3,Not mailed,3,1,1,5,Unknown,Unknown,Unknown
+529,Lost Customers,7,"Mailed, never redeemed",1,2,2,131,Unknown,Unknown,Unknown
+530,Hibernating,6,"Mailed, never redeemed",2,2,2,21,Unknown,Unknown,Unknown
+531,Lost Customers,7,Not mailed,1,2,2,54,Unknown,Unknown,Unknown
+532,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+533,At Risk,5,"Mailed, never redeemed",1,3,3,26,Unknown,Unknown,Unknown
+534,Loyal Customers,2,"Mailed, never redeemed",5,5,2,1,45-54,35-49K,1
+535,Hibernating,6,Not mailed,2,2,3,18,Unknown,Unknown,Unknown
+536,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,3,Unknown,Unknown,Unknown
+537,Potential Loyalists,3,"Mailed, never redeemed",3,1,2,6,Unknown,Unknown,Unknown
+538,Loyal Customers,2,"Mailed, never redeemed",3,3,4,9,Unknown,Unknown,Unknown
+539,Loyal Customers,2,Not mailed,4,3,3,2,Unknown,Unknown,Unknown
+540,Champions,1,"Mailed, never redeemed",4,4,4,2,25-34,50-74K,1
+541,At Risk,5,"Mailed, never redeemed",2,3,3,21,Unknown,Unknown,Unknown
+542,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,25-34,35-49K,1
+543,Champions,1,"Mailed, never redeemed",4,4,4,2,35-44,35-49K,3
+544,At Risk,5,"Mailed, never redeemed",2,4,3,22,Unknown,Unknown,Unknown
+545,Loyal Customers,2,"Mailed, redeemed",4,3,3,3,Unknown,Unknown,Unknown
+546,At Risk,5,"Mailed, redeemed",2,4,4,17,45-54,50-74K,2
+547,Lost Customers,7,Not mailed,1,2,2,47,Unknown,Unknown,Unknown
+548,Loyal Customers,2,"Mailed, never redeemed",4,3,4,3,35-44,75-99K,2
+549,Hibernating,6,"Mailed, never redeemed",2,2,2,17,Unknown,Unknown,Unknown
+550,Hibernating,6,Not mailed,2,1,1,10,Unknown,Unknown,Unknown
+551,Hibernating,6,Not mailed,2,2,2,10,Unknown,Unknown,Unknown
+552,Hibernating,6,Not mailed,2,2,3,20,Unknown,Unknown,Unknown
+553,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,75-99K,2
+554,Potential Loyalists,3,Not mailed,3,1,2,9,Unknown,Unknown,Unknown
+555,Lost Customers,7,Not mailed,1,1,1,49,Unknown,Unknown,Unknown
+556,Lost Customers,7,Not mailed,1,1,1,244,Unknown,Unknown,Unknown
+557,Lost Customers,7,Not mailed,1,2,2,44,Unknown,Unknown,Unknown
+558,At Risk,5,"Mailed, never redeemed",1,4,3,31,Unknown,Unknown,Unknown
+559,Lost Customers,7,Not mailed,1,1,1,161,Unknown,Unknown,Unknown
+560,Champions,1,"Mailed, redeemed",5,5,5,1,19-24,35-49K,2
+561,Potential Loyalists,3,Not mailed,4,2,3,2,Unknown,Unknown,Unknown
+562,Loyal Customers,2,"Mailed, never redeemed",3,3,4,4,Unknown,Unknown,Unknown
+563,At Risk,5,"Mailed, never redeemed",1,3,3,28,Unknown,Unknown,Unknown
+564,Potential Loyalists,3,Not mailed,5,3,2,1,Unknown,Unknown,Unknown
+565,Lost Customers,7,Not mailed,1,1,1,59,Unknown,Unknown,Unknown
+566,Lost Customers,7,"Mailed, never redeemed",1,2,2,134,Unknown,Unknown,Unknown
+567,Loyal Customers,2,"Mailed, never redeemed",3,5,4,5,19-24,25-34K,1
+568,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+569,At Risk,5,"Mailed, never redeemed",1,3,4,27,35-44,250K+,3
+570,Hibernating,6,"Mailed, never redeemed",2,2,2,13,Unknown,Unknown,Unknown
+571,Lost Customers,7,Not mailed,1,1,2,45,Unknown,Unknown,Unknown
+572,Lost Customers,7,"Mailed, never redeemed",1,1,1,134,Unknown,Unknown,Unknown
+573,At Risk,5,"Mailed, redeemed",2,4,4,25,Unknown,Unknown,Unknown
+574,Champions,1,"Mailed, redeemed",4,4,5,2,35-44,75-99K,3
+575,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,50-74K,1
+576,At Risk,5,"Mailed, never redeemed",2,4,4,22,55-64,35-49K,2
+577,Loyal Customers,2,"Mailed, redeemed",3,2,4,4,Unknown,Unknown,Unknown
+578,Champions,1,"Mailed, never redeemed",5,4,4,1,25-34,50-74K,1
+579,Potential Loyalists,3,Not mailed,3,1,1,9,Unknown,Unknown,Unknown
+580,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,2,Unknown,Unknown,Unknown
+581,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+582,Champions,1,"Mailed, never redeemed",4,4,4,2,45-54,125-149K,3
+583,At Risk,5,"Mailed, never redeemed",2,5,4,22,35-44,15-24K,1
+584,Lost Customers,7,"Mailed, never redeemed",1,2,1,115,Unknown,Unknown,Unknown
+585,Hibernating,6,Not mailed,2,2,2,11,Unknown,Unknown,Unknown
+586,Champions,1,"Mailed, never redeemed",5,5,5,1,19-24,35-49K,3
+587,Hibernating,6,Not mailed,2,1,1,23,Unknown,Unknown,Unknown
+588,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,50-74K,5+
+589,Lost Customers,7,Not mailed,1,1,1,55,Unknown,Unknown,Unknown
+590,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+591,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+592,Potential Loyalists,3,Not mailed,3,2,2,5,Unknown,Unknown,Unknown
+593,Potential Loyalists,3,Not mailed,3,3,2,5,35-44,35-49K,1
+594,Loyal Customers,2,"Mailed, never redeemed",3,3,3,6,Unknown,Unknown,Unknown
+595,Loyal Customers,2,"Mailed, never redeemed",3,4,3,6,25-34,35-49K,3
+596,Loyal Customers,2,"Mailed, redeemed",3,4,4,5,45-54,15-24K,3
+597,At Risk,5,"Mailed, never redeemed",2,3,4,22,19-24,Under 15K,2
+598,Champions,1,"Mailed, never redeemed",4,5,4,3,35-44,25-34K,1
+599,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+600,Champions,1,"Mailed, redeemed",4,5,5,2,Unknown,Unknown,Unknown
+601,At Risk,5,"Mailed, never redeemed",2,3,5,16,35-44,100-124K,4
+602,Loyal Customers,2,Not mailed,4,3,4,3,Unknown,Unknown,Unknown
+603,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,3,Unknown,Unknown,Unknown
+604,Potential Loyalists,3,"Mailed, never redeemed",3,2,3,5,Unknown,Unknown,Unknown
+605,Loyal Customers,2,"Mailed, redeemed",3,4,5,5,25-34,75-99K,4
+606,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,45-54,35-49K,1
+607,Lost Customers,7,"Mailed, never redeemed",1,3,2,52,45-54,125-149K,1
+608,Loyal Customers,2,"Mailed, never redeemed",3,5,5,6,25-34,25-34K,5+
+609,At Risk,5,"Mailed, never redeemed",2,5,3,11,45-54,50-74K,1
+610,Lost Customers,7,Not mailed,1,1,1,82,Unknown,Unknown,Unknown
+611,Loyal Customers,2,Not mailed,3,3,3,8,Unknown,Unknown,Unknown
+612,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+613,Lost Customers,7,Not mailed,1,1,1,110,Unknown,Unknown,Unknown
+614,Champions,1,"Mailed, never redeemed",4,4,4,3,35-44,15-24K,4
+615,Hibernating,6,Not mailed,2,1,1,12,Unknown,Unknown,Unknown
+616,New Customers,4,Not mailed,1,1,1,45,Unknown,Unknown,Unknown
+617,Hibernating,6,Not mailed,2,1,2,11,Unknown,Unknown,Unknown
+618,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+619,Lost Customers,7,Not mailed,1,1,1,45,Unknown,Unknown,Unknown
+620,Lost Customers,7,Not mailed,1,1,1,79,Unknown,Unknown,Unknown
+621,Champions,1,"Mailed, never redeemed",4,4,4,2,45-54,35-49K,1
+622,Champions,1,"Mailed, never redeemed",5,5,4,1,35-44,15-24K,1
+623,At Risk,5,"Mailed, never redeemed",2,4,4,12,45-54,35-49K,3
+624,Champions,1,"Mailed, never redeemed",4,4,5,3,45-54,50-74K,1
+625,Hibernating,6,Not mailed,2,1,2,19,Unknown,Unknown,Unknown
+626,Lost Customers,7,Not mailed,1,2,2,29,Unknown,Unknown,Unknown
+627,Potential Loyalists,3,Not mailed,3,2,3,9,Unknown,Unknown,Unknown
+628,Hibernating,6,Not mailed,2,1,2,10,Unknown,Unknown,Unknown
+629,Hibernating,6,Not mailed,2,1,1,20,Unknown,Unknown,Unknown
+630,Champions,1,"Mailed, redeemed",4,4,5,2,35-44,35-49K,3
+631,Champions,1,"Mailed, redeemed",5,5,5,1,65+,100-124K,3
+632,At Risk,5,"Mailed, never redeemed",1,3,3,45,Unknown,Unknown,Unknown
+633,Loyal Customers,2,"Mailed, never redeemed",3,4,4,4,Unknown,Unknown,Unknown
+634,Lost Customers,7,"Mailed, never redeemed",1,2,3,181,Unknown,Unknown,Unknown
+635,Hibernating,6,"Mailed, never redeemed",2,1,1,25,Unknown,Unknown,Unknown
+636,Loyal Customers,2,"Mailed, redeemed",3,5,5,4,Unknown,Unknown,Unknown
+637,Champions,1,"Mailed, never redeemed",4,4,4,2,Unknown,Unknown,Unknown
+638,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+639,At Risk,5,"Mailed, never redeemed",1,4,2,30,Unknown,Unknown,Unknown
+640,Lost Customers,7,"Mailed, never redeemed",1,2,2,177,Unknown,Unknown,Unknown
+641,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+642,Lost Customers,7,"Mailed, never redeemed",1,2,3,63,Unknown,Unknown,Unknown
+643,Lost Customers,7,Not mailed,1,2,2,38,Unknown,Unknown,Unknown
+644,Champions,1,"Mailed, never redeemed",4,5,4,2,65+,75-99K,2
+645,Lost Customers,7,Not mailed,1,2,1,108,Unknown,Unknown,Unknown
+646,Lost Customers,7,"Mailed, never redeemed",1,2,2,30,Unknown,Unknown,Unknown
+647,Loyal Customers,2,"Mailed, redeemed",3,4,5,6,35-44,50-74K,4
+648,Loyal Customers,2,Not mailed,4,3,3,3,Unknown,Unknown,Unknown
+649,Lost Customers,7,Not mailed,1,2,2,94,Unknown,Unknown,Unknown
+650,Potential Loyalists,3,"Mailed, redeemed",3,2,2,8,Unknown,Unknown,Unknown
+651,Lost Customers,7,Not mailed,1,1,1,119,Unknown,Unknown,Unknown
+652,Potential Loyalists,3,Not mailed,3,2,2,9,Unknown,Unknown,Unknown
+653,Loyal Customers,2,"Mailed, never redeemed",3,5,5,8,Unknown,Unknown,Unknown
+654,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,Unknown,Unknown,Unknown
+655,Potential Loyalists,3,Not mailed,5,2,3,1,Unknown,Unknown,Unknown
+656,At Risk,5,"Mailed, never redeemed",2,4,5,11,Unknown,Unknown,Unknown
+657,Lost Customers,7,Not mailed,1,1,1,73,Unknown,Unknown,Unknown
+658,Potential Loyalists,3,Not mailed,4,2,2,3,Unknown,Unknown,Unknown
+659,Potential Loyalists,3,Not mailed,3,1,2,9,Unknown,Unknown,Unknown
+660,Champions,1,"Mailed, never redeemed",5,5,5,1,55-64,50-74K,2
+661,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,50-74K,1
+662,Hibernating,6,"Mailed, never redeemed",2,2,2,13,Unknown,Unknown,Unknown
+663,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+664,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+665,Hibernating,6,Not mailed,2,1,1,10,Unknown,Unknown,Unknown
+666,At Risk,5,Not mailed,2,4,2,21,Unknown,Unknown,Unknown
+667,Potential Loyalists,3,Not mailed,3,3,2,8,Unknown,Unknown,Unknown
+668,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+669,At Risk,5,"Mailed, never redeemed",2,4,5,20,Unknown,Unknown,Unknown
+670,Champions,1,"Mailed, never redeemed",4,5,5,3,55-64,35-49K,3
+671,Champions,1,"Mailed, never redeemed",4,4,4,2,35-44,35-49K,1
+672,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,35-44,25-34K,2
+673,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+674,Loyal Customers,2,"Mailed, never redeemed",3,4,5,8,Unknown,Unknown,Unknown
+675,Champions,1,"Mailed, never redeemed",5,5,4,1,35-44,50-74K,2
+676,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+677,Lost Customers,7,Not mailed,1,2,2,78,Unknown,Unknown,Unknown
+678,Lost Customers,7,Not mailed,1,2,1,106,Unknown,Unknown,Unknown
+679,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+680,Champions,1,"Mailed, redeemed",4,4,4,3,45-54,50-74K,1
+681,Potential Loyalists,3,"Mailed, redeemed",3,2,3,8,Unknown,Unknown,Unknown
+682,At Risk,5,"Mailed, never redeemed",1,5,4,81,65+,125-149K,2
+683,Lost Customers,7,Not mailed,1,1,1,53,Unknown,Unknown,Unknown
+684,At Risk,5,"Mailed, never redeemed",2,4,3,11,Unknown,Unknown,Unknown
+685,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,Under 15K,2
+686,Lost Customers,7,Not mailed,1,1,2,51,Unknown,Unknown,Unknown
+687,Loyal Customers,2,"Mailed, redeemed",3,3,4,9,Unknown,Unknown,Unknown
+688,At Risk,5,"Mailed, never redeemed",2,2,4,23,35-44,125-149K,3
+689,Lost Customers,7,Not mailed,1,1,1,263,Unknown,Unknown,Unknown
+690,Champions,1,"Mailed, never redeemed",5,5,4,1,65+,15-24K,1
+691,Hibernating,6,"Mailed, never redeemed",2,2,3,17,Unknown,Unknown,Unknown
+692,Loyal Customers,2,"Mailed, redeemed",3,4,4,9,65+,35-49K,1
+693,Loyal Customers,2,"Mailed, never redeemed",3,5,5,9,45-54,15-24K,2
+694,Potential Loyalists,3,"Mailed, never redeemed",4,2,1,3,Unknown,Unknown,Unknown
+695,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,35-49K,3
+696,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,50-74K,2
+697,At Risk,5,"Mailed, never redeemed",1,3,3,32,Unknown,Unknown,Unknown
+698,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,8,Unknown,Unknown,Unknown
+699,At Risk,5,"Mailed, redeemed",2,4,5,13,45-54,50-74K,2
+700,Potential Loyalists,3,"Mailed, never redeemed",5,1,4,1,Unknown,Unknown,Unknown
+701,Loyal Customers,2,Not mailed,4,2,4,3,Unknown,Unknown,Unknown
+702,Champions,1,"Mailed, redeemed",4,5,5,2,Unknown,Unknown,Unknown
+703,At Risk,5,"Mailed, redeemed",2,5,5,10,Unknown,Unknown,Unknown
+704,Lost Customers,7,Not mailed,1,1,1,126,Unknown,Unknown,Unknown
+705,Loyal Customers,2,"Mailed, never redeemed",4,4,2,2,Unknown,Unknown,Unknown
+706,Champions,1,"Mailed, never redeemed",4,4,4,3,45-54,50-74K,2
+707,Champions,1,"Mailed, never redeemed",4,5,5,3,25-34,100-124K,5+
+708,At Risk,5,"Mailed, never redeemed",2,3,3,12,35-44,100-124K,4
+709,Loyal Customers,2,"Mailed, redeemed",3,4,4,6,Unknown,Unknown,Unknown
+710,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+711,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+712,Champions,1,"Mailed, redeemed",4,5,5,3,65+,50-74K,2
+713,Hibernating,6,Not mailed,2,1,1,11,Unknown,Unknown,Unknown
+714,Champions,1,"Mailed, never redeemed",4,5,4,3,55-64,15-24K,3
+715,Champions,1,"Mailed, redeemed",4,5,4,3,55-64,15-24K,2
+716,Hibernating,6,"Mailed, redeemed",2,3,2,16,45-54,75-99K,5+
+717,Hibernating,6,Not mailed,2,2,1,24,Unknown,Unknown,Unknown
+718,Loyal Customers,2,"Mailed, redeemed",3,5,5,4,45-54,25-34K,5+
+719,Potential Loyalists,3,Not mailed,3,1,1,9,Unknown,Unknown,Unknown
+720,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+721,Hibernating,6,Not mailed,2,2,1,24,Unknown,Unknown,Unknown
+722,Champions,1,"Mailed, never redeemed",5,4,5,1,35-44,50-74K,2
+723,Potential Loyalists,3,Not mailed,4,2,3,3,Unknown,Unknown,Unknown
+724,Hibernating,6,Not mailed,2,1,1,16,Unknown,Unknown,Unknown
+725,Champions,1,"Mailed, redeemed",5,4,5,1,45-54,25-34K,1
+726,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+727,At Risk,5,"Mailed, never redeemed",2,3,4,14,Unknown,Unknown,Unknown
+728,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+729,Hibernating,6,"Mailed, never redeemed",2,1,2,12,Unknown,Unknown,Unknown
+730,Potential Loyalists,3,Not mailed,5,3,2,1,Unknown,Unknown,Unknown
+731,Loyal Customers,2,"Mailed, never redeemed",3,5,4,8,45-54,35-49K,2
+732,Champions,1,"Mailed, never redeemed",4,4,4,2,55-64,75-99K,4
+733,At Risk,5,"Mailed, never redeemed",2,3,3,11,45-54,75-99K,2
+734,At Risk,5,"Mailed, never redeemed",2,3,3,17,Unknown,Unknown,Unknown
+735,Potential Loyalists,3,Not mailed,3,3,2,5,Unknown,Unknown,Unknown
+736,Loyal Customers,2,Not mailed,3,3,4,6,Unknown,Unknown,Unknown
+737,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+738,At Risk,5,"Mailed, never redeemed",1,3,3,37,Unknown,Unknown,Unknown
+739,Lost Customers,7,Not mailed,1,1,1,361,Unknown,Unknown,Unknown
+740,Loyal Customers,2,"Mailed, redeemed",3,4,5,5,45-54,175-199K,2
+741,Champions,1,"Mailed, never redeemed",5,4,4,1,65+,50-74K,3
+742,Loyal Customers,2,"Mailed, never redeemed",3,5,4,5,35-44,15-24K,4
+743,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,Unknown,Unknown,Unknown
+744,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+745,Champions,1,"Mailed, redeemed",4,5,5,3,Unknown,Unknown,Unknown
+746,Lost Customers,7,Not mailed,1,1,1,62,Unknown,Unknown,Unknown
+747,Loyal Customers,2,"Mailed, never redeemed",5,4,2,1,Unknown,Unknown,Unknown
+748,At Risk,5,"Mailed, never redeemed",1,3,3,48,45-54,Under 15K,3
+749,Lost Customers,7,"Mailed, never redeemed",1,3,2,93,Unknown,Unknown,Unknown
+750,Potential Loyalists,3,Not mailed,3,2,2,4,Unknown,Unknown,Unknown
+751,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+752,At Risk,5,"Mailed, never redeemed",2,3,4,24,35-44,75-99K,2
+753,Potential Loyalists,3,Not mailed,5,2,3,1,45-54,75-99K,4
+754,Lost Customers,7,"Mailed, never redeemed",1,2,2,26,Unknown,Unknown,Unknown
+755,Loyal Customers,2,"Mailed, redeemed",3,5,5,6,35-44,50-74K,1
+756,Potential Loyalists,3,Not mailed,3,1,1,9,Unknown,Unknown,Unknown
+757,Hibernating,6,"Mailed, never redeemed",2,2,3,15,Unknown,Unknown,Unknown
+758,Hibernating,6,Not mailed,2,1,1,10,Unknown,Unknown,Unknown
+759,Potential Loyalists,3,"Mailed, never redeemed",5,1,2,1,Unknown,Unknown,Unknown
+760,At Risk,5,"Mailed, never redeemed",1,3,3,101,Unknown,Unknown,Unknown
+761,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,125-149K,5+
+762,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,125-149K,2
+763,Lost Customers,7,"Mailed, never redeemed",1,1,3,31,Unknown,Unknown,Unknown
+764,Champions,1,"Mailed, redeemed",4,4,4,2,35-44,50-74K,5+
+765,Potential Loyalists,3,Not mailed,3,1,2,9,Unknown,Unknown,Unknown
+766,Loyal Customers,2,"Mailed, redeemed",3,4,5,9,45-54,150-174K,2
+767,Hibernating,6,Not mailed,2,1,1,23,Unknown,Unknown,Unknown
+768,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,50-74K,2
+769,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,5,Unknown,Unknown,Unknown
+770,Loyal Customers,2,Not mailed,3,3,4,4,25-34,50-74K,5+
+771,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,50-74K,1
+772,Lost Customers,7,Not mailed,1,2,1,26,Unknown,Unknown,Unknown
+773,Lost Customers,7,Not mailed,1,1,2,26,Unknown,Unknown,Unknown
+774,Potential Loyalists,3,Not mailed,3,1,2,8,Unknown,Unknown,Unknown
+775,Lost Customers,7,Not mailed,1,1,2,136,Unknown,Unknown,Unknown
+776,Loyal Customers,2,"Mailed, never redeemed",3,3,3,5,Unknown,Unknown,Unknown
+777,At Risk,5,Not mailed,2,2,4,21,Unknown,Unknown,Unknown
+778,Lost Customers,7,"Mailed, never redeemed",1,2,2,40,Unknown,Unknown,Unknown
+779,Loyal Customers,2,"Mailed, never redeemed",3,3,4,9,65+,125-149K,3
+780,Lost Customers,7,"Mailed, never redeemed",1,2,1,213,Unknown,Unknown,Unknown
+781,Loyal Customers,2,Not mailed,4,3,3,2,Unknown,Unknown,Unknown
+782,Loyal Customers,2,Not mailed,3,3,3,8,Unknown,Unknown,Unknown
+783,Lost Customers,7,Not mailed,1,1,1,64,Unknown,Unknown,Unknown
+784,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,45-54,100-124K,2
+785,Potential Loyalists,3,Not mailed,5,3,2,1,65+,75-99K,2
+786,Loyal Customers,2,"Mailed, never redeemed",3,4,5,9,19-24,75-99K,2
+787,Loyal Customers,2,"Mailed, never redeemed",3,5,3,6,25-34,25-34K,1
+788,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,Under 15K,2
+789,Potential Loyalists,3,Not mailed,3,1,1,5,Unknown,Unknown,Unknown
+790,Loyal Customers,2,"Mailed, never redeemed",3,3,4,9,45-54,50-74K,1
+791,Lost Customers,7,Not mailed,1,1,1,28,Unknown,Unknown,Unknown
+792,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+793,Loyal Customers,2,"Mailed, redeemed",5,4,3,1,Unknown,Unknown,Unknown
+794,Hibernating,6,Not mailed,2,2,3,13,Unknown,Unknown,Unknown
+795,Hibernating,6,"Mailed, never redeemed",2,1,2,11,Unknown,Unknown,Unknown
+796,Hibernating,6,Not mailed,2,2,1,12,Unknown,Unknown,Unknown
+797,Loyal Customers,2,"Mailed, never redeemed",3,4,4,4,25-34,75-99K,2
+798,Loyal Customers,2,Not mailed,3,3,3,5,Unknown,Unknown,Unknown
+799,At Risk,5,Not mailed,2,3,3,13,Unknown,Unknown,Unknown
+800,Champions,1,"Mailed, never redeemed",4,5,5,2,25-34,35-49K,2
+801,Hibernating,6,Not mailed,2,1,2,12,Unknown,Unknown,Unknown
+802,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,3,65+,35-49K,2
+803,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,25-34,75-99K,2
+804,Champions,1,"Mailed, never redeemed",4,5,4,2,Unknown,Unknown,Unknown
+805,Champions,1,"Mailed, redeemed",5,5,4,1,Unknown,Unknown,Unknown
+806,At Risk,5,"Mailed, never redeemed",2,4,5,10,35-44,75-99K,2
+807,Champions,1,"Mailed, redeemed",5,4,4,1,Unknown,Unknown,Unknown
+808,Champions,1,"Mailed, never redeemed",4,5,3,2,45-54,75-99K,3
+809,Potential Loyalists,3,Not mailed,5,3,2,1,Unknown,Unknown,Unknown
+810,Lost Customers,7,Not mailed,1,2,1,30,Unknown,Unknown,Unknown
+811,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+812,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,8,Unknown,Unknown,Unknown
+813,Lost Customers,7,Not mailed,1,1,3,44,Unknown,Unknown,Unknown
+814,New Customers,4,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+815,Lost Customers,7,Not mailed,1,1,2,58,Unknown,Unknown,Unknown
+816,Loyal Customers,2,"Mailed, never redeemed",3,3,3,4,25-34,50-74K,1
+817,Champions,1,"Mailed, never redeemed",5,5,4,1,35-44,150-174K,3
+818,Lost Customers,7,Not mailed,1,2,3,33,Unknown,Unknown,Unknown
+819,Lost Customers,7,Not mailed,1,1,1,72,Unknown,Unknown,Unknown
+820,Loyal Customers,2,"Mailed, never redeemed",3,4,3,4,Unknown,Unknown,Unknown
+821,Lost Customers,7,Not mailed,1,1,1,30,Unknown,Unknown,Unknown
+822,Hibernating,6,Not mailed,2,1,1,10,Unknown,Unknown,Unknown
+823,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,35-44,50-74K,3
+824,Potential Loyalists,3,Not mailed,3,2,2,6,Unknown,Unknown,Unknown
+825,At Risk,5,"Mailed, redeemed",2,5,5,15,45-54,175-199K,2
+826,Potential Loyalists,3,Not mailed,4,1,1,3,Unknown,Unknown,Unknown
+827,Lost Customers,7,Not mailed,1,1,1,61,Unknown,Unknown,Unknown
+828,Lost Customers,7,Not mailed,1,2,2,150,Unknown,Unknown,Unknown
+829,Hibernating,6,Not mailed,2,2,3,14,Unknown,Unknown,Unknown
+830,Lost Customers,7,"Mailed, never redeemed",1,3,2,30,Unknown,Unknown,Unknown
+831,Champions,1,Not mailed,5,5,5,1,45-54,50-74K,3
+832,Lost Customers,7,Not mailed,1,1,1,75,Unknown,Unknown,Unknown
+833,Lost Customers,7,Not mailed,1,2,3,45,Unknown,Unknown,Unknown
+834,Lost Customers,7,"Mailed, never redeemed",1,1,1,56,Unknown,Unknown,Unknown
+835,Lost Customers,7,Not mailed,1,1,1,62,Unknown,Unknown,Unknown
+836,At Risk,5,"Mailed, never redeemed",2,3,3,21,Unknown,Unknown,Unknown
+837,Hibernating,6,Not mailed,2,2,2,17,Unknown,Unknown,Unknown
+838,Potential Loyalists,3,Not mailed,4,1,1,3,Unknown,Unknown,Unknown
+839,Potential Loyalists,3,Not mailed,3,1,2,5,Unknown,Unknown,Unknown
+840,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,75-99K,5+
+841,Loyal Customers,2,"Mailed, never redeemed",3,5,3,4,Unknown,Unknown,Unknown
+842,Loyal Customers,2,"Mailed, never redeemed",3,5,5,4,Unknown,Unknown,Unknown
+843,At Risk,5,Not mailed,2,3,4,15,Unknown,Unknown,Unknown
+844,At Risk,5,"Mailed, never redeemed",2,4,4,17,45-54,200-249K,2
+845,Champions,1,"Mailed, redeemed",5,4,5,1,19-24,50-74K,1
+846,Hibernating,6,Not mailed,2,2,2,10,Unknown,Unknown,Unknown
+847,Loyal Customers,2,Not mailed,3,3,3,5,Unknown,Unknown,Unknown
+848,At Risk,5,Not mailed,2,2,4,25,Unknown,Unknown,Unknown
+849,At Risk,5,"Mailed, never redeemed",2,3,4,14,Unknown,Unknown,Unknown
+850,Hibernating,6,"Mailed, never redeemed",2,3,2,12,Unknown,Unknown,Unknown
+851,Lost Customers,7,Not mailed,1,1,1,277,Unknown,Unknown,Unknown
+852,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,25-34,35-49K,4
+853,At Risk,5,"Mailed, never redeemed",2,5,5,10,25-34,175-199K,1
+854,Lost Customers,7,"Mailed, never redeemed",1,1,1,33,Unknown,Unknown,Unknown
+855,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+856,Loyal Customers,2,"Mailed, never redeemed",3,5,5,9,55-64,35-49K,1
+857,At Risk,5,"Mailed, never redeemed",2,2,4,14,65+,35-49K,3
+858,Potential Loyalists,3,Not mailed,3,2,1,8,Unknown,Unknown,Unknown
+859,Loyal Customers,2,"Mailed, never redeemed",3,4,5,4,25-34,50-74K,1
+860,Hibernating,6,Not mailed,2,1,1,14,Unknown,Unknown,Unknown
+861,Lost Customers,7,"Mailed, never redeemed",1,1,2,104,Unknown,Unknown,Unknown
+862,At Risk,5,"Mailed, never redeemed",2,4,3,15,Unknown,Unknown,Unknown
+863,Champions,1,"Mailed, never redeemed",4,5,3,2,45-54,15-24K,1
+864,Champions,1,"Mailed, redeemed",5,4,5,1,35-44,15-24K,1
+865,Potential Loyalists,3,Not mailed,3,2,3,4,35-44,75-99K,5+
+866,Champions,1,Not mailed,5,4,5,1,45-54,15-24K,2
+867,Champions,1,"Mailed, redeemed",4,4,5,3,45-54,75-99K,1
+868,Champions,1,"Mailed, never redeemed",4,5,5,3,65+,35-49K,2
+869,Loyal Customers,2,Not mailed,4,4,2,3,Unknown,Unknown,Unknown
+870,Lost Customers,7,Not mailed,1,1,1,232,Unknown,Unknown,Unknown
+871,Loyal Customers,2,"Mailed, never redeemed",3,4,5,6,35-44,200-249K,3
+872,New Customers,4,Not mailed,1,1,1,80,Unknown,Unknown,Unknown
+873,Loyal Customers,2,"Mailed, never redeemed",3,4,4,8,Unknown,Unknown,Unknown
+874,Lost Customers,7,Not mailed,1,1,1,93,Unknown,Unknown,Unknown
+875,Hibernating,6,Not mailed,2,3,2,11,25-34,25-34K,3
+876,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+877,At Risk,5,"Mailed, redeemed",2,3,4,22,Unknown,Unknown,Unknown
+878,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,35-49K,3
+879,Champions,1,"Mailed, never redeemed",5,4,4,1,35-44,50-74K,2
+880,Lost Customers,7,Not mailed,1,1,1,46,Unknown,Unknown,Unknown
+881,At Risk,5,"Mailed, never redeemed",1,4,4,62,Unknown,Unknown,Unknown
+882,Champions,1,"Mailed, never redeemed",5,5,3,1,45-54,50-74K,2
+883,At Risk,5,"Mailed, redeemed",2,5,5,11,35-44,35-49K,2
+884,Lost Customers,7,Not mailed,1,1,1,60,Unknown,Unknown,Unknown
+885,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+886,Champions,1,"Mailed, never redeemed",5,5,4,1,35-44,100-124K,2
+887,Lost Customers,7,Not mailed,1,2,1,36,Unknown,Unknown,Unknown
+888,Loyal Customers,2,"Mailed, redeemed",3,3,5,6,25-34,150-174K,3
+889,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,50-74K,4
+890,Lost Customers,7,Not mailed,1,1,1,39,Unknown,Unknown,Unknown
+891,At Risk,5,"Mailed, never redeemed",2,4,5,10,Unknown,Unknown,Unknown
+892,Lost Customers,7,Not mailed,1,1,1,45,Unknown,Unknown,Unknown
+893,Champions,1,"Mailed, never redeemed",4,4,5,2,Unknown,Unknown,Unknown
+894,Hibernating,6,Not mailed,2,1,2,17,Unknown,Unknown,Unknown
+895,Champions,1,"Mailed, redeemed",4,5,5,2,45-54,150-174K,1
+896,At Risk,5,"Mailed, redeemed",2,4,4,10,Unknown,Unknown,Unknown
+897,Potential Loyalists,3,Not mailed,3,3,2,8,Unknown,Unknown,Unknown
+898,Loyal Customers,2,"Mailed, never redeemed",3,5,5,9,55-64,125-149K,2
+899,Hibernating,6,Not mailed,2,1,1,12,Unknown,Unknown,Unknown
+900,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,35-49K,2
+901,Loyal Customers,2,"Mailed, never redeemed",3,3,3,6,Unknown,Unknown,Unknown
+902,Lost Customers,7,Not mailed,1,1,1,44,Unknown,Unknown,Unknown
+903,Loyal Customers,2,"Mailed, never redeemed",3,3,4,8,35-44,35-49K,1
+904,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+905,Potential Loyalists,3,Not mailed,4,1,1,3,Unknown,Unknown,Unknown
+906,At Risk,5,"Mailed, never redeemed",2,5,5,10,55-64,Under 15K,2
+907,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,Unknown,Unknown,Unknown
+908,Loyal Customers,2,"Mailed, redeemed",3,5,5,9,45-54,100-124K,3
+909,Loyal Customers,2,"Mailed, redeemed",3,5,5,4,Unknown,Unknown,Unknown
+910,Potential Loyalists,3,Not mailed,3,1,2,8,Unknown,Unknown,Unknown
+911,Loyal Customers,2,"Mailed, redeemed",4,3,4,2,25-34,125-149K,2
+912,Lost Customers,7,Not mailed,1,1,2,34,Unknown,Unknown,Unknown
+913,Hibernating,6,"Mailed, never redeemed",2,3,2,10,Unknown,Unknown,Unknown
+914,Loyal Customers,2,Not mailed,4,3,3,2,45-54,15-24K,2
+915,Loyal Customers,2,"Mailed, never redeemed",4,4,2,2,45-54,15-24K,1
+916,Champions,1,"Mailed, never redeemed",4,5,4,2,Unknown,Unknown,Unknown
+917,Lost Customers,7,Not mailed,1,1,1,82,Unknown,Unknown,Unknown
+918,Lost Customers,7,"Mailed, never redeemed",1,2,2,45,Unknown,Unknown,Unknown
+919,Loyal Customers,2,"Mailed, never redeemed",4,4,2,3,Unknown,Unknown,Unknown
+920,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,35-49K,5+
+921,Lost Customers,7,Not mailed,1,1,1,45,Unknown,Unknown,Unknown
+922,Loyal Customers,2,"Mailed, never redeemed",3,4,4,8,45-54,35-49K,1
+923,Champions,1,"Mailed, never redeemed",4,4,4,2,Unknown,Unknown,Unknown
+924,Loyal Customers,2,"Mailed, never redeemed",3,3,3,6,Unknown,Unknown,Unknown
+925,Potential Loyalists,3,"Mailed, never redeemed",3,3,1,5,Unknown,Unknown,Unknown
+926,Loyal Customers,2,"Mailed, never redeemed",3,5,5,9,35-44,Under 15K,2
+927,Loyal Customers,2,"Mailed, never redeemed",3,3,3,4,Unknown,Unknown,Unknown
+928,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,Unknown,Unknown,Unknown
+929,Champions,1,"Mailed, redeemed",4,5,5,3,45-54,25-34K,2
+930,Lost Customers,7,Not mailed,1,2,2,41,Unknown,Unknown,Unknown
+931,At Risk,5,"Mailed, redeemed",2,2,4,10,Unknown,Unknown,Unknown
+932,Loyal Customers,2,"Mailed, never redeemed",3,4,5,9,19-24,15-24K,2
+933,At Risk,5,Not mailed,2,3,4,19,Unknown,Unknown,Unknown
+934,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,Under 15K,1
+935,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,4,Unknown,Unknown,Unknown
+936,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+937,Loyal Customers,2,Not mailed,4,3,3,3,Unknown,Unknown,Unknown
+938,Potential Loyalists,3,"Mailed, never redeemed",3,1,2,8,Unknown,Unknown,Unknown
+939,Loyal Customers,2,"Mailed, never redeemed",3,4,4,4,45-54,75-99K,2
+940,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,9,Unknown,Unknown,Unknown
+941,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,19-24,200-249K,2
+942,At Risk,5,"Mailed, never redeemed",2,5,5,14,Unknown,Unknown,Unknown
+943,Champions,1,"Mailed, never redeemed",4,5,4,2,Unknown,Unknown,Unknown
+944,At Risk,5,"Mailed, never redeemed",2,4,3,16,Unknown,Unknown,Unknown
+945,Loyal Customers,2,Not mailed,3,3,3,8,Unknown,Unknown,Unknown
+946,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,19-24,Under 15K,1
+947,Champions,1,"Mailed, redeemed",4,5,3,2,65+,35-49K,1
+948,Lost Customers,7,Not mailed,1,1,1,278,Unknown,Unknown,Unknown
+949,Champions,1,"Mailed, redeemed",4,4,5,2,25-34,50-74K,2
+950,At Risk,5,Not mailed,1,3,3,40,Unknown,Unknown,Unknown
+951,Hibernating,6,Not mailed,2,1,1,22,Unknown,Unknown,Unknown
+952,Loyal Customers,2,"Mailed, never redeemed",3,4,3,5,Unknown,Unknown,Unknown
+953,Loyal Customers,2,"Mailed, never redeemed",3,4,3,4,Unknown,Unknown,Unknown
+954,Potential Loyalists,3,"Mailed, redeemed",3,2,3,4,Unknown,Unknown,Unknown
+955,Champions,1,"Mailed, never redeemed",4,5,4,3,19-24,Under 15K,1
+956,Loyal Customers,2,"Mailed, redeemed",3,5,5,8,45-54,50-74K,2
+957,Loyal Customers,2,"Mailed, never redeemed",3,5,4,4,Unknown,Unknown,Unknown
+958,Lost Customers,7,Not mailed,1,1,1,134,Unknown,Unknown,Unknown
+959,Loyal Customers,2,Not mailed,3,3,3,4,Unknown,Unknown,Unknown
+960,At Risk,5,"Mailed, never redeemed",2,3,3,14,35-44,125-149K,5+
+961,At Risk,5,"Mailed, never redeemed",1,3,4,28,Unknown,Unknown,Unknown
+962,Loyal Customers,2,Not mailed,3,3,3,9,Unknown,Unknown,Unknown
+963,Lost Customers,7,Not mailed,1,2,3,62,Unknown,Unknown,Unknown
+964,Loyal Customers,2,"Mailed, never redeemed",3,3,3,6,Unknown,Unknown,Unknown
+965,Lost Customers,7,"Mailed, never redeemed",1,2,3,43,Unknown,Unknown,Unknown
+966,Lost Customers,7,Not mailed,1,1,1,45,Unknown,Unknown,Unknown
+967,Lost Customers,7,Not mailed,1,1,1,140,Unknown,Unknown,Unknown
+968,Champions,1,"Mailed, redeemed",4,4,5,3,35-44,35-49K,2
+969,Lost Customers,7,Not mailed,1,1,1,39,Unknown,Unknown,Unknown
+970,Hibernating,6,Not mailed,2,1,2,25,Unknown,Unknown,Unknown
+971,Loyal Customers,2,"Mailed, never redeemed",3,4,4,9,25-34,35-49K,3
+972,Champions,1,"Mailed, redeemed",4,5,3,3,Unknown,Unknown,Unknown
+973,At Risk,5,"Mailed, never redeemed",2,3,5,10,35-44,50-74K,4
+974,Lost Customers,7,Not mailed,1,2,2,87,Unknown,Unknown,Unknown
+975,At Risk,5,"Mailed, never redeemed",2,5,5,11,Unknown,Unknown,Unknown
+976,Champions,1,"Mailed, never redeemed",4,3,5,4,25-34,200-249K,5+
+977,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+978,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+979,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,35-49K,2
+980,Potential Loyalists,3,Not mailed,4,2,3,2,Unknown,Unknown,Unknown
+981,Potential Loyalists,3,Not mailed,5,2,2,1,45-54,25-34K,2
+982,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,35-49K,4
+983,Champions,1,"Mailed, redeemed",4,5,4,2,45-54,35-49K,3
+984,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,5,Unknown,Unknown,Unknown
+985,Loyal Customers,2,Not mailed,3,4,3,5,Unknown,Unknown,Unknown
+986,Loyal Customers,2,"Mailed, never redeemed",3,3,3,5,25-34,35-49K,1
+987,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+988,At Risk,5,"Mailed, never redeemed",2,4,4,14,Unknown,Unknown,Unknown
+989,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+990,Lost Customers,7,Not mailed,1,1,1,80,Unknown,Unknown,Unknown
+991,Lost Customers,7,Not mailed,1,2,3,42,Unknown,Unknown,Unknown
+992,Loyal Customers,2,Not mailed,3,4,2,5,45-54,35-49K,3
+993,Champions,1,"Mailed, redeemed",4,4,4,3,55-64,50-74K,5+
+994,Potential Loyalists,3,Not mailed,4,1,2,3,Unknown,Unknown,Unknown
+995,Lost Customers,7,"Mailed, never redeemed",1,1,2,168,Unknown,Unknown,Unknown
+996,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,55-64,25-34K,2
+997,At Risk,5,"Mailed, never redeemed",2,3,4,15,45-54,75-99K,1
+998,Loyal Customers,2,"Mailed, redeemed",3,5,5,6,Unknown,Unknown,Unknown
+999,Hibernating,6,"Mailed, never redeemed",2,2,3,10,Unknown,Unknown,Unknown
+1000,Champions,1,"Mailed, redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1001,Loyal Customers,2,"Mailed, never redeemed",4,3,4,4,45-54,50-74K,1
+1002,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1003,Lost Customers,7,"Mailed, never redeemed",1,2,3,30,35-44,25-34K,1
+1004,Champions,1,"Mailed, never redeemed",4,5,4,2,25-34,15-24K,1
+1005,At Risk,5,"Mailed, redeemed",2,5,4,11,Unknown,Unknown,Unknown
+1006,Hibernating,6,Not mailed,2,1,1,17,Unknown,Unknown,Unknown
+1007,At Risk,5,"Mailed, never redeemed",2,4,2,13,Unknown,Unknown,Unknown
+1008,Hibernating,6,Not mailed,2,2,2,14,Unknown,Unknown,Unknown
+1009,Lost Customers,7,Not mailed,1,2,1,64,Unknown,Unknown,Unknown
+1010,Champions,1,"Mailed, never redeemed",4,4,4,4,Unknown,Unknown,Unknown
+1011,Loyal Customers,2,"Mailed, redeemed",3,4,4,8,Unknown,Unknown,Unknown
+1012,At Risk,5,"Mailed, redeemed",1,4,3,41,35-44,35-49K,5+
+1013,Lost Customers,7,Not mailed,1,1,1,61,Unknown,Unknown,Unknown
+1014,Champions,1,"Mailed, never redeemed",4,5,4,2,45-54,15-24K,4
+1015,At Risk,5,"Mailed, redeemed",2,3,4,10,45-54,50-74K,1
+1016,At Risk,5,"Mailed, never redeemed",2,2,4,18,Unknown,Unknown,Unknown
+1017,Loyal Customers,2,"Mailed, redeemed",5,3,4,1,Unknown,Unknown,Unknown
+1018,Loyal Customers,2,"Mailed, never redeemed",3,4,3,6,45-54,35-49K,5+
+1019,Potential Loyalists,3,"Mailed, never redeemed",4,2,2,4,Unknown,Unknown,Unknown
+1020,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,25-34K,2
+1021,Loyal Customers,2,"Mailed, never redeemed",4,4,2,3,35-44,50-74K,5+
+1022,Lost Customers,7,Not mailed,1,1,1,69,Unknown,Unknown,Unknown
+1023,Loyal Customers,2,Not mailed,3,5,5,9,Unknown,Unknown,Unknown
+1024,At Risk,5,"Mailed, redeemed",2,4,5,11,25-34,Under 15K,4
+1025,At Risk,5,"Mailed, never redeemed",2,4,4,18,Unknown,Unknown,Unknown
+1026,Lost Customers,7,Not mailed,1,1,1,219,Unknown,Unknown,Unknown
+1027,Lost Customers,7,Not mailed,1,2,2,41,Unknown,Unknown,Unknown
+1028,Lost Customers,7,Not mailed,1,1,1,92,Unknown,Unknown,Unknown
+1029,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1030,Potential Loyalists,3,Not mailed,3,1,2,9,Unknown,Unknown,Unknown
+1031,At Risk,5,"Mailed, never redeemed",1,4,4,93,35-44,75-99K,2
+1032,At Risk,5,"Mailed, never redeemed",2,4,4,14,Unknown,Unknown,Unknown
+1033,Hibernating,6,Not mailed,2,1,2,10,Unknown,Unknown,Unknown
+1034,Potential Loyalists,3,"Mailed, never redeemed",3,2,1,6,Unknown,Unknown,Unknown
+1035,Lost Customers,7,Not mailed,1,1,1,243,Unknown,Unknown,Unknown
+1036,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+1037,Hibernating,6,Not mailed,2,2,2,12,Unknown,Unknown,Unknown
+1038,At Risk,5,"Mailed, never redeemed",1,5,2,52,55-64,Under 15K,1
+1039,Loyal Customers,2,"Mailed, redeemed",4,3,4,2,Unknown,Unknown,Unknown
+1040,At Risk,5,"Mailed, redeemed",2,5,5,11,25-34,100-124K,1
+1041,Champions,1,"Mailed, never redeemed",5,5,5,1,25-34,35-49K,1
+1042,Champions,1,"Mailed, never redeemed",4,5,4,4,25-34,75-99K,2
+1043,Lost Customers,7,Not mailed,1,1,2,107,Unknown,Unknown,Unknown
+1044,Hibernating,6,Not mailed,2,1,1,23,Unknown,Unknown,Unknown
+1045,Champions,1,"Mailed, never redeemed",5,5,4,1,25-34,Under 15K,2
+1046,Champions,1,"Mailed, never redeemed",4,5,4,2,Unknown,Unknown,Unknown
+1047,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,Unknown,Unknown,Unknown
+1048,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,Unknown,Unknown,Unknown
+1049,Hibernating,6,Not mailed,2,3,2,18,Unknown,Unknown,Unknown
+1050,Champions,1,"Mailed, never redeemed",4,4,5,3,Unknown,Unknown,Unknown
+1051,Lost Customers,7,Not mailed,1,2,2,29,Unknown,Unknown,Unknown
+1053,Champions,1,"Mailed, never redeemed",4,4,5,4,55-64,100-124K,2
+1054,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1055,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,9,Unknown,Unknown,Unknown
+1056,Loyal Customers,2,"Mailed, never redeemed",4,3,4,4,Unknown,Unknown,Unknown
+1057,Champions,1,"Mailed, never redeemed",4,5,5,3,35-44,50-74K,1
+1058,Champions,1,"Mailed, never redeemed",4,5,4,4,Unknown,Unknown,Unknown
+1059,Lost Customers,7,Not mailed,1,1,1,95,Unknown,Unknown,Unknown
+1060,Loyal Customers,2,"Mailed, never redeemed",3,2,5,9,35-44,35-49K,2
+1061,Champions,1,"Mailed, never redeemed",5,4,5,1,Unknown,Unknown,Unknown
+1062,Loyal Customers,2,"Mailed, never redeemed",5,5,2,1,65+,15-24K,2
+1063,Lost Customers,7,Not mailed,1,1,1,29,Unknown,Unknown,Unknown
+1064,At Risk,5,"Mailed, redeemed",2,2,4,10,Unknown,Unknown,Unknown
+1065,At Risk,5,"Mailed, never redeemed",2,2,4,21,Unknown,Unknown,Unknown
+1066,Champions,1,"Mailed, redeemed",4,5,4,3,35-44,25-34K,2
+1067,At Risk,5,"Mailed, never redeemed",2,3,4,11,Unknown,Unknown,Unknown
+1068,Potential Loyalists,3,Not mailed,3,2,2,5,Unknown,Unknown,Unknown
+1069,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,25-34,35-49K,2
+1070,Loyal Customers,2,"Mailed, never redeemed",3,4,4,6,35-44,50-74K,2
+1071,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+1072,Loyal Customers,2,"Mailed, never redeemed",4,3,4,2,Unknown,Unknown,Unknown
+1073,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1074,Loyal Customers,2,"Mailed, redeemed",3,4,5,9,45-54,35-49K,4
+1075,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,2,Unknown,Unknown,Unknown
+1076,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,25-34,35-49K,2
+1077,Potential Loyalists,3,Not mailed,3,2,3,5,Unknown,Unknown,Unknown
+1078,At Risk,5,"Mailed, never redeemed",2,5,5,18,Unknown,Unknown,Unknown
+1079,Lost Customers,7,Not mailed,1,2,1,105,Unknown,Unknown,Unknown
+1080,Potential Loyalists,3,Not mailed,5,3,2,1,Unknown,Unknown,Unknown
+1081,Champions,1,"Mailed, redeemed",4,4,5,2,55-64,75-99K,2
+1082,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,45-54,35-49K,1
+1083,Loyal Customers,2,"Mailed, redeemed",4,3,3,2,Unknown,Unknown,Unknown
+1084,Champions,1,"Mailed, never redeemed",5,5,3,1,25-34,35-49K,3
+1085,Loyal Customers,2,"Mailed, never redeemed",3,4,5,6,Unknown,Unknown,Unknown
+1086,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1087,At Risk,5,"Mailed, never redeemed",2,4,4,20,Unknown,Unknown,Unknown
+1088,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,Unknown,Unknown,Unknown
+1089,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,2,Unknown,Unknown,Unknown
+1090,Hibernating,6,Not mailed,2,1,1,18,Unknown,Unknown,Unknown
+1091,At Risk,5,"Mailed, never redeemed",2,3,4,14,45-54,75-99K,2
+1092,Hibernating,6,Not mailed,2,2,2,13,Unknown,Unknown,Unknown
+1093,Lost Customers,7,Not mailed,1,1,1,40,Unknown,Unknown,Unknown
+1094,At Risk,5,"Mailed, never redeemed",2,4,5,19,45-54,75-99K,5+
+1095,Potential Loyalists,3,Not mailed,3,2,1,6,Unknown,Unknown,Unknown
+1096,Lost Customers,7,Not mailed,1,1,1,36,Unknown,Unknown,Unknown
+1097,At Risk,5,"Mailed, never redeemed",2,4,5,10,Unknown,Unknown,Unknown
+1098,Champions,1,"Mailed, redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1099,Potential Loyalists,3,Not mailed,4,1,1,2,Unknown,Unknown,Unknown
+1100,Hibernating,6,Not mailed,2,1,1,19,Unknown,Unknown,Unknown
+1101,Potential Loyalists,3,Not mailed,3,1,1,9,Unknown,Unknown,Unknown
+1102,At Risk,5,"Mailed, never redeemed",2,3,3,10,Unknown,Unknown,Unknown
+1103,Loyal Customers,2,"Mailed, never redeemed",3,5,5,9,35-44,50-74K,3
+1104,Loyal Customers,2,"Mailed, never redeemed",3,4,4,6,Unknown,Unknown,Unknown
+1106,Potential Loyalists,3,Not mailed,3,2,2,9,Unknown,Unknown,Unknown
+1107,Potential Loyalists,3,Not mailed,4,1,2,2,Unknown,Unknown,Unknown
+1108,Lost Customers,7,Not mailed,1,1,1,40,Unknown,Unknown,Unknown
+1109,Loyal Customers,2,Not mailed,5,3,4,1,Unknown,Unknown,Unknown
+1110,Champions,1,Not mailed,5,5,5,1,Unknown,Unknown,Unknown
+1111,Loyal Customers,2,"Mailed, never redeemed",3,5,5,6,Unknown,Unknown,Unknown
+1112,Hibernating,6,Not mailed,2,2,3,13,Unknown,Unknown,Unknown
+1113,Champions,1,"Mailed, redeemed",4,4,4,4,45-54,50-74K,3
+1114,Lost Customers,7,Not mailed,1,2,2,32,Unknown,Unknown,Unknown
+1115,Lost Customers,7,Not mailed,1,2,2,59,Unknown,Unknown,Unknown
+1116,Lost Customers,7,"Mailed, never redeemed",1,2,2,27,Unknown,Unknown,Unknown
+1117,At Risk,5,"Mailed, never redeemed",1,4,4,26,Unknown,Unknown,Unknown
+1118,Lost Customers,7,Not mailed,1,1,2,55,Unknown,Unknown,Unknown
+1119,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,Unknown,Unknown,Unknown
+1120,Lost Customers,7,"Mailed, never redeemed",1,3,2,26,35-44,Under 15K,4
+1121,Hibernating,6,"Mailed, never redeemed",2,2,3,14,Unknown,Unknown,Unknown
+1122,Lost Customers,7,"Mailed, never redeemed",1,2,2,152,Unknown,Unknown,Unknown
+1123,At Risk,5,"Mailed, never redeemed",2,3,4,12,55-64,15-24K,2
+1124,At Risk,5,"Mailed, never redeemed",1,3,3,27,Unknown,Unknown,Unknown
+1125,Loyal Customers,2,"Mailed, never redeemed",4,4,2,3,Unknown,Unknown,Unknown
+1126,Lost Customers,7,"Mailed, never redeemed",1,1,3,40,Unknown,Unknown,Unknown
+1127,Hibernating,6,"Mailed, never redeemed",2,2,3,13,Unknown,Unknown,Unknown
+1128,Champions,1,"Mailed, never redeemed",4,5,3,3,25-34,75-99K,3
+1129,Loyal Customers,2,Not mailed,5,3,3,1,Unknown,Unknown,Unknown
+1130,Champions,1,"Mailed, redeemed",5,5,4,1,55-64,25-34K,3
+1131,Champions,1,"Mailed, never redeemed",5,4,4,1,45-54,50-74K,3
+1132,Hibernating,6,"Mailed, never redeemed",2,2,3,15,Unknown,Unknown,Unknown
+1133,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,Unknown,Unknown,Unknown
+1134,At Risk,5,"Mailed, never redeemed",2,3,5,13,Unknown,Unknown,Unknown
+1135,Hibernating,6,Not mailed,2,2,1,17,45-54,50-74K,2
+1136,Potential Loyalists,3,"Mailed, never redeemed",4,2,2,4,Unknown,Unknown,Unknown
+1137,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,65+,35-49K,1
+1138,Champions,1,"Mailed, never redeemed",4,5,4,3,35-44,15-24K,2
+1139,At Risk,5,"Mailed, never redeemed",1,3,5,35,Unknown,Unknown,Unknown
+1140,Hibernating,6,Not mailed,2,2,3,14,Unknown,Unknown,Unknown
+1141,Hibernating,6,"Mailed, never redeemed",2,3,2,14,Unknown,Unknown,Unknown
+1142,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,50-74K,2
+1143,Hibernating,6,Not mailed,2,1,1,14,Unknown,Unknown,Unknown
+1144,Lost Customers,7,Not mailed,1,1,1,148,Unknown,Unknown,Unknown
+1145,At Risk,5,"Mailed, never redeemed",1,3,4,43,Unknown,Unknown,Unknown
+1146,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,35-49K,4
+1147,At Risk,5,Not mailed,2,2,4,22,19-24,25-34K,2
+1148,Hibernating,6,Not mailed,2,2,1,19,Unknown,Unknown,Unknown
+1149,Potential Loyalists,3,Not mailed,3,1,1,9,Unknown,Unknown,Unknown
+1150,Lost Customers,7,Not mailed,1,1,2,98,Unknown,Unknown,Unknown
+1151,Champions,1,"Mailed, never redeemed",5,5,4,1,45-54,Under 15K,1
+1152,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+1153,Lost Customers,7,"Mailed, never redeemed",1,2,2,51,Unknown,Unknown,Unknown
+1154,Champions,1,"Mailed, never redeemed",4,4,4,2,45-54,35-49K,2
+1155,Potential Loyalists,3,Not mailed,4,2,3,2,Unknown,Unknown,Unknown
+1156,Hibernating,6,Not mailed,2,2,2,12,Unknown,Unknown,Unknown
+1157,Loyal Customers,2,"Mailed, never redeemed",4,4,3,4,Unknown,Unknown,Unknown
+1158,Champions,1,"Mailed, never redeemed",5,5,4,1,45-54,15-24K,2
+1159,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,45-54,15-24K,2
+1160,Champions,1,"Mailed, never redeemed",5,4,4,1,65+,35-49K,1
+1161,Hibernating,6,Not mailed,2,2,2,17,Unknown,Unknown,Unknown
+1162,Lost Customers,7,Not mailed,1,1,1,153,Unknown,Unknown,Unknown
+1163,Loyal Customers,2,"Mailed, never redeemed",3,4,4,8,35-44,Under 15K,1
+1164,Champions,1,"Mailed, never redeemed",4,4,4,2,25-34,15-24K,1
+1165,Potential Loyalists,3,"Mailed, never redeemed",4,2,2,4,Unknown,Unknown,Unknown
+1166,Champions,1,"Mailed, redeemed",4,5,5,2,45-54,125-149K,3
+1167,Loyal Customers,2,"Mailed, redeemed",3,4,5,5,35-44,50-74K,4
+1168,Potential Loyalists,3,Not mailed,3,3,2,6,Unknown,Unknown,Unknown
+1169,Champions,1,"Mailed, never redeemed",4,4,4,4,19-24,15-24K,2
+1170,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+1171,Lost Customers,7,Not mailed,1,2,2,26,Unknown,Unknown,Unknown
+1172,Champions,1,"Mailed, never redeemed",5,5,5,1,25-34,50-74K,1
+1173,Hibernating,6,Not mailed,2,2,2,13,Unknown,Unknown,Unknown
+1174,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,25-34,Under 15K,5+
+1175,At Risk,5,"Mailed, redeemed",2,4,5,19,25-34,50-74K,2
+1176,New Customers,4,Not mailed,1,1,1,59,Unknown,Unknown,Unknown
+1177,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+1178,Champions,1,"Mailed, never redeemed",5,5,4,1,45-54,15-24K,1
+1179,Champions,1,"Mailed, never redeemed",4,5,5,2,35-44,50-74K,2
+1180,Champions,1,"Mailed, never redeemed",4,5,5,3,Unknown,Unknown,Unknown
+1181,Loyal Customers,2,"Mailed, never redeemed",3,3,3,6,Unknown,Unknown,Unknown
+1182,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,5,Unknown,Unknown,Unknown
+1185,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1186,Champions,1,"Mailed, never redeemed",4,3,5,4,45-54,50-74K,5+
+1187,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+1188,Champions,1,"Mailed, never redeemed",4,4,4,2,45-54,35-49K,1
+1189,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1190,Champions,1,"Mailed, never redeemed",5,5,4,1,25-34,35-49K,2
+1191,At Risk,5,"Mailed, never redeemed",2,4,3,18,Unknown,Unknown,Unknown
+1192,Potential Loyalists,3,Not mailed,5,3,2,1,Unknown,Unknown,Unknown
+1193,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,Unknown,Unknown,Unknown
+1194,Hibernating,6,Not mailed,2,2,2,22,Unknown,Unknown,Unknown
+1195,Lost Customers,7,Not mailed,1,2,2,28,Unknown,Unknown,Unknown
+1196,Hibernating,6,Not mailed,2,1,3,17,Unknown,Unknown,Unknown
+1197,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,150-174K,2
+1198,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+1200,Lost Customers,7,Not mailed,1,2,3,29,Unknown,Unknown,Unknown
+1201,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+1202,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+1203,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1204,At Risk,5,"Mailed, never redeemed",2,3,3,14,Unknown,Unknown,Unknown
+1205,At Risk,5,Not mailed,2,4,4,11,Unknown,Unknown,Unknown
+1206,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+1207,Loyal Customers,2,"Mailed, never redeemed",3,4,2,8,Unknown,Unknown,Unknown
+1208,Potential Loyalists,3,Not mailed,4,3,2,4,Unknown,Unknown,Unknown
+1209,Hibernating,6,Not mailed,2,1,1,23,Unknown,Unknown,Unknown
+1210,Hibernating,6,Not mailed,2,2,2,16,Unknown,Unknown,Unknown
+1211,Champions,1,"Mailed, never redeemed",5,4,5,1,Unknown,Unknown,Unknown
+1212,Lost Customers,7,Not mailed,1,1,1,356,Unknown,Unknown,Unknown
+1213,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+1214,Lost Customers,7,Not mailed,1,1,1,110,Unknown,Unknown,Unknown
+1215,Potential Loyalists,3,Not mailed,4,1,1,2,Unknown,Unknown,Unknown
+1216,Champions,1,"Mailed, never redeemed",4,4,5,2,Unknown,Unknown,Unknown
+1217,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,2,Unknown,Unknown,Unknown
+1218,Champions,1,"Mailed, never redeemed",4,4,4,3,45-54,35-49K,4
+1219,Loyal Customers,2,"Mailed, never redeemed",3,4,2,5,19-24,15-24K,3
+1220,Hibernating,6,Not mailed,2,2,1,18,Unknown,Unknown,Unknown
+1221,Potential Loyalists,3,Not mailed,3,1,1,5,Unknown,Unknown,Unknown
+1222,Champions,1,"Mailed, never redeemed",4,5,5,3,45-54,15-24K,1
+1223,Hibernating,6,"Mailed, never redeemed",2,2,3,13,Unknown,Unknown,Unknown
+1224,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+1225,Potential Loyalists,3,Not mailed,5,3,2,1,Unknown,Unknown,Unknown
+1226,Champions,1,"Mailed, never redeemed",4,3,5,2,25-34,35-49K,3
+1227,At Risk,5,"Mailed, never redeemed",2,4,4,23,Unknown,Unknown,Unknown
+1228,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,100-124K,1
+1229,Champions,1,"Mailed, redeemed",5,5,5,1,55-64,150-174K,2
+1230,Lost Customers,7,Not mailed,1,1,1,36,Unknown,Unknown,Unknown
+1231,At Risk,5,Not mailed,2,3,3,10,Unknown,Unknown,Unknown
+1232,Lost Customers,7,Not mailed,1,2,2,105,Unknown,Unknown,Unknown
+1233,Lost Customers,7,Not mailed,1,1,2,72,Unknown,Unknown,Unknown
+1234,Champions,1,"Mailed, never redeemed",4,4,5,3,45-54,35-49K,2
+1235,Lost Customers,7,Not mailed,1,1,2,69,Unknown,Unknown,Unknown
+1236,Champions,1,"Mailed, never redeemed",5,5,4,1,35-44,50-74K,3
+1237,Lost Customers,7,"Mailed, never redeemed",1,1,2,29,Unknown,Unknown,Unknown
+1238,Lost Customers,7,"Mailed, redeemed",1,1,3,50,Unknown,Unknown,Unknown
+1239,Lost Customers,7,"Mailed, never redeemed",1,1,2,29,Unknown,Unknown,Unknown
+1240,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,Under 15K,2
+1241,Potential Loyalists,3,Not mailed,4,3,2,4,Unknown,Unknown,Unknown
+1242,Lost Customers,7,Not mailed,1,1,1,61,Unknown,Unknown,Unknown
+1243,Lost Customers,7,Not mailed,1,1,1,56,Unknown,Unknown,Unknown
+1244,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+1245,Champions,1,"Mailed, never redeemed",4,5,4,3,Unknown,Unknown,Unknown
+1246,Loyal Customers,2,"Mailed, never redeemed",3,3,4,5,Unknown,Unknown,Unknown
+1247,Champions,1,"Mailed, redeemed",4,4,5,4,35-44,35-49K,2
+1248,At Risk,5,"Mailed, redeemed",2,4,5,11,45-54,50-74K,2
+1249,Hibernating,6,Not mailed,2,1,1,16,Unknown,Unknown,Unknown
+1250,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+1251,Lost Customers,7,"Mailed, never redeemed",1,2,1,28,Unknown,Unknown,Unknown
+1252,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1253,New Customers,4,Not mailed,1,1,1,28,Unknown,Unknown,Unknown
+1254,Hibernating,6,Not mailed,2,1,1,12,Unknown,Unknown,Unknown
+1255,Hibernating,6,Not mailed,2,1,1,14,Unknown,Unknown,Unknown
+1256,Loyal Customers,2,"Mailed, redeemed",3,4,4,9,45-54,50-74K,2
+1257,Hibernating,6,"Mailed, never redeemed",2,2,3,15,45-54,50-74K,3
+1258,Champions,1,"Mailed, never redeemed",4,5,4,2,45-54,75-99K,1
+1259,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,5,Unknown,Unknown,Unknown
+1260,Loyal Customers,2,"Mailed, never redeemed",3,4,5,5,65+,50-74K,1
+1261,Champions,1,"Mailed, redeemed",4,5,4,2,45-54,25-34K,2
+1262,Lost Customers,7,Not mailed,1,1,1,242,Unknown,Unknown,Unknown
+1263,At Risk,5,"Mailed, never redeemed",2,4,4,16,25-34,15-24K,1
+1264,Champions,1,"Mailed, never redeemed",4,4,5,4,45-54,15-24K,1
+1265,At Risk,5,"Mailed, never redeemed",2,3,3,19,Unknown,Unknown,Unknown
+1266,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,Unknown,Unknown,Unknown
+1267,Loyal Customers,2,Not mailed,4,3,3,4,25-34,75-99K,1
+1268,Loyal Customers,2,Not mailed,3,3,3,9,35-44,Under 15K,4
+1269,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,Unknown,Unknown,Unknown
+1270,At Risk,5,"Mailed, never redeemed",1,3,4,34,45-54,15-24K,1
+1271,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1272,Champions,1,"Mailed, never redeemed",4,5,5,3,65+,35-49K,2
+1273,New Customers,4,Not mailed,2,1,1,17,Unknown,Unknown,Unknown
+1274,Champions,1,Not mailed,4,5,5,2,Unknown,Unknown,Unknown
+1275,Lost Customers,7,Not mailed,1,1,1,359,Unknown,Unknown,Unknown
+1276,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+1277,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1278,Hibernating,6,Not mailed,2,1,2,14,Unknown,Unknown,Unknown
+1279,Loyal Customers,2,"Mailed, never redeemed",3,5,5,8,Unknown,Unknown,Unknown
+1280,Lost Customers,7,Not mailed,1,1,1,82,Unknown,Unknown,Unknown
+1281,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+1282,Loyal Customers,2,"Mailed, never redeemed",3,5,5,8,Unknown,Unknown,Unknown
+1283,Hibernating,6,Not mailed,2,3,1,19,Unknown,Unknown,Unknown
+1284,Champions,1,"Mailed, never redeemed",5,5,3,1,Unknown,Unknown,Unknown
+1285,Loyal Customers,2,"Mailed, redeemed",3,4,5,5,25-34,25-34K,3
+1286,Lost Customers,7,Not mailed,1,1,1,42,Unknown,Unknown,Unknown
+1287,Loyal Customers,2,"Mailed, redeemed",4,4,3,3,Unknown,Unknown,Unknown
+1288,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,4,Unknown,Unknown,Unknown
+1289,Champions,1,"Mailed, never redeemed",5,5,3,1,Unknown,Unknown,Unknown
+1290,Potential Loyalists,3,Not mailed,4,2,2,4,Unknown,Unknown,Unknown
+1291,Loyal Customers,2,"Mailed, never redeemed",3,4,4,5,55-64,35-49K,2
+1292,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+1293,Champions,1,"Mailed, never redeemed",4,5,4,4,Unknown,Unknown,Unknown
+1294,Loyal Customers,2,"Mailed, redeemed",3,2,5,6,Unknown,Unknown,Unknown
+1295,Loyal Customers,2,Not mailed,4,3,3,3,Unknown,Unknown,Unknown
+1296,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,65+,25-34K,2
+1297,Champions,1,"Mailed, never redeemed",5,5,4,1,35-44,75-99K,1
+1298,Loyal Customers,2,Not mailed,4,3,3,3,Unknown,Unknown,Unknown
+1299,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,15-24K,4
+1300,Loyal Customers,2,"Mailed, never redeemed",4,3,4,2,45-54,50-74K,4
+1301,Lost Customers,7,"Mailed, never redeemed",1,3,2,72,Unknown,Unknown,Unknown
+1302,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1303,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1304,Loyal Customers,2,"Mailed, never redeemed",3,4,2,9,Unknown,Unknown,Unknown
+1305,Champions,1,"Mailed, redeemed",4,5,5,4,19-24,Under 15K,2
+1306,Champions,1,"Mailed, never redeemed",4,5,4,4,45-54,Under 15K,1
+1307,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,Unknown,Unknown,Unknown
+1308,Lost Customers,7,Not mailed,1,1,1,71,Unknown,Unknown,Unknown
+1309,Lost Customers,7,Not mailed,1,1,1,100,Unknown,Unknown,Unknown
+1310,Hibernating,6,Not mailed,2,2,2,21,Unknown,Unknown,Unknown
+1311,Lost Customers,7,Not mailed,1,1,1,43,Unknown,Unknown,Unknown
+1312,Loyal Customers,2,"Mailed, never redeemed",3,4,4,8,Unknown,Unknown,Unknown
+1313,Hibernating,6,Not mailed,2,2,2,13,Unknown,Unknown,Unknown
+1314,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1315,Lost Customers,7,Not mailed,1,1,2,26,Unknown,Unknown,Unknown
+1316,Loyal Customers,2,"Mailed, never redeemed",4,3,4,4,55-64,35-49K,2
+1317,Champions,1,"Mailed, never redeemed",4,5,4,4,Unknown,Unknown,Unknown
+1318,Champions,1,"Mailed, redeemed",4,3,5,2,65+,50-74K,2
+1319,Lost Customers,7,"Mailed, never redeemed",1,2,2,26,Unknown,Unknown,Unknown
+1320,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+1321,Champions,1,"Mailed, never redeemed",5,5,3,1,19-24,35-49K,2
+1322,Lost Customers,7,Not mailed,1,1,1,184,Unknown,Unknown,Unknown
+1323,Lost Customers,7,Not mailed,1,1,1,88,Unknown,Unknown,Unknown
+1324,Hibernating,6,Not mailed,2,2,3,21,Unknown,Unknown,Unknown
+1325,Loyal Customers,2,"Mailed, never redeemed",4,3,4,2,Unknown,Unknown,Unknown
+1326,Champions,1,"Mailed, redeemed",4,5,5,2,45-54,Under 15K,1
+1327,Lost Customers,7,Not mailed,1,1,1,241,Unknown,Unknown,Unknown
+1328,At Risk,5,Not mailed,2,4,3,10,Unknown,Unknown,Unknown
+1329,Hibernating,6,Not mailed,2,2,3,13,Unknown,Unknown,Unknown
+1330,At Risk,5,"Mailed, never redeemed",2,3,3,11,Unknown,Unknown,Unknown
+1331,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,4,Unknown,Unknown,Unknown
+1332,Loyal Customers,2,Not mailed,5,3,3,1,Unknown,Unknown,Unknown
+1333,Champions,1,"Mailed, redeemed",4,4,5,2,45-54,125-149K,4
+1334,Lost Customers,7,Not mailed,1,2,1,44,Unknown,Unknown,Unknown
+1335,Hibernating,6,Not mailed,2,2,2,19,Unknown,Unknown,Unknown
+1336,Champions,1,"Mailed, never redeemed",4,4,5,2,Unknown,Unknown,Unknown
+1337,Champions,1,"Mailed, redeemed",4,5,5,2,45-54,50-74K,4
+1338,Champions,1,Not mailed,4,5,3,3,Unknown,Unknown,Unknown
+1339,Lost Customers,7,Not mailed,1,1,1,42,Unknown,Unknown,Unknown
+1340,Potential Loyalists,3,Not mailed,3,3,1,8,Unknown,Unknown,Unknown
+1341,Hibernating,6,Not mailed,2,1,1,13,Unknown,Unknown,Unknown
+1342,Hibernating,6,Not mailed,2,1,1,13,Unknown,Unknown,Unknown
+1343,Lost Customers,7,Not mailed,1,1,1,238,Unknown,Unknown,Unknown
+1344,Lost Customers,7,"Mailed, never redeemed",1,1,3,30,Unknown,Unknown,Unknown
+1345,Potential Loyalists,3,"Mailed, never redeemed",4,2,2,2,Unknown,Unknown,Unknown
+1346,Potential Loyalists,3,Not mailed,3,3,2,9,Unknown,Unknown,Unknown
+1347,Loyal Customers,2,"Mailed, redeemed",3,4,4,8,Unknown,Unknown,Unknown
+1348,Hibernating,6,Not mailed,2,1,1,24,Unknown,Unknown,Unknown
+1349,At Risk,5,"Mailed, never redeemed",1,5,5,34,Unknown,Unknown,Unknown
+1350,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+1351,Hibernating,6,"Mailed, never redeemed",2,3,1,10,Unknown,Unknown,Unknown
+1352,Champions,1,"Mailed, never redeemed",4,4,5,2,35-44,75-99K,2
+1353,Champions,1,"Mailed, never redeemed",4,4,4,2,Unknown,Unknown,Unknown
+1354,Champions,1,"Mailed, never redeemed",4,4,4,3,65+,15-24K,2
+1355,New Customers,4,Not mailed,1,1,1,44,Unknown,Unknown,Unknown
+1356,At Risk,5,"Mailed, redeemed",2,3,3,13,Unknown,Unknown,Unknown
+1357,Loyal Customers,2,"Mailed, redeemed",4,3,4,2,55-64,25-34K,2
+1358,Loyal Customers,2,Not mailed,5,4,3,1,Unknown,Unknown,Unknown
+1359,Lost Customers,7,Not mailed,1,3,2,35,Unknown,Unknown,Unknown
+1360,Hibernating,6,Not mailed,2,1,1,14,Unknown,Unknown,Unknown
+1361,Lost Customers,7,Not mailed,1,1,1,177,Unknown,Unknown,Unknown
+1362,Loyal Customers,2,Not mailed,5,3,3,1,Unknown,Unknown,Unknown
+1363,At Risk,5,"Mailed, never redeemed",1,3,4,29,25-34,15-24K,2
+1364,Loyal Customers,2,"Mailed, redeemed",5,4,3,1,65+,100-124K,1
+1365,Lost Customers,7,Not mailed,1,1,1,261,Unknown,Unknown,Unknown
+1366,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+1367,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,75-99K,3
+1368,At Risk,5,Not mailed,2,2,4,22,Unknown,Unknown,Unknown
+1369,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,25-34,Under 15K,1
+1370,Champions,1,"Mailed, never redeemed",5,3,5,1,65+,25-34K,2
+1371,Lost Customers,7,Not mailed,1,2,2,119,Unknown,Unknown,Unknown
+1372,Lost Customers,7,Not mailed,1,1,2,54,Unknown,Unknown,Unknown
+1373,Potential Loyalists,3,Not mailed,4,2,1,4,Unknown,Unknown,Unknown
+1374,Champions,1,"Mailed, never redeemed",4,4,4,2,Unknown,Unknown,Unknown
+1375,At Risk,5,"Mailed, never redeemed",2,4,4,12,Unknown,Unknown,Unknown
+1376,Champions,1,"Mailed, redeemed",5,5,5,1,55-64,50-74K,1
+1377,Hibernating,6,Not mailed,2,1,2,16,Unknown,Unknown,Unknown
+1378,Champions,1,"Mailed, never redeemed",5,4,5,1,25-34,100-124K,1
+1379,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1380,Lost Customers,7,Not mailed,1,1,1,39,Unknown,Unknown,Unknown
+1381,Hibernating,6,Not mailed,2,2,1,18,Unknown,Unknown,Unknown
+1382,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,45-54,50-74K,2
+1383,Loyal Customers,2,"Mailed, never redeemed",3,4,2,6,Unknown,Unknown,Unknown
+1384,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1385,Loyal Customers,2,"Mailed, never redeemed",3,3,4,8,Unknown,Unknown,Unknown
+1386,Lost Customers,7,Not mailed,1,1,1,226,Unknown,Unknown,Unknown
+1387,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+1388,Loyal Customers,2,"Mailed, never redeemed",3,4,5,9,35-44,100-124K,3
+1389,Potential Loyalists,3,"Mailed, never redeemed",3,2,3,6,65+,100-124K,2
+1390,At Risk,5,"Mailed, never redeemed",2,5,5,15,Unknown,Unknown,Unknown
+1391,Loyal Customers,2,"Mailed, never redeemed",3,4,5,8,45-54,50-74K,2
+1392,At Risk,5,"Mailed, never redeemed",2,3,3,17,Unknown,Unknown,Unknown
+1393,At Risk,5,"Mailed, redeemed",2,5,5,13,35-44,150-174K,1
+1394,Loyal Customers,2,"Mailed, redeemed",3,4,4,6,45-54,50-74K,2
+1395,Potential Loyalists,3,Not mailed,4,2,2,3,Unknown,Unknown,Unknown
+1396,At Risk,5,"Mailed, redeemed",1,5,5,30,65+,125-149K,2
+1397,Champions,1,"Mailed, redeemed",4,5,5,2,45-54,35-49K,1
+1398,Lost Customers,7,Not mailed,1,1,1,44,Unknown,Unknown,Unknown
+1399,Hibernating,6,Not mailed,2,2,2,16,Unknown,Unknown,Unknown
+1400,Lost Customers,7,Not mailed,1,1,1,27,Unknown,Unknown,Unknown
+1401,Hibernating,6,Not mailed,2,3,2,14,Unknown,Unknown,Unknown
+1402,Champions,1,"Mailed, never redeemed",5,5,3,1,55-64,15-24K,1
+1403,At Risk,5,"Mailed, never redeemed",1,4,4,58,Unknown,Unknown,Unknown
+1404,Hibernating,6,Not mailed,2,2,2,15,Unknown,Unknown,Unknown
+1405,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,2,Unknown,Unknown,Unknown
+1406,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1407,Potential Loyalists,3,Not mailed,4,2,3,2,Unknown,Unknown,Unknown
+1408,Lost Customers,7,"Mailed, never redeemed",1,3,2,53,Unknown,Unknown,Unknown
+1409,At Risk,5,"Mailed, never redeemed",2,4,4,12,Unknown,Unknown,Unknown
+1410,Lost Customers,7,Not mailed,1,1,3,46,Unknown,Unknown,Unknown
+1411,Lost Customers,7,Not mailed,1,1,1,207,Unknown,Unknown,Unknown
+1412,Loyal Customers,2,"Mailed, redeemed",3,3,4,8,45-54,50-74K,3
+1413,Lost Customers,7,Not mailed,1,1,1,26,Unknown,Unknown,Unknown
+1414,Hibernating,6,Not mailed,2,1,1,14,Unknown,Unknown,Unknown
+1415,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+1416,Lost Customers,7,Not mailed,1,1,1,44,Unknown,Unknown,Unknown
+1417,Champions,1,"Mailed, redeemed",4,4,5,3,Unknown,Unknown,Unknown
+1418,Loyal Customers,2,"Mailed, never redeemed",3,3,3,5,25-34,35-49K,3
+1419,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,35-49K,1
+1420,At Risk,5,"Mailed, never redeemed",2,3,4,14,Unknown,Unknown,Unknown
+1421,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,50-74K,2
+1422,Lost Customers,7,Not mailed,1,1,1,37,Unknown,Unknown,Unknown
+1423,Loyal Customers,2,"Mailed, redeemed",5,4,3,1,45-54,15-24K,1
+1424,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,9,Unknown,Unknown,Unknown
+1425,Champions,1,"Mailed, never redeemed",4,4,4,4,19-24,50-74K,3
+1426,Potential Loyalists,3,"Mailed, never redeemed",3,1,2,8,Unknown,Unknown,Unknown
+1427,Hibernating,6,Not mailed,2,2,3,10,Unknown,Unknown,Unknown
+1428,Champions,1,"Mailed, redeemed",4,5,5,4,55-64,35-49K,2
+1429,Potential Loyalists,3,"Mailed, redeemed",3,3,2,6,45-54,35-49K,1
+1430,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,35-49K,3
+1431,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,Unknown,Unknown,Unknown
+1432,Hibernating,6,Not mailed,2,1,1,18,Unknown,Unknown,Unknown
+1433,New Customers,4,Not mailed,4,1,1,2,Unknown,Unknown,Unknown
+1434,Champions,1,"Mailed, never redeemed",4,5,4,4,Unknown,Unknown,Unknown
+1435,Lost Customers,7,Not mailed,1,1,1,30,Unknown,Unknown,Unknown
+1436,Lost Customers,7,Not mailed,1,1,1,54,Unknown,Unknown,Unknown
+1437,Loyal Customers,2,"Mailed, redeemed",5,3,4,1,25-34,15-24K,3
+1438,Potential Loyalists,3,"Mailed, never redeemed",3,2,3,9,45-54,Under 15K,1
+1439,Hibernating,6,Not mailed,2,2,1,10,Unknown,Unknown,Unknown
+1440,Loyal Customers,2,"Mailed, never redeemed",3,4,3,6,Unknown,Unknown,Unknown
+1441,Hibernating,6,Not mailed,2,1,1,16,Unknown,Unknown,Unknown
+1442,Lost Customers,7,Not mailed,1,2,1,130,Unknown,Unknown,Unknown
+1443,Loyal Customers,2,"Mailed, never redeemed",4,4,2,3,35-44,150-174K,2
+1444,Lost Customers,7,Not mailed,1,2,1,32,Unknown,Unknown,Unknown
+1445,Loyal Customers,2,"Mailed, never redeemed",3,5,5,6,35-44,Under 15K,2
+1446,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,2,Unknown,Unknown,Unknown
+1447,Hibernating,6,"Mailed, never redeemed",2,2,2,20,Unknown,Unknown,Unknown
+1448,At Risk,5,"Mailed, never redeemed",1,4,3,118,Unknown,Unknown,Unknown
+1449,Hibernating,6,Not mailed,2,2,1,25,Unknown,Unknown,Unknown
+1450,Potential Loyalists,3,Not mailed,4,3,2,4,Unknown,Unknown,Unknown
+1451,Champions,1,"Mailed, redeemed",4,5,5,4,45-54,125-149K,5+
+1452,Champions,1,"Mailed, never redeemed",5,5,3,1,45-54,25-34K,3
+1453,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,125-149K,3
+1454,Champions,1,"Mailed, never redeemed",5,5,5,1,65+,75-99K,2
+1456,Hibernating,6,"Mailed, never redeemed",2,3,2,21,Unknown,Unknown,Unknown
+1457,Loyal Customers,2,Not mailed,4,2,4,2,Unknown,Unknown,Unknown
+1458,Champions,1,"Mailed, redeemed",4,4,4,2,Unknown,Unknown,Unknown
+1459,Champions,1,"Mailed, never redeemed",5,3,5,1,Unknown,Unknown,Unknown
+1460,Potential Loyalists,3,"Mailed, never redeemed",3,2,3,8,Unknown,Unknown,Unknown
+1461,Champions,1,"Mailed, never redeemed",4,5,5,2,35-44,25-34K,2
+1462,Champions,1,"Mailed, redeemed",5,4,5,1,25-34,50-74K,2
+1463,At Risk,5,"Mailed, redeemed",2,4,3,10,Unknown,Unknown,Unknown
+1464,At Risk,5,"Mailed, never redeemed",2,3,3,15,Unknown,Unknown,Unknown
+1465,Potential Loyalists,3,Not mailed,4,2,2,3,Unknown,Unknown,Unknown
+1466,Lost Customers,7,Not mailed,1,1,2,66,Unknown,Unknown,Unknown
+1467,Champions,1,"Mailed, never redeemed",5,5,4,1,35-44,50-74K,4
+1468,At Risk,5,"Mailed, never redeemed",1,3,4,82,65+,75-99K,2
+1469,Lost Customers,7,Not mailed,1,2,2,100,Unknown,Unknown,Unknown
+1470,Loyal Customers,2,"Mailed, never redeemed",3,4,3,6,45-54,35-49K,1
+1471,Potential Loyalists,3,Not mailed,3,2,1,8,Unknown,Unknown,Unknown
+1472,Lost Customers,7,Not mailed,1,1,1,233,Unknown,Unknown,Unknown
+1473,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1474,Loyal Customers,2,"Mailed, never redeemed",3,4,4,8,35-44,50-74K,1
+1475,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,50-74K,1
+1476,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1477,Lost Customers,7,Not mailed,1,1,1,51,Unknown,Unknown,Unknown
+1478,Lost Customers,7,Not mailed,1,1,1,137,Unknown,Unknown,Unknown
+1479,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,15-24K,1
+1480,Lost Customers,7,Not mailed,1,2,1,34,Unknown,Unknown,Unknown
+1481,Champions,1,"Mailed, never redeemed",5,5,4,1,19-24,35-49K,1
+1482,Lost Customers,7,Not mailed,1,1,1,55,Unknown,Unknown,Unknown
+1483,Champions,1,"Mailed, redeemed",4,4,4,3,19-24,Under 15K,1
+1484,Champions,1,"Mailed, never redeemed",4,4,4,4,19-24,35-49K,2
+1485,Potential Loyalists,3,"Mailed, redeemed",3,2,2,8,35-44,50-74K,1
+1486,Lost Customers,7,Not mailed,1,1,1,39,Unknown,Unknown,Unknown
+1487,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1488,Loyal Customers,2,"Mailed, redeemed",3,3,4,8,25-34,50-74K,2
+1489,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1490,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+1491,Champions,1,"Mailed, redeemed",4,5,5,3,65+,35-49K,2
+1492,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,65+,15-24K,2
+1493,Potential Loyalists,3,"Mailed, never redeemed",5,1,1,1,Unknown,Unknown,Unknown
+1494,Loyal Customers,2,"Mailed, redeemed",4,3,3,2,65+,25-34K,1
+1495,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,Unknown,Unknown,Unknown
+1496,Lost Customers,7,Not mailed,1,1,1,170,Unknown,Unknown,Unknown
+1497,Lost Customers,7,Not mailed,1,1,1,54,Unknown,Unknown,Unknown
+1498,Lost Customers,7,Not mailed,1,1,2,37,Unknown,Unknown,Unknown
+1499,Loyal Customers,2,"Mailed, never redeemed",3,3,3,9,55-64,15-24K,2
+1500,Hibernating,6,Not mailed,2,2,2,10,Unknown,Unknown,Unknown
+1501,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1502,Hibernating,6,"Mailed, never redeemed",2,2,2,26,Unknown,Unknown,Unknown
+1503,Potential Loyalists,3,Not mailed,4,1,1,3,Unknown,Unknown,Unknown
+1505,Champions,1,"Mailed, redeemed",4,4,4,2,45-54,25-34K,1
+1506,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,Unknown,Unknown,Unknown
+1507,Potential Loyalists,3,Not mailed,4,1,2,2,Unknown,Unknown,Unknown
+1508,Potential Loyalists,3,"Mailed, redeemed",4,3,2,3,Unknown,Unknown,Unknown
+1509,Champions,1,"Mailed, redeemed",4,5,5,2,45-54,50-74K,2
+1510,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1511,Champions,1,"Mailed, redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1512,Hibernating,6,Not mailed,2,3,2,12,Unknown,Unknown,Unknown
+1513,Hibernating,6,Not mailed,2,2,2,24,Unknown,Unknown,Unknown
+1514,At Risk,5,Not mailed,2,3,3,24,Unknown,Unknown,Unknown
+1515,Loyal Customers,2,"Mailed, never redeemed",4,3,4,4,Unknown,Unknown,Unknown
+1516,Lost Customers,7,Not mailed,1,1,1,154,Unknown,Unknown,Unknown
+1517,Loyal Customers,2,"Mailed, never redeemed",3,4,4,8,45-54,50-74K,4
+1518,Hibernating,6,"Mailed, never redeemed",2,1,2,25,Unknown,Unknown,Unknown
+1519,Loyal Customers,2,Not mailed,4,2,4,2,Unknown,Unknown,Unknown
+1520,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1521,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+1522,Hibernating,6,Not mailed,2,2,2,17,Unknown,Unknown,Unknown
+1523,Lost Customers,7,Not mailed,1,1,1,218,Unknown,Unknown,Unknown
+1524,At Risk,5,"Mailed, never redeemed",1,3,4,29,45-54,35-49K,2
+1525,Potential Loyalists,3,Not mailed,5,2,3,1,Unknown,Unknown,Unknown
+1526,Loyal Customers,2,"Mailed, never redeemed",3,5,4,5,Unknown,Unknown,Unknown
+1527,Champions,1,"Mailed, never redeemed",5,5,5,1,25-34,50-74K,2
+1528,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,125-149K,1
+1529,At Risk,5,"Mailed, redeemed",2,5,5,11,45-54,50-74K,1
+1530,Hibernating,6,"Mailed, never redeemed",2,2,2,14,Unknown,Unknown,Unknown
+1531,Hibernating,6,Not mailed,2,2,2,11,Unknown,Unknown,Unknown
+1532,Hibernating,6,"Mailed, never redeemed",2,1,1,10,Unknown,Unknown,Unknown
+1533,Potential Loyalists,3,Not mailed,3,1,1,9,Unknown,Unknown,Unknown
+1534,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,75-99K,3
+1535,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1536,Loyal Customers,2,"Mailed, never redeemed",3,4,5,6,45-54,50-74K,1
+1537,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,19-24,35-49K,3
+1538,Lost Customers,7,Not mailed,1,1,1,312,Unknown,Unknown,Unknown
+1539,Lost Customers,7,Not mailed,1,1,1,43,Unknown,Unknown,Unknown
+1540,Champions,1,"Mailed, never redeemed",5,5,4,1,45-54,15-24K,4
+1541,Loyal Customers,2,"Mailed, redeemed",3,4,5,8,35-44,50-74K,1
+1542,Loyal Customers,2,"Mailed, never redeemed",3,4,3,9,Unknown,Unknown,Unknown
+1543,Potential Loyalists,3,Not mailed,5,2,3,1,Unknown,Unknown,Unknown
+1544,Hibernating,6,"Mailed, never redeemed",2,1,2,18,Unknown,Unknown,Unknown
+1545,Loyal Customers,2,"Mailed, never redeemed",3,5,4,5,45-54,35-49K,2
+1546,Champions,1,"Mailed, never redeemed",4,4,4,3,Unknown,Unknown,Unknown
+1547,Champions,1,"Mailed, never redeemed",5,5,3,1,Unknown,Unknown,Unknown
+1548,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,9,Unknown,Unknown,Unknown
+1549,Champions,1,"Mailed, never redeemed",5,5,3,1,45-54,15-24K,1
+1550,Loyal Customers,2,Not mailed,4,5,2,2,Unknown,Unknown,Unknown
+1552,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+1553,Lost Customers,7,Not mailed,1,1,1,30,Unknown,Unknown,Unknown
+1554,Lost Customers,7,Not mailed,1,1,1,120,Unknown,Unknown,Unknown
+1555,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,Unknown,Unknown,Unknown
+1556,Champions,1,"Mailed, never redeemed",4,4,4,4,45-54,35-49K,2
+1557,Loyal Customers,2,"Mailed, never redeemed",3,5,5,5,25-34,100-124K,4
+1558,Champions,1,"Mailed, never redeemed",4,4,4,3,Unknown,Unknown,Unknown
+1559,Loyal Customers,2,Not mailed,3,3,3,8,Unknown,Unknown,Unknown
+1560,Potential Loyalists,3,Not mailed,4,2,2,3,Unknown,Unknown,Unknown
+1561,New Customers,4,Not mailed,1,1,1,39,Unknown,Unknown,Unknown
+1562,Lost Customers,7,Not mailed,1,2,2,64,Unknown,Unknown,Unknown
+1563,Champions,1,"Mailed, never redeemed",5,4,4,1,45-54,75-99K,3
+1564,Hibernating,6,Not mailed,2,2,1,15,Unknown,Unknown,Unknown
+1565,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+1566,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,75-99K,2
+1567,Loyal Customers,2,"Mailed, never redeemed",3,5,3,5,45-54,15-24K,1
+1568,Loyal Customers,2,"Mailed, redeemed",4,3,4,2,55-64,35-49K,1
+1569,Potential Loyalists,3,"Mailed, never redeemed",4,2,2,4,Unknown,Unknown,Unknown
+1570,Hibernating,6,Not mailed,2,2,3,12,Unknown,Unknown,Unknown
+1571,Lost Customers,7,Not mailed,1,2,1,28,Unknown,Unknown,Unknown
+1572,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,8,35-44,75-99K,2
+1573,Lost Customers,7,Not mailed,1,2,1,45,Unknown,Unknown,Unknown
+1574,At Risk,5,Not mailed,1,2,4,27,Unknown,Unknown,Unknown
+1575,At Risk,5,"Mailed, never redeemed",2,3,3,10,Unknown,Unknown,Unknown
+1576,Potential Loyalists,3,Not mailed,3,1,1,5,Unknown,Unknown,Unknown
+1577,Loyal Customers,2,"Mailed, never redeemed",3,3,4,8,Unknown,Unknown,Unknown
+1578,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,45-54,15-24K,2
+1579,Champions,1,"Mailed, never redeemed",4,5,5,4,Unknown,Unknown,Unknown
+1580,Champions,1,"Mailed, never redeemed",5,5,3,1,19-24,50-74K,2
+1581,Hibernating,6,"Mailed, redeemed",2,2,3,11,Unknown,Unknown,Unknown
+1582,Lost Customers,7,"Mailed, never redeemed",1,2,2,48,Unknown,Unknown,Unknown
+1583,Lost Customers,7,Not mailed,1,1,1,59,Unknown,Unknown,Unknown
+1584,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1585,Champions,1,"Mailed, never redeemed",4,5,5,3,45-54,150-174K,1
+1586,Loyal Customers,2,"Mailed, never redeemed",4,3,3,4,Unknown,Unknown,Unknown
+1587,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,6,Unknown,Unknown,Unknown
+1588,Champions,1,"Mailed, redeemed",5,5,4,1,35-44,50-74K,1
+1589,Hibernating,6,Not mailed,2,1,1,22,Unknown,Unknown,Unknown
+1590,At Risk,5,"Mailed, redeemed",2,3,5,14,Unknown,Unknown,Unknown
+1591,Loyal Customers,2,"Mailed, redeemed",3,4,5,6,25-34,25-34K,1
+1592,Loyal Customers,2,"Mailed, never redeemed",4,3,4,2,Unknown,Unknown,Unknown
+1593,Hibernating,6,"Mailed, redeemed",2,2,2,18,Unknown,Unknown,Unknown
+1594,Champions,1,"Mailed, never redeemed",4,4,4,4,Unknown,Unknown,Unknown
+1595,Champions,1,"Mailed, never redeemed",4,4,4,2,45-54,50-74K,1
+1596,Hibernating,6,Not mailed,2,2,3,15,Unknown,Unknown,Unknown
+1597,Hibernating,6,Not mailed,2,2,1,21,Unknown,Unknown,Unknown
+1598,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1599,Loyal Customers,2,"Mailed, never redeemed",3,4,5,8,Unknown,Unknown,Unknown
+1600,Lost Customers,7,Not mailed,1,2,2,28,Unknown,Unknown,Unknown
+1601,Lost Customers,7,"Mailed, never redeemed",1,1,2,173,Unknown,Unknown,Unknown
+1602,Loyal Customers,2,"Mailed, redeemed",3,5,5,8,Unknown,Unknown,Unknown
+1603,Lost Customers,7,Not mailed,1,1,2,80,Unknown,Unknown,Unknown
+1604,Loyal Customers,2,"Mailed, never redeemed",5,5,2,1,35-44,35-49K,2
+1605,Potential Loyalists,3,"Mailed, never redeemed",4,3,1,2,Unknown,Unknown,Unknown
+1606,Lost Customers,7,Not mailed,1,1,2,28,Unknown,Unknown,Unknown
+1607,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1608,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+1609,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,125-149K,5+
+1610,Lost Customers,7,Not mailed,1,1,1,184,Unknown,Unknown,Unknown
+1611,Lost Customers,7,Not mailed,1,2,2,36,Unknown,Unknown,Unknown
+1612,Champions,1,Not mailed,5,4,5,1,Unknown,Unknown,Unknown
+1613,Champions,1,"Mailed, never redeemed",5,4,5,1,Unknown,Unknown,Unknown
+1614,Lost Customers,7,Not mailed,1,3,1,36,Unknown,Unknown,Unknown
+1615,Potential Loyalists,3,"Mailed, never redeemed",3,2,1,8,Unknown,Unknown,Unknown
+1616,Hibernating,6,Not mailed,2,2,3,18,Unknown,Unknown,Unknown
+1617,At Risk,5,"Mailed, never redeemed",1,3,4,59,Unknown,Unknown,Unknown
+1618,At Risk,5,"Mailed, redeemed",2,4,4,10,35-44,75-99K,2
+1619,Loyal Customers,2,"Mailed, never redeemed",3,5,4,6,Unknown,Unknown,Unknown
+1620,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1621,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1622,Champions,1,"Mailed, never redeemed",4,4,4,3,Unknown,Unknown,Unknown
+1623,Loyal Customers,2,Not mailed,3,5,5,8,Unknown,Unknown,Unknown
+1624,At Risk,5,"Mailed, never redeemed",2,4,3,14,Unknown,Unknown,Unknown
+1625,Hibernating,6,Not mailed,2,2,2,20,Unknown,Unknown,Unknown
+1626,Lost Customers,7,Not mailed,1,1,1,211,Unknown,Unknown,Unknown
+1627,Loyal Customers,2,"Mailed, never redeemed",3,4,4,5,25-34,35-49K,1
+1629,Hibernating,6,Not mailed,2,1,1,26,Unknown,Unknown,Unknown
+1630,Champions,1,"Mailed, redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1631,Champions,1,"Mailed, never redeemed",5,5,5,1,19-24,Under 15K,4
+1632,Lost Customers,7,"Mailed, never redeemed",1,2,3,54,Unknown,Unknown,Unknown
+1633,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,50-74K,2
+1634,Potential Loyalists,3,"Mailed, redeemed",4,2,3,2,25-34,35-49K,5+
+1635,Lost Customers,7,Not mailed,1,1,1,44,Unknown,Unknown,Unknown
+1636,New Customers,4,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+1637,Potential Loyalists,3,Not mailed,4,2,1,4,Unknown,Unknown,Unknown
+1638,Hibernating,6,Not mailed,2,3,2,11,Unknown,Unknown,Unknown
+1639,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,Unknown,Unknown,Unknown
+1640,Loyal Customers,2,"Mailed, never redeemed",3,4,4,5,Unknown,Unknown,Unknown
+1641,Lost Customers,7,Not mailed,1,2,1,77,Unknown,Unknown,Unknown
+1642,Loyal Customers,2,"Mailed, redeemed",5,4,3,1,Unknown,Unknown,Unknown
+1643,Potential Loyalists,3,Not mailed,3,2,3,9,Unknown,Unknown,Unknown
+1644,New Customers,4,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+1645,Lost Customers,7,Not mailed,1,1,1,324,Unknown,Unknown,Unknown
+1646,Lost Customers,7,"Mailed, never redeemed",1,2,2,79,Unknown,Unknown,Unknown
+1647,Hibernating,6,Not mailed,2,1,1,25,Unknown,Unknown,Unknown
+1648,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,15-24K,1
+1649,Hibernating,6,Not mailed,2,2,2,18,35-44,150-174K,1
+1650,Loyal Customers,2,Not mailed,5,4,3,1,45-54,75-99K,3
+1651,Loyal Customers,2,"Mailed, redeemed",3,3,3,8,Unknown,Unknown,Unknown
+1652,Hibernating,6,Not mailed,2,1,1,16,Unknown,Unknown,Unknown
+1653,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,Under 15K,1
+1654,Potential Loyalists,3,Not mailed,4,2,1,4,Unknown,Unknown,Unknown
+1655,Lost Customers,7,Not mailed,1,1,1,76,Unknown,Unknown,Unknown
+1656,Potential Loyalists,3,Not mailed,4,1,1,4,Unknown,Unknown,Unknown
+1657,Lost Customers,7,Not mailed,1,2,1,37,Unknown,Unknown,Unknown
+1658,Potential Loyalists,3,Not mailed,5,3,2,1,Unknown,Unknown,Unknown
+1659,At Risk,5,"Mailed, never redeemed",2,5,4,18,Unknown,Unknown,Unknown
+1660,Hibernating,6,"Mailed, never redeemed",2,2,2,14,Unknown,Unknown,Unknown
+1661,Hibernating,6,Not mailed,2,2,2,21,Unknown,Unknown,Unknown
+1662,At Risk,5,"Mailed, never redeemed",2,3,5,17,35-44,150-174K,2
+1663,At Risk,5,"Mailed, never redeemed",2,5,3,10,Unknown,Unknown,Unknown
+1664,Loyal Customers,2,Not mailed,4,3,4,2,Unknown,Unknown,Unknown
+1665,Potential Loyalists,3,Not mailed,4,3,2,2,Unknown,Unknown,Unknown
+1666,Lost Customers,7,"Mailed, never redeemed",1,3,2,53,Unknown,Unknown,Unknown
+1667,Potential Loyalists,3,"Mailed, never redeemed",3,1,1,8,Unknown,Unknown,Unknown
+1668,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+1669,Lost Customers,7,Not mailed,1,1,1,43,Unknown,Unknown,Unknown
+1670,Hibernating,6,Not mailed,2,1,1,26,Unknown,Unknown,Unknown
+1671,Lost Customers,7,"Mailed, never redeemed",1,1,2,30,Unknown,Unknown,Unknown
+1672,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,2,Unknown,Unknown,Unknown
+1673,At Risk,5,"Mailed, never redeemed",2,3,4,16,Unknown,Unknown,Unknown
+1674,Lost Customers,7,Not mailed,1,1,1,231,Unknown,Unknown,Unknown
+1675,At Risk,5,"Mailed, redeemed",2,4,5,17,Unknown,Unknown,Unknown
+1676,Champions,1,"Mailed, redeemed",4,4,5,2,35-44,75-99K,2
+1677,Champions,1,"Mailed, redeemed",4,5,5,4,45-54,75-99K,2
+1678,Lost Customers,7,"Mailed, never redeemed",1,3,2,53,45-54,75-99K,1
+1679,New Customers,4,Not mailed,4,1,1,2,Unknown,Unknown,Unknown
+1680,At Risk,5,Not mailed,1,3,3,39,25-34,15-24K,3
+1681,Loyal Customers,2,"Mailed, never redeemed",3,3,3,6,Unknown,Unknown,Unknown
+1682,Lost Customers,7,Not mailed,1,1,1,62,Unknown,Unknown,Unknown
+1683,Loyal Customers,2,"Mailed, never redeemed",3,3,3,8,Unknown,Unknown,Unknown
+1684,Loyal Customers,2,Not mailed,3,3,3,5,Unknown,Unknown,Unknown
+1685,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,4,Unknown,Unknown,Unknown
+1686,Loyal Customers,2,"Mailed, never redeemed",4,4,2,3,45-54,15-24K,2
+1687,Loyal Customers,2,"Mailed, redeemed",3,4,4,9,Unknown,Unknown,Unknown
+1688,Potential Loyalists,3,Not mailed,4,2,2,4,Unknown,Unknown,Unknown
+1689,Champions,1,"Mailed, never redeemed",4,4,4,2,45-54,50-74K,1
+1690,Hibernating,6,Not mailed,2,2,2,12,Unknown,Unknown,Unknown
+1691,Potential Loyalists,3,Not mailed,4,2,3,2,Unknown,Unknown,Unknown
+1692,Loyal Customers,2,"Mailed, never redeemed",3,5,3,6,35-44,50-74K,1
+1693,Champions,1,"Mailed, redeemed",4,5,5,2,25-34,35-49K,3
+1694,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,15-24K,1
+1695,Loyal Customers,2,"Mailed, never redeemed",4,4,2,4,35-44,25-34K,1
+1696,At Risk,5,"Mailed, never redeemed",2,3,4,17,45-54,50-74K,3
+1697,Potential Loyalists,3,Not mailed,4,2,2,3,Unknown,Unknown,Unknown
+1698,Potential Loyalists,3,Not mailed,4,2,3,3,Unknown,Unknown,Unknown
+1699,Lost Customers,7,Not mailed,1,2,2,31,Unknown,Unknown,Unknown
+1700,Lost Customers,7,Not mailed,1,1,3,29,Unknown,Unknown,Unknown
+1701,Potential Loyalists,3,Not mailed,3,1,3,8,Unknown,Unknown,Unknown
+1702,Potential Loyalists,3,Not mailed,5,2,3,1,Unknown,Unknown,Unknown
+1703,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1704,Potential Loyalists,3,Not mailed,4,2,1,3,Unknown,Unknown,Unknown
+1705,At Risk,5,"Mailed, never redeemed",2,5,3,10,Unknown,Unknown,Unknown
+1706,Potential Loyalists,3,Not mailed,3,1,1,5,Unknown,Unknown,Unknown
+1707,Champions,1,"Mailed, redeemed",5,5,4,1,35-44,25-34K,1
+1708,Loyal Customers,2,"Mailed, redeemed",5,2,4,1,45-54,25-34K,1
+1709,At Risk,5,"Mailed, never redeemed",2,4,3,15,25-34,35-49K,3
+1710,Champions,1,"Mailed, redeemed",4,5,5,2,35-44,150-174K,2
+1711,Potential Loyalists,3,Not mailed,3,1,1,5,Unknown,Unknown,Unknown
+1712,Lost Customers,7,Not mailed,1,1,2,31,Unknown,Unknown,Unknown
+1713,Hibernating,6,Not mailed,2,2,3,10,Unknown,Unknown,Unknown
+1714,Lost Customers,7,Not mailed,1,1,1,121,Unknown,Unknown,Unknown
+1715,Hibernating,6,Not mailed,2,2,2,13,Unknown,Unknown,Unknown
+1716,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,Unknown,Unknown,Unknown
+1717,Loyal Customers,2,"Mailed, redeemed",4,3,3,2,Unknown,Unknown,Unknown
+1718,Hibernating,6,Not mailed,2,1,1,20,Unknown,Unknown,Unknown
+1719,Loyal Customers,2,Not mailed,5,3,3,1,Unknown,Unknown,Unknown
+1720,Loyal Customers,2,"Mailed, never redeemed",3,4,5,6,45-54,50-74K,1
+1721,Lost Customers,7,Not mailed,1,1,1,40,Unknown,Unknown,Unknown
+1722,Loyal Customers,2,"Mailed, redeemed",3,5,5,5,45-54,15-24K,2
+1723,At Risk,5,"Mailed, never redeemed",2,3,5,16,Unknown,Unknown,Unknown
+1724,Loyal Customers,2,Not mailed,5,3,3,1,Unknown,Unknown,Unknown
+1725,Lost Customers,7,Not mailed,1,1,1,78,Unknown,Unknown,Unknown
+1726,Champions,1,"Mailed, redeemed",4,5,5,3,55-64,75-99K,1
+1728,Hibernating,6,Not mailed,2,1,3,14,Unknown,Unknown,Unknown
+1729,Potential Loyalists,3,"Mailed, never redeemed",4,2,2,3,Unknown,Unknown,Unknown
+1730,Champions,1,Not mailed,4,4,4,2,Unknown,Unknown,Unknown
+1731,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,3,Unknown,Unknown,Unknown
+1732,Loyal Customers,2,"Mailed, redeemed",3,4,4,8,Unknown,Unknown,Unknown
+1733,Lost Customers,7,"Mailed, never redeemed",1,1,2,29,Unknown,Unknown,Unknown
+1734,Lost Customers,7,Not mailed,1,1,1,27,Unknown,Unknown,Unknown
+1735,Champions,1,"Mailed, never redeemed",4,4,4,2,Unknown,Unknown,Unknown
+1736,Hibernating,6,Not mailed,2,1,1,20,Unknown,Unknown,Unknown
+1737,Potential Loyalists,3,Not mailed,4,2,1,2,Unknown,Unknown,Unknown
+1738,Loyal Customers,2,Not mailed,3,3,3,5,Unknown,Unknown,Unknown
+1739,Potential Loyalists,3,Not mailed,3,2,2,6,Unknown,Unknown,Unknown
+1740,Champions,1,"Mailed, never redeemed",4,5,5,3,19-24,250K+,1
+1741,Lost Customers,7,Not mailed,1,1,1,40,Unknown,Unknown,Unknown
+1742,Champions,1,"Mailed, never redeemed",4,5,3,3,Unknown,Unknown,Unknown
+1743,Potential Loyalists,3,Not mailed,3,2,2,5,Unknown,Unknown,Unknown
+1744,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,2,Unknown,Unknown,Unknown
+1745,At Risk,5,"Mailed, never redeemed",2,4,3,15,45-54,Under 15K,2
+1746,Lost Customers,7,"Mailed, never redeemed",1,2,3,27,Unknown,Unknown,Unknown
+1747,Loyal Customers,2,"Mailed, never redeemed",3,3,3,5,Unknown,Unknown,Unknown
+1748,Loyal Customers,2,Not mailed,3,5,5,6,45-54,35-49K,1
+1749,Loyal Customers,2,"Mailed, never redeemed",3,4,4,8,55-64,35-49K,1
+1750,Lost Customers,7,Not mailed,1,1,2,62,Unknown,Unknown,Unknown
+1751,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,15-24K,4
+1752,Champions,1,"Mailed, never redeemed",4,5,5,3,Unknown,Unknown,Unknown
+1753,At Risk,5,"Mailed, redeemed",2,5,4,13,45-54,35-49K,1
+1754,Champions,1,"Mailed, never redeemed",4,5,4,4,Unknown,Unknown,Unknown
+1755,Potential Loyalists,3,Not mailed,5,1,2,1,Unknown,Unknown,Unknown
+1756,Lost Customers,7,"Mailed, never redeemed",1,2,3,96,Unknown,Unknown,Unknown
+1757,Lost Customers,7,Not mailed,1,1,1,196,Unknown,Unknown,Unknown
+1758,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,Unknown,Unknown,Unknown
+1759,Champions,1,"Mailed, redeemed",4,5,4,3,35-44,35-49K,5+
+1760,Potential Loyalists,3,Not mailed,5,3,1,1,Unknown,Unknown,Unknown
+1761,Hibernating,6,"Mailed, never redeemed",2,2,3,11,Unknown,Unknown,Unknown
+1762,At Risk,5,"Mailed, redeemed",2,5,5,11,45-54,125-149K,5+
+1763,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+1764,Champions,1,"Mailed, redeemed",4,4,5,3,45-54,75-99K,4
+1765,Loyal Customers,2,"Mailed, never redeemed",3,3,4,8,45-54,35-49K,1
+1766,Hibernating,6,Not mailed,2,2,1,22,Unknown,Unknown,Unknown
+1767,Champions,1,"Mailed, never redeemed",4,5,5,4,Unknown,Unknown,Unknown
+1768,At Risk,5,"Mailed, never redeemed",2,3,3,11,Unknown,Unknown,Unknown
+1769,Champions,1,"Mailed, never redeemed",5,4,5,1,Unknown,Unknown,Unknown
+1770,Champions,1,Not mailed,4,5,5,2,Unknown,Unknown,Unknown
+1771,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+1772,At Risk,5,"Mailed, never redeemed",1,3,3,29,Unknown,Unknown,Unknown
+1773,At Risk,5,"Mailed, redeemed",2,3,4,20,Unknown,Unknown,Unknown
+1774,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,Unknown,Unknown,Unknown
+1775,At Risk,5,Not mailed,2,5,5,15,45-54,75-99K,5+
+1776,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,Unknown,Unknown,Unknown
+1777,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,4,Unknown,Unknown,Unknown
+1778,Loyal Customers,2,"Mailed, redeemed",3,5,5,5,25-34,35-49K,2
+1779,At Risk,5,"Mailed, never redeemed",2,4,4,11,65+,75-99K,2
+1780,Lost Customers,7,Not mailed,1,1,1,43,Unknown,Unknown,Unknown
+1781,At Risk,5,"Mailed, never redeemed",2,3,4,21,Unknown,Unknown,Unknown
+1782,Potential Loyalists,3,Not mailed,3,2,3,9,Unknown,Unknown,Unknown
+1783,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,Unknown,Unknown,Unknown
+1784,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,2,Unknown,Unknown,Unknown
+1785,Loyal Customers,2,"Mailed, never redeemed",4,3,3,4,25-34,35-49K,5+
+1786,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+1787,Lost Customers,7,Not mailed,1,3,2,75,Unknown,Unknown,Unknown
+1788,Champions,1,"Mailed, redeemed",4,5,5,4,35-44,75-99K,2
+1789,Potential Loyalists,3,Not mailed,3,1,1,10,Unknown,Unknown,Unknown
+1790,Hibernating,6,"Mailed, never redeemed",2,2,3,11,Unknown,Unknown,Unknown
+1791,Champions,1,"Mailed, redeemed",4,4,4,3,45-54,100-124K,2
+1792,New Customers,4,"Mailed, never redeemed",3,2,2,5,Unknown,Unknown,Unknown
+1793,Lost Customers,7,"Mailed, never redeemed",1,2,3,60,Unknown,Unknown,Unknown
+1794,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,Unknown,Unknown,Unknown
+1795,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,25-34K,2
+1796,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,19-24,35-49K,1
+1797,Champions,1,"Mailed, redeemed",4,4,4,3,65+,Under 15K,1
+1798,Lost Customers,7,"Mailed, never redeemed",1,2,3,35,Unknown,Unknown,Unknown
+1799,Lost Customers,7,Not mailed,1,2,1,55,Unknown,Unknown,Unknown
+1800,Loyal Customers,2,"Mailed, never redeemed",3,3,4,9,35-44,175-199K,2
+1801,Hibernating,6,Not mailed,2,2,1,14,Unknown,Unknown,Unknown
+1802,At Risk,5,"Mailed, never redeemed",2,2,5,20,45-54,150-174K,2
+1803,Champions,1,"Mailed, never redeemed",4,5,5,3,19-24,50-74K,3
+1804,Champions,1,"Mailed, never redeemed",4,5,5,4,65+,35-49K,2
+1805,Potential Loyalists,3,Not mailed,5,2,1,1,Unknown,Unknown,Unknown
+1806,Champions,1,"Mailed, never redeemed",4,4,4,4,Unknown,Unknown,Unknown
+1807,At Risk,5,"Mailed, never redeemed",2,5,5,12,Unknown,Unknown,Unknown
+1808,At Risk,5,"Mailed, never redeemed",2,3,3,17,Unknown,Unknown,Unknown
+1809,At Risk,5,"Mailed, never redeemed",2,3,3,11,Unknown,Unknown,Unknown
+1810,Loyal Customers,2,"Mailed, never redeemed",3,5,4,8,Unknown,Unknown,Unknown
+1811,Potential Loyalists,3,Not mailed,3,1,2,10,Unknown,Unknown,Unknown
+1812,Loyal Customers,2,"Mailed, never redeemed",4,4,3,2,45-54,50-74K,1
+1813,New Customers,4,Not mailed,1,1,1,47,Unknown,Unknown,Unknown
+1814,At Risk,5,"Mailed, never redeemed",2,2,4,19,65+,150-174K,2
+1815,Champions,1,Not mailed,4,4,5,2,45-54,25-34K,2
+1816,Champions,1,"Mailed, never redeemed",4,5,4,3,19-24,Under 15K,5+
+1817,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+1818,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+1819,Loyal Customers,2,Not mailed,3,3,3,9,Unknown,Unknown,Unknown
+1820,Loyal Customers,2,"Mailed, redeemed",3,4,5,9,45-54,150-174K,2
+1821,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1822,At Risk,5,"Mailed, never redeemed",2,5,3,18,55-64,35-49K,2
+1823,Champions,1,"Mailed, redeemed",4,5,5,2,45-54,75-99K,2
+1824,At Risk,5,"Mailed, never redeemed",2,4,4,16,Unknown,Unknown,Unknown
+1825,Lost Customers,7,"Mailed, never redeemed",1,2,3,57,Unknown,Unknown,Unknown
+1826,Loyal Customers,2,"Mailed, never redeemed",4,4,2,4,Unknown,Unknown,Unknown
+1827,Potential Loyalists,3,Not mailed,3,2,2,6,Unknown,Unknown,Unknown
+1828,Lost Customers,7,"Mailed, never redeemed",1,1,2,80,Unknown,Unknown,Unknown
+1829,Loyal Customers,2,"Mailed, never redeemed",3,5,5,10,65+,75-99K,2
+1831,Champions,1,"Mailed, redeemed",5,5,5,1,55-64,75-99K,1
+1832,Hibernating,6,"Mailed, never redeemed",2,2,2,13,Unknown,Unknown,Unknown
+1833,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,25-34,25-34K,5+
+1834,At Risk,5,"Mailed, never redeemed",2,4,4,13,45-54,125-149K,5+
+1835,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1836,At Risk,5,"Mailed, never redeemed",2,3,3,23,Unknown,Unknown,Unknown
+1837,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1838,Lost Customers,7,Not mailed,1,2,2,43,Unknown,Unknown,Unknown
+1839,Loyal Customers,2,"Mailed, redeemed",4,4,3,3,Unknown,Unknown,Unknown
+1840,Lost Customers,7,"Mailed, never redeemed",1,3,1,94,Unknown,Unknown,Unknown
+1841,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,4,45-54,35-49K,2
+1842,Lost Customers,7,Not mailed,1,1,1,64,Unknown,Unknown,Unknown
+1843,Hibernating,6,Not mailed,2,2,2,18,Unknown,Unknown,Unknown
+1844,Lost Customers,7,Not mailed,1,3,2,27,45-54,250K+,2
+1845,Champions,1,"Mailed, redeemed",5,4,5,1,45-54,175-199K,3
+1846,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+1847,Champions,1,"Mailed, never redeemed",4,4,4,4,45-54,175-199K,1
+1848,Champions,1,"Mailed, never redeemed",4,3,5,2,45-54,75-99K,3
+1849,At Risk,5,"Mailed, never redeemed",2,5,3,13,Unknown,Unknown,Unknown
+1850,Champions,1,"Mailed, redeemed",5,5,5,1,65+,75-99K,2
+1851,Hibernating,6,Not mailed,2,2,2,11,Unknown,Unknown,Unknown
+1852,Champions,1,"Mailed, never redeemed",4,5,5,2,Unknown,Unknown,Unknown
+1853,Lost Customers,7,Not mailed,1,2,1,30,Unknown,Unknown,Unknown
+1854,Loyal Customers,2,"Mailed, redeemed",3,5,5,5,Unknown,Unknown,Unknown
+1855,Hibernating,6,Not mailed,2,1,1,20,Unknown,Unknown,Unknown
+1856,Champions,1,"Mailed, redeemed",5,5,4,1,Unknown,Unknown,Unknown
+1857,Loyal Customers,2,"Mailed, never redeemed",3,4,3,5,Unknown,Unknown,Unknown
+1858,At Risk,5,"Mailed, never redeemed",2,3,4,11,25-34,150-174K,1
+1859,Lost Customers,7,"Mailed, never redeemed",1,1,2,51,Unknown,Unknown,Unknown
+1860,Hibernating,6,"Mailed, never redeemed",2,2,1,21,Unknown,Unknown,Unknown
+1861,At Risk,5,"Mailed, never redeemed",2,4,3,11,25-34,15-24K,4
+1862,Loyal Customers,2,"Mailed, never redeemed",3,4,3,8,Unknown,Unknown,Unknown
+1863,Lost Customers,7,Not mailed,1,1,1,181,Unknown,Unknown,Unknown
+1864,At Risk,5,"Mailed, redeemed",2,5,5,16,45-54,125-149K,5+
+1865,Champions,1,"Mailed, never redeemed",5,4,5,1,45-54,50-74K,1
+1866,Potential Loyalists,3,Not mailed,4,1,1,2,Unknown,Unknown,Unknown
+1867,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+1868,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+1869,Champions,1,"Mailed, redeemed",4,4,4,2,19-24,35-49K,2
+1870,Potential Loyalists,3,Not mailed,3,2,1,8,Unknown,Unknown,Unknown
+1871,Hibernating,6,Not mailed,2,1,1,21,Unknown,Unknown,Unknown
+1872,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+1873,Champions,1,"Mailed, never redeemed",4,5,5,2,35-44,15-24K,1
+1874,Hibernating,6,Not mailed,2,1,1,12,Unknown,Unknown,Unknown
+1875,Potential Loyalists,3,Not mailed,4,2,2,2,Unknown,Unknown,Unknown
+1877,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+1878,Lost Customers,7,Not mailed,1,1,1,100,Unknown,Unknown,Unknown
+1879,Champions,1,"Mailed, never redeemed",4,5,5,2,65+,35-49K,2
+1880,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+1881,At Risk,5,"Mailed, never redeemed",2,4,4,13,Unknown,Unknown,Unknown
+1882,Hibernating,6,Not mailed,2,1,1,24,Unknown,Unknown,Unknown
+1883,At Risk,5,"Mailed, never redeemed",2,4,4,11,Unknown,Unknown,Unknown
+1884,Potential Loyalists,3,Not mailed,3,2,2,5,Unknown,Unknown,Unknown
+1885,Hibernating,6,Not mailed,2,1,1,13,Unknown,Unknown,Unknown
+1886,Lost Customers,7,Not mailed,1,1,1,253,Unknown,Unknown,Unknown
+1887,At Risk,5,"Mailed, never redeemed",2,4,2,15,Unknown,Unknown,Unknown
+1888,Lost Customers,7,Not mailed,1,1,1,127,Unknown,Unknown,Unknown
+1889,Hibernating,6,"Mailed, never redeemed",2,2,2,13,Unknown,Unknown,Unknown
+1890,Potential Loyalists,3,"Mailed, never redeemed",4,2,3,3,Unknown,Unknown,Unknown
+1891,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+1892,At Risk,5,"Mailed, never redeemed",2,5,5,12,35-44,35-49K,3
+1893,Lost Customers,7,Not mailed,1,1,1,30,Unknown,Unknown,Unknown
+1894,Loyal Customers,2,"Mailed, never redeemed",4,2,4,2,35-44,100-124K,2
+1895,Potential Loyalists,3,"Mailed, never redeemed",3,2,1,5,Unknown,Unknown,Unknown
+1896,Champions,1,"Mailed, never redeemed",4,4,4,3,45-54,50-74K,2
+1898,Lost Customers,7,Not mailed,1,1,1,38,Unknown,Unknown,Unknown
+1899,Champions,1,"Mailed, redeemed",5,3,5,1,25-34,25-34K,3
+1900,Loyal Customers,2,"Mailed, never redeemed",3,3,5,10,Unknown,Unknown,Unknown
+1901,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,35-49K,3
+1902,Hibernating,6,Not mailed,2,1,2,12,Unknown,Unknown,Unknown
+1903,Lost Customers,7,Not mailed,1,2,2,31,Unknown,Unknown,Unknown
+1904,Hibernating,6,Not mailed,2,1,1,11,Unknown,Unknown,Unknown
+1905,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,Unknown,Unknown,Unknown
+1906,Champions,1,"Mailed, never redeemed",5,4,5,1,Unknown,Unknown,Unknown
+1907,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,50-74K,1
+1908,Lost Customers,7,Not mailed,1,2,2,62,Unknown,Unknown,Unknown
+1909,Potential Loyalists,3,Not mailed,5,1,2,1,Unknown,Unknown,Unknown
+1910,Lost Customers,7,Not mailed,1,1,1,36,Unknown,Unknown,Unknown
+1911,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,35-44,50-74K,2
+1912,Loyal Customers,2,"Mailed, never redeemed",4,3,3,2,Unknown,Unknown,Unknown
+1913,Lost Customers,7,Not mailed,1,2,2,60,Unknown,Unknown,Unknown
+1914,Champions,1,"Mailed, never redeemed",4,4,4,2,55-64,75-99K,1
+1915,Lost Customers,7,Not mailed,1,1,1,128,Unknown,Unknown,Unknown
+1916,At Risk,5,"Mailed, never redeemed",2,4,3,15,Unknown,Unknown,Unknown
+1917,Champions,1,"Mailed, redeemed",4,5,5,2,65+,15-24K,1
+1918,Potential Loyalists,3,"Mailed, never redeemed",5,2,2,2,Unknown,Unknown,Unknown
+1919,Champions,1,"Mailed, never redeemed",4,4,4,3,35-44,35-49K,5+
+1920,Loyal Customers,2,"Mailed, never redeemed",5,3,3,2,55-64,50-74K,2
+1921,Loyal Customers,2,"Mailed, redeemed",4,4,3,3,35-44,35-49K,2
+1922,Loyal Customers,2,"Mailed, never redeemed",3,4,4,6,Unknown,Unknown,Unknown
+1923,Loyal Customers,2,"Mailed, redeemed",3,5,5,5,19-24,35-49K,1
+1924,Loyal Customers,2,"Mailed, never redeemed",3,5,5,8,Unknown,Unknown,Unknown
+1925,At Risk,5,"Mailed, never redeemed",2,3,3,19,Unknown,Unknown,Unknown
+1926,At Risk,5,Not mailed,2,3,3,12,25-34,35-49K,2
+1927,Loyal Customers,2,"Mailed, never redeemed",3,4,5,9,19-24,Under 15K,1
+1928,Loyal Customers,2,"Mailed, redeemed",3,4,3,5,35-44,75-99K,3
+1929,Loyal Customers,2,"Mailed, never redeemed",3,2,4,9,35-44,25-34K,1
+1930,Loyal Customers,2,"Mailed, never redeemed",5,4,3,2,Unknown,Unknown,Unknown
+1931,Loyal Customers,2,"Mailed, never redeemed",3,4,3,10,45-54,50-74K,1
+1932,At Risk,5,"Mailed, never redeemed",2,4,4,12,Unknown,Unknown,Unknown
+1933,Loyal Customers,2,"Mailed, never redeemed",4,3,3,4,Unknown,Unknown,Unknown
+1934,Lost Customers,7,Not mailed,1,1,1,101,Unknown,Unknown,Unknown
+1935,Champions,1,"Mailed, redeemed",5,5,5,2,55-64,150-174K,2
+1936,Loyal Customers,2,"Mailed, redeemed",3,5,4,9,Unknown,Unknown,Unknown
+1937,Champions,1,"Mailed, redeemed",5,4,5,2,45-54,50-74K,2
+1938,Potential Loyalists,3,Not mailed,4,1,2,3,Unknown,Unknown,Unknown
+1939,At Risk,5,"Mailed, never redeemed",2,3,4,14,35-44,50-74K,2
+1940,Hibernating,6,"Mailed, never redeemed",2,2,3,11,Unknown,Unknown,Unknown
+1941,At Risk,5,"Mailed, never redeemed",2,4,2,11,Unknown,Unknown,Unknown
+1942,At Risk,5,"Mailed, never redeemed",2,4,4,11,Unknown,Unknown,Unknown
+1943,Champions,1,"Mailed, never redeemed",4,4,4,3,Unknown,Unknown,Unknown
+1944,Loyal Customers,2,"Mailed, redeemed",3,5,5,8,25-34,125-149K,4
+1945,Lost Customers,7,Not mailed,1,1,2,40,Unknown,Unknown,Unknown
+1946,Loyal Customers,2,"Mailed, never redeemed",3,2,4,9,25-34,75-99K,1
+1947,Champions,1,"Mailed, redeemed",5,4,5,1,Unknown,Unknown,Unknown
+1948,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,35-44,50-74K,1
+1949,At Risk,5,"Mailed, never redeemed",2,3,3,15,45-54,Under 15K,1
+1950,Lost Customers,7,"Mailed, never redeemed",1,2,2,31,Unknown,Unknown,Unknown
+1951,Lost Customers,7,Not mailed,1,1,1,48,Unknown,Unknown,Unknown
+1952,Hibernating,6,Not mailed,2,1,1,12,Unknown,Unknown,Unknown
+1953,Champions,1,"Mailed, never redeemed",4,4,4,4,45-54,50-74K,1
+1954,Loyal Customers,2,"Mailed, never redeemed",3,4,3,6,Unknown,Unknown,Unknown
+1955,At Risk,5,"Mailed, never redeemed",2,4,5,16,25-34,35-49K,1
+1956,Potential Loyalists,3,Not mailed,4,2,3,3,Unknown,Unknown,Unknown
+1957,Hibernating,6,"Mailed, redeemed",2,2,3,22,Unknown,Unknown,Unknown
+1958,Hibernating,6,Not mailed,2,2,2,26,Unknown,Unknown,Unknown
+1959,At Risk,5,"Mailed, redeemed",1,4,5,60,Unknown,Unknown,Unknown
+1960,Loyal Customers,2,Not mailed,3,3,3,10,Unknown,Unknown,Unknown
+1961,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,4,Unknown,Unknown,Unknown
+1962,Champions,1,"Mailed, never redeemed",4,4,4,4,65+,25-34K,2
+1963,Lost Customers,7,"Mailed, redeemed",1,2,3,50,Unknown,Unknown,Unknown
+1964,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,65+,Under 15K,1
+1965,Champions,1,"Mailed, redeemed",5,5,4,2,25-34,50-74K,3
+1966,Champions,1,"Mailed, never redeemed",5,4,5,2,Unknown,Unknown,Unknown
+1967,Loyal Customers,2,Not mailed,4,3,3,3,Unknown,Unknown,Unknown
+1968,Loyal Customers,2,"Mailed, never redeemed",5,3,3,2,Unknown,Unknown,Unknown
+1969,Champions,1,"Mailed, never redeemed",4,5,3,3,Unknown,Unknown,Unknown
+1970,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,Unknown,Unknown,Unknown
+1971,Loyal Customers,2,"Mailed, never redeemed",3,4,3,10,Unknown,Unknown,Unknown
+1972,At Risk,5,"Mailed, never redeemed",2,4,3,13,Unknown,Unknown,Unknown
+1973,Lost Customers,7,Not mailed,1,1,1,64,Unknown,Unknown,Unknown
+1974,At Risk,5,"Mailed, never redeemed",1,4,4,140,Unknown,Unknown,Unknown
+1975,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,75-99K,1
+1976,Loyal Customers,2,"Mailed, never redeemed",3,4,4,10,25-34,50-74K,5+
+1977,Potential Loyalists,3,Not mailed,3,2,1,10,Unknown,Unknown,Unknown
+1978,Hibernating,6,"Mailed, never redeemed",2,3,2,25,Unknown,Unknown,Unknown
+1979,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,2,45-54,150-174K,3
+1980,Loyal Customers,2,"Mailed, never redeemed",5,3,4,2,55-64,50-74K,2
+1981,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,Unknown,Unknown,Unknown
+1982,Loyal Customers,2,"Mailed, never redeemed",3,4,4,10,25-34,100-124K,1
+1983,Lost Customers,7,Not mailed,1,1,2,44,Unknown,Unknown,Unknown
+1984,New Customers,4,Not mailed,3,1,1,5,Unknown,Unknown,Unknown
+1985,Champions,1,"Mailed, redeemed",5,4,5,1,25-34,50-74K,5+
+1986,Hibernating,6,Not mailed,2,1,1,13,Unknown,Unknown,Unknown
+1987,At Risk,5,"Mailed, never redeemed",2,3,3,12,Unknown,Unknown,Unknown
+1988,Champions,1,"Mailed, never redeemed",4,5,5,4,Unknown,Unknown,Unknown
+1989,At Risk,5,"Mailed, redeemed",2,5,4,14,65+,15-24K,1
+1990,Champions,1,"Mailed, redeemed",5,4,4,1,35-44,125-149K,5+
+1991,Hibernating,6,Not mailed,2,2,1,18,Unknown,Unknown,Unknown
+1992,Hibernating,6,Not mailed,2,2,1,23,Unknown,Unknown,Unknown
+1993,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,Unknown,Unknown,Unknown
+1994,Potential Loyalists,3,Not mailed,3,2,2,10,Unknown,Unknown,Unknown
+1995,Loyal Customers,2,"Mailed, redeemed",3,4,5,9,25-34,25-34K,3
+1996,Loyal Customers,2,"Mailed, never redeemed",5,4,3,2,Unknown,Unknown,Unknown
+1997,Loyal Customers,2,"Mailed, never redeemed",5,3,4,2,25-34,50-74K,1
+1998,Champions,1,"Mailed, never redeemed",5,5,3,2,Unknown,Unknown,Unknown
+1999,Potential Loyalists,3,Not mailed,3,2,1,5,Unknown,Unknown,Unknown
+2000,Hibernating,6,Not mailed,2,2,1,13,Unknown,Unknown,Unknown
+2001,Hibernating,6,Not mailed,2,1,1,12,Unknown,Unknown,Unknown
+2002,Hibernating,6,"Mailed, never redeemed",2,2,3,11,35-44,35-49K,1
+2003,Hibernating,6,Not mailed,2,2,3,14,Unknown,Unknown,Unknown
+2004,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,50-74K,1
+2005,Loyal Customers,2,Not mailed,5,3,3,1,Unknown,Unknown,Unknown
+2006,Loyal Customers,2,"Mailed, never redeemed",3,3,4,8,45-54,Under 15K,1
+2007,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,50-74K,3
+2008,Loyal Customers,2,"Mailed, never redeemed",5,3,3,2,Unknown,Unknown,Unknown
+2009,Lost Customers,7,Not mailed,1,1,1,334,Unknown,Unknown,Unknown
+2010,New Customers,4,Not mailed,2,1,1,15,Unknown,Unknown,Unknown
+2011,Loyal Customers,2,"Mailed, redeemed",4,4,3,3,45-54,75-99K,1
+2012,Champions,1,"Mailed, never redeemed",5,5,5,2,45-54,25-34K,2
+2013,At Risk,5,"Mailed, never redeemed",1,4,2,34,19-24,25-34K,1
+2014,Hibernating,6,"Mailed, never redeemed",2,1,2,14,Unknown,Unknown,Unknown
+2015,Champions,1,"Mailed, never redeemed",5,4,5,2,Unknown,Unknown,Unknown
+2016,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+2017,Champions,1,"Mailed, never redeemed",5,5,5,2,45-54,75-99K,2
+2018,Champions,1,"Mailed, never redeemed",5,5,4,2,45-54,50-74K,1
+2019,Champions,1,"Mailed, redeemed",5,5,5,2,Unknown,Unknown,Unknown
+2020,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,100-124K,5+
+2021,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,6,Unknown,Unknown,Unknown
+2022,Champions,1,Not mailed,5,3,5,1,Unknown,Unknown,Unknown
+2023,Loyal Customers,2,Not mailed,5,4,3,2,45-54,35-49K,3
+2024,Loyal Customers,2,"Mailed, redeemed",5,3,4,2,25-34,125-149K,2
+2025,Potential Loyalists,3,Not mailed,3,1,2,6,Unknown,Unknown,Unknown
+2026,Potential Loyalists,3,Not mailed,4,1,3,3,Unknown,Unknown,Unknown
+2027,At Risk,5,"Mailed, never redeemed",1,4,3,43,Unknown,Unknown,Unknown
+2028,Loyal Customers,2,Not mailed,3,3,3,6,Unknown,Unknown,Unknown
+2029,At Risk,5,"Mailed, never redeemed",2,3,3,14,Unknown,Unknown,Unknown
+2030,Champions,1,"Mailed, never redeemed",5,4,4,1,35-44,75-99K,1
+2031,Lost Customers,7,Not mailed,1,1,1,301,Unknown,Unknown,Unknown
+2032,Potential Loyalists,3,"Mailed, never redeemed",5,2,2,1,Unknown,Unknown,Unknown
+2033,At Risk,5,"Mailed, never redeemed",1,4,4,38,Unknown,Unknown,Unknown
+2034,Champions,1,"Mailed, never redeemed",4,5,4,3,Unknown,Unknown,Unknown
+2035,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,8,Unknown,Unknown,Unknown
+2036,Loyal Customers,2,"Mailed, never redeemed",3,2,4,6,Unknown,Unknown,Unknown
+2037,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,5,Unknown,Unknown,Unknown
+2038,Loyal Customers,2,Not mailed,3,3,3,5,Unknown,Unknown,Unknown
+2040,Loyal Customers,2,Not mailed,3,5,3,8,25-34,25-34K,1
+2041,Champions,1,"Mailed, redeemed",5,5,5,2,35-44,35-49K,2
+2042,At Risk,5,"Mailed, redeemed",2,2,4,13,Unknown,Unknown,Unknown
+2043,Loyal Customers,2,Not mailed,3,3,3,8,Unknown,Unknown,Unknown
+2044,Potential Loyalists,3,"Mailed, never redeemed",5,2,2,1,Unknown,Unknown,Unknown
+2045,Lost Customers,7,Not mailed,1,1,1,53,Unknown,Unknown,Unknown
+2046,Hibernating,6,"Mailed, never redeemed",2,2,1,23,Unknown,Unknown,Unknown
+2047,At Risk,5,"Mailed, never redeemed",2,4,4,13,Unknown,Unknown,Unknown
+2048,Loyal Customers,2,Not mailed,3,3,3,10,Unknown,Unknown,Unknown
+2049,Potential Loyalists,3,Not mailed,3,2,1,10,Unknown,Unknown,Unknown
+2050,Champions,1,"Mailed, never redeemed",5,4,4,2,35-44,25-34K,5+
+2051,Lost Customers,7,"Mailed, never redeemed",1,2,1,188,Unknown,Unknown,Unknown
+2052,Lost Customers,7,Not mailed,1,1,1,59,Unknown,Unknown,Unknown
+2053,Champions,1,"Mailed, never redeemed",4,5,4,4,45-54,15-24K,2
+2054,Lost Customers,7,Not mailed,1,1,1,68,Unknown,Unknown,Unknown
+2055,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+2056,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,Unknown,Unknown,Unknown
+2057,Champions,1,"Mailed, redeemed",4,4,4,3,35-44,35-49K,2
+2058,Champions,1,"Mailed, never redeemed",4,4,4,3,25-34,125-149K,2
+2059,Lost Customers,7,"Mailed, never redeemed",1,2,3,66,Unknown,Unknown,Unknown
+2060,Potential Loyalists,3,Not mailed,3,2,2,10,Unknown,Unknown,Unknown
+2061,Potential Loyalists,3,Not mailed,3,1,1,5,Unknown,Unknown,Unknown
+2062,Champions,1,"Mailed, never redeemed",5,4,4,2,25-34,25-34K,2
+2063,At Risk,5,"Mailed, never redeemed",1,3,3,31,55-64,75-99K,2
+2064,Champions,1,"Mailed, redeemed",5,5,5,2,19-24,50-74K,1
+2065,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,Unknown,Unknown,Unknown
+2066,At Risk,5,"Mailed, redeemed",1,4,3,74,Unknown,Unknown,Unknown
+2068,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,55-64,50-74K,2
+2069,Loyal Customers,2,"Mailed, never redeemed",3,3,3,9,35-44,15-24K,1
+2070,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,50-74K,1
+2071,Loyal Customers,2,"Mailed, never redeemed",3,5,3,8,Unknown,Unknown,Unknown
+2073,Lost Customers,7,Not mailed,1,1,2,67,Unknown,Unknown,Unknown
+2074,Potential Loyalists,3,"Mailed, never redeemed",3,2,1,5,Unknown,Unknown,Unknown
+2075,Champions,1,"Mailed, never redeemed",4,5,5,3,Unknown,Unknown,Unknown
+2076,Champions,1,"Mailed, never redeemed",5,5,5,2,25-34,100-124K,3
+2077,Hibernating,6,Not mailed,2,3,2,22,Unknown,Unknown,Unknown
+2078,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,5,Unknown,Unknown,Unknown
+2079,At Risk,5,"Mailed, never redeemed",2,3,4,24,Unknown,Unknown,Unknown
+2080,Loyal Customers,2,"Mailed, redeemed",3,2,4,6,Unknown,Unknown,Unknown
+2081,Lost Customers,7,"Mailed, never redeemed",1,1,1,65,Unknown,Unknown,Unknown
+2082,Champions,1,"Mailed, redeemed",5,5,4,1,45-54,Under 15K,3
+2083,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+2084,Champions,1,"Mailed, redeemed",5,4,4,1,55-64,125-149K,2
+2085,Champions,1,"Mailed, redeemed",4,5,5,4,35-44,35-49K,2
+2086,Champions,1,"Mailed, never redeemed",5,5,5,1,45-54,25-34K,2
+2087,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,100-124K,1
+2088,Loyal Customers,2,"Mailed, redeemed",3,4,5,5,25-34,35-49K,1
+2089,Hibernating,6,Not mailed,2,2,1,24,Unknown,Unknown,Unknown
+2090,Potential Loyalists,3,Not mailed,5,2,2,2,Unknown,Unknown,Unknown
+2091,Lost Customers,7,Not mailed,1,1,2,71,Unknown,Unknown,Unknown
+2092,At Risk,5,"Mailed, never redeemed",1,4,2,91,35-44,Under 15K,3
+2093,Lost Customers,7,Not mailed,1,1,1,39,Unknown,Unknown,Unknown
+2094,Loyal Customers,2,"Mailed, redeemed",5,3,4,1,45-54,50-74K,2
+2095,At Risk,5,"Mailed, never redeemed",1,5,4,31,Unknown,Unknown,Unknown
+2096,Lost Customers,7,Not mailed,1,1,3,59,Unknown,Unknown,Unknown
+2097,Loyal Customers,2,"Mailed, never redeemed",3,5,5,5,35-44,15-24K,5+
+2098,Hibernating,6,"Mailed, never redeemed",2,1,2,18,Unknown,Unknown,Unknown
+2099,Hibernating,6,"Mailed, never redeemed",2,3,2,14,Unknown,Unknown,Unknown
+2100,Loyal Customers,2,"Mailed, redeemed",5,3,4,2,65+,35-49K,2
+2101,New Customers,4,Not mailed,2,1,1,16,Unknown,Unknown,Unknown
+2102,Champions,1,"Mailed, never redeemed",5,4,4,2,55-64,175-199K,2
+2103,Lost Customers,7,Not mailed,1,1,1,88,Unknown,Unknown,Unknown
+2104,Hibernating,6,Not mailed,2,2,2,21,Unknown,Unknown,Unknown
+2105,Lost Customers,7,Not mailed,1,1,1,125,Unknown,Unknown,Unknown
+2106,Lost Customers,7,Not mailed,1,1,2,158,Unknown,Unknown,Unknown
+2107,At Risk,5,"Mailed, never redeemed",2,4,4,23,35-44,75-99K,5+
+2108,Loyal Customers,2,"Mailed, never redeemed",5,4,3,2,Unknown,Unknown,Unknown
+2109,Loyal Customers,2,"Mailed, never redeemed",3,4,4,5,Unknown,Unknown,Unknown
+2110,Champions,1,"Mailed, never redeemed",5,5,5,2,35-44,125-149K,2
+2111,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,45-54,75-99K,2
+2112,At Risk,5,"Mailed, redeemed",2,4,5,15,45-54,35-49K,5+
+2113,At Risk,5,Not mailed,1,3,3,29,Unknown,Unknown,Unknown
+2114,Champions,1,"Mailed, never redeemed",4,4,4,4,Unknown,Unknown,Unknown
+2115,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,150-174K,5+
+2116,Champions,1,"Mailed, never redeemed",5,5,5,2,35-44,75-99K,5+
+2117,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,5,Unknown,Unknown,Unknown
+2118,Lost Customers,7,Not mailed,1,2,2,58,Unknown,Unknown,Unknown
+2119,Loyal Customers,2,Not mailed,5,2,4,2,25-34,50-74K,1
+2120,At Risk,5,Not mailed,2,3,3,14,Unknown,Unknown,Unknown
+2121,Loyal Customers,2,"Mailed, never redeemed",3,4,5,9,55-64,35-49K,2
+2122,Hibernating,6,Not mailed,2,1,1,16,Unknown,Unknown,Unknown
+2123,Champions,1,"Mailed, redeemed",4,3,5,3,45-54,75-99K,2
+2124,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,50-74K,4
+2125,Champions,1,Not mailed,5,4,5,1,Unknown,Unknown,Unknown
+2126,Loyal Customers,2,Not mailed,3,4,4,8,Unknown,Unknown,Unknown
+2127,Potential Loyalists,3,Not mailed,3,2,3,8,Unknown,Unknown,Unknown
+2128,Lost Customers,7,"Mailed, never redeemed",1,2,1,137,Unknown,Unknown,Unknown
+2129,Loyal Customers,2,"Mailed, never redeemed",3,5,5,6,25-34,35-49K,2
+2130,At Risk,5,"Mailed, redeemed",2,4,5,13,25-34,50-74K,1
+2131,Champions,1,"Mailed, never redeemed",4,4,4,4,Unknown,Unknown,Unknown
+2132,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+2133,Champions,1,"Mailed, never redeemed",5,4,5,2,55-64,100-124K,2
+2134,Champions,1,"Mailed, redeemed",4,3,5,3,35-44,35-49K,1
+2135,Lost Customers,7,Not mailed,1,2,2,38,Unknown,Unknown,Unknown
+2136,Potential Loyalists,3,Not mailed,5,1,3,2,Unknown,Unknown,Unknown
+2137,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+2138,At Risk,5,"Mailed, never redeemed",2,3,3,17,Unknown,Unknown,Unknown
+2139,Champions,1,"Mailed, never redeemed",5,5,5,2,Unknown,Unknown,Unknown
+2140,Loyal Customers,2,Not mailed,3,3,3,5,65+,15-24K,2
+2141,Loyal Customers,2,"Mailed, never redeemed",3,3,4,9,Unknown,Unknown,Unknown
+2142,Champions,1,"Mailed, never redeemed",4,3,5,3,Unknown,Unknown,Unknown
+2143,Lost Customers,7,Not mailed,1,1,1,40,Unknown,Unknown,Unknown
+2144,Loyal Customers,2,"Mailed, never redeemed",3,3,4,8,Unknown,Unknown,Unknown
+2145,Lost Customers,7,"Mailed, never redeemed",1,2,2,59,Unknown,Unknown,Unknown
+2146,Lost Customers,7,"Mailed, never redeemed",1,2,2,41,Unknown,Unknown,Unknown
+2147,Champions,1,"Mailed, redeemed",5,3,5,2,25-34,75-99K,3
+2148,At Risk,5,"Mailed, redeemed",2,4,3,12,55-64,35-49K,4
+2149,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+2150,New Customers,4,Not mailed,1,1,1,59,Unknown,Unknown,Unknown
+2151,Lost Customers,7,Not mailed,1,1,1,40,Unknown,Unknown,Unknown
+2152,Hibernating,6,Not mailed,2,1,1,23,Unknown,Unknown,Unknown
+2153,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+2154,Champions,1,"Mailed, never redeemed",5,5,4,1,45-54,35-49K,2
+2155,Lost Customers,7,Not mailed,1,1,1,70,Unknown,Unknown,Unknown
+2156,At Risk,5,"Mailed, redeemed",2,4,5,15,45-54,50-74K,2
+2157,Lost Customers,7,Not mailed,1,1,1,52,Unknown,Unknown,Unknown
+2158,Champions,1,"Mailed, redeemed",5,4,4,2,25-34,50-74K,1
+2159,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,Unknown,Unknown,Unknown
+2160,Potential Loyalists,3,Not mailed,3,3,2,9,Unknown,Unknown,Unknown
+2161,Potential Loyalists,3,Not mailed,3,2,3,5,Unknown,Unknown,Unknown
+2162,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,75-99K,1
+2163,Hibernating,6,Not mailed,2,1,1,19,Unknown,Unknown,Unknown
+2164,Lost Customers,7,"Mailed, never redeemed",1,1,2,250,Unknown,Unknown,Unknown
+2165,Potential Loyalists,3,Not mailed,3,1,1,9,Unknown,Unknown,Unknown
+2166,Lost Customers,7,Not mailed,1,1,1,143,Unknown,Unknown,Unknown
+2167,Lost Customers,7,"Mailed, never redeemed",1,3,2,77,Unknown,Unknown,Unknown
+2168,Champions,1,"Mailed, redeemed",5,5,4,1,35-44,50-74K,1
+2169,Hibernating,6,Not mailed,2,2,2,23,Unknown,Unknown,Unknown
+2170,Champions,1,"Mailed, never redeemed",5,5,5,1,Unknown,Unknown,Unknown
+2171,Champions,1,"Mailed, redeemed",5,4,4,2,Unknown,Unknown,Unknown
+2172,Champions,1,Not mailed,5,4,4,1,25-34,100-124K,2
+2173,Champions,1,"Mailed, never redeemed",5,4,4,1,25-34,35-49K,2
+2174,Potential Loyalists,3,Not mailed,3,2,1,5,Unknown,Unknown,Unknown
+2175,Potential Loyalists,3,Not mailed,5,1,2,2,Unknown,Unknown,Unknown
+2176,At Risk,5,"Mailed, never redeemed",1,4,3,68,Unknown,Unknown,Unknown
+2177,New Customers,4,Not mailed,1,1,1,42,Unknown,Unknown,Unknown
+2178,At Risk,5,"Mailed, never redeemed",1,5,4,40,Unknown,Unknown,Unknown
+2179,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,9,45-54,35-49K,3
+2180,Hibernating,6,Not mailed,2,2,2,22,Unknown,Unknown,Unknown
+2181,Loyal Customers,2,"Mailed, never redeemed",4,3,4,4,55-64,100-124K,3
+2182,Potential Loyalists,3,"Mailed, never redeemed",3,3,2,9,45-54,75-99K,2
+2183,Champions,1,"Mailed, never redeemed",5,5,4,2,65+,25-34K,2
+2184,Loyal Customers,2,"Mailed, never redeemed",3,5,4,9,25-34,50-74K,1
+2185,Loyal Customers,2,"Mailed, redeemed",3,3,5,9,25-34,125-149K,4
+2186,At Risk,5,"Mailed, never redeemed",2,4,5,11,35-44,25-34K,1
+2187,Hibernating,6,"Mailed, never redeemed",2,2,3,20,Unknown,Unknown,Unknown
+2188,Champions,1,"Mailed, never redeemed",5,4,4,2,65+,35-49K,2
+2189,Loyal Customers,2,Not mailed,4,4,3,3,Unknown,Unknown,Unknown
+2190,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,50-74K,4
+2191,Lost Customers,7,Not mailed,1,1,2,41,Unknown,Unknown,Unknown
+2192,Lost Customers,7,Not mailed,1,1,1,29,Unknown,Unknown,Unknown
+2193,Champions,1,"Mailed, never redeemed",5,4,5,1,25-34,50-74K,2
+2194,Champions,1,"Mailed, never redeemed",5,5,5,1,55-64,25-34K,1
+2195,Potential Loyalists,3,Not mailed,5,3,2,1,Unknown,Unknown,Unknown
+2196,Potential Loyalists,3,Not mailed,4,3,2,3,Unknown,Unknown,Unknown
+2197,Hibernating,6,Not mailed,2,1,1,13,Unknown,Unknown,Unknown
+2198,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,25-34K,1
+2199,Loyal Customers,2,"Mailed, redeemed",3,4,5,6,19-24,50-74K,3
+2200,Champions,1,"Mailed, redeemed",4,5,5,3,45-54,Under 15K,1
+2202,Lost Customers,7,Not mailed,1,1,1,28,Unknown,Unknown,Unknown
+2203,At Risk,5,"Mailed, never redeemed",1,3,4,34,45-54,50-74K,2
+2204,Champions,1,"Mailed, never redeemed",5,5,3,1,Unknown,Unknown,Unknown
+2205,Hibernating,6,"Mailed, never redeemed",2,2,2,24,Unknown,Unknown,Unknown
+2206,Lost Customers,7,Not mailed,1,2,1,31,Unknown,Unknown,Unknown
+2207,Champions,1,"Mailed, never redeemed",4,5,5,4,Unknown,Unknown,Unknown
+2208,Loyal Customers,2,"Mailed, never redeemed",3,4,5,8,35-44,50-74K,3
+2209,Champions,1,"Mailed, never redeemed",5,5,5,1,25-34,35-49K,5+
+2210,Potential Loyalists,3,"Mailed, never redeemed",5,2,3,2,Unknown,Unknown,Unknown
+2211,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+2212,Lost Customers,7,Not mailed,1,2,1,186,Unknown,Unknown,Unknown
+2213,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,9,Unknown,Unknown,Unknown
+2214,Potential Loyalists,3,Not mailed,3,1,1,10,Unknown,Unknown,Unknown
+2215,At Risk,5,"Mailed, never redeemed",2,4,3,12,Unknown,Unknown,Unknown
+2216,Potential Loyalists,3,Not mailed,5,2,1,2,Unknown,Unknown,Unknown
+2217,Champions,1,"Mailed, redeemed",5,5,4,1,35-44,15-24K,1
+2218,Potential Loyalists,3,Not mailed,3,1,2,5,Unknown,Unknown,Unknown
+2219,Lost Customers,7,Not mailed,1,1,1,81,Unknown,Unknown,Unknown
+2220,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+2221,Loyal Customers,2,"Mailed, never redeemed",4,4,3,3,65+,35-49K,1
+2222,At Risk,5,"Mailed, redeemed",2,2,4,14,Unknown,Unknown,Unknown
+2223,Potential Loyalists,3,"Mailed, never redeemed",3,2,1,5,Unknown,Unknown,Unknown
+2224,Champions,1,"Mailed, never redeemed",5,4,4,2,19-24,250K+,1
+2225,Champions,1,"Mailed, never redeemed",4,4,4,4,Unknown,Unknown,Unknown
+2226,At Risk,5,"Mailed, never redeemed",2,5,5,22,Unknown,Unknown,Unknown
+2227,Loyal Customers,2,Not mailed,3,5,4,8,Unknown,Unknown,Unknown
+2228,At Risk,5,"Mailed, never redeemed",1,4,4,149,Unknown,Unknown,Unknown
+2229,Loyal Customers,2,Not mailed,4,3,3,4,Unknown,Unknown,Unknown
+2230,Hibernating,6,"Mailed, never redeemed",2,2,2,21,Unknown,Unknown,Unknown
+2231,At Risk,5,"Mailed, redeemed",2,3,4,13,35-44,200-249K,2
+2232,Hibernating,6,Not mailed,2,2,2,13,Unknown,Unknown,Unknown
+2233,Champions,1,"Mailed, redeemed",5,5,5,1,25-34,150-174K,1
+2234,Champions,1,"Mailed, redeemed",5,5,5,1,65+,Under 15K,2
+2235,Champions,1,"Mailed, never redeemed",4,4,4,3,45-54,175-199K,3
+2236,At Risk,5,"Mailed, never redeemed",2,5,4,15,Unknown,Unknown,Unknown
+2237,Champions,1,"Mailed, redeemed",5,4,5,1,45-54,50-74K,1
+2238,Champions,1,"Mailed, never redeemed",5,5,4,1,Unknown,Unknown,Unknown
+2239,Hibernating,6,"Mailed, never redeemed",2,2,3,26,Unknown,Unknown,Unknown
+2240,Champions,1,"Mailed, redeemed",5,5,4,1,Unknown,Unknown,Unknown
+2241,Loyal Customers,2,"Mailed, never redeemed",3,3,3,6,Unknown,Unknown,Unknown
+2242,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+2243,At Risk,5,"Mailed, never redeemed",2,2,5,14,45-54,50-74K,2
+2244,Champions,1,"Mailed, redeemed",5,5,4,2,Unknown,Unknown,Unknown
+2245,Loyal Customers,2,"Mailed, never redeemed",3,5,4,5,Unknown,Unknown,Unknown
+2246,Lost Customers,7,Not mailed,1,1,1,198,Unknown,Unknown,Unknown
+2247,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,Unknown,Unknown,Unknown
+2248,Hibernating,6,"Mailed, never redeemed",2,2,2,23,Unknown,Unknown,Unknown
+2249,Lost Customers,7,Not mailed,1,1,1,345,Unknown,Unknown,Unknown
+2250,At Risk,5,"Mailed, never redeemed",2,3,3,11,35-44,75-99K,1
+2251,Potential Loyalists,3,Not mailed,3,1,3,9,Unknown,Unknown,Unknown
+2252,Champions,1,Not mailed,5,5,5,1,45-54,50-74K,4
+2253,Lost Customers,7,Not mailed,1,1,1,44,Unknown,Unknown,Unknown
+2254,At Risk,5,"Mailed, never redeemed",1,4,2,81,19-24,35-49K,1
+2255,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+2256,Lost Customers,7,Not mailed,1,2,3,32,Unknown,Unknown,Unknown
+2257,Hibernating,6,Not mailed,2,3,2,14,Unknown,Unknown,Unknown
+2258,Hibernating,6,Not mailed,2,2,2,24,Unknown,Unknown,Unknown
+2260,Champions,1,"Mailed, redeemed",4,4,4,4,45-54,25-34K,1
+2261,Champions,1,"Mailed, never redeemed",5,5,5,2,Unknown,Unknown,Unknown
+2262,Loyal Customers,2,"Mailed, never redeemed",5,4,2,1,Unknown,Unknown,Unknown
+2263,Champions,1,"Mailed, never redeemed",4,5,4,3,Unknown,Unknown,Unknown
+2264,Loyal Customers,2,"Mailed, redeemed",3,5,5,8,45-54,250K+,2
+2266,Champions,1,"Mailed, never redeemed",5,5,5,1,25-34,35-49K,1
+2267,Loyal Customers,2,Not mailed,3,3,3,5,Unknown,Unknown,Unknown
+2268,Lost Customers,7,Not mailed,1,1,1,58,Unknown,Unknown,Unknown
+2269,Champions,1,"Mailed, never redeemed",5,5,4,1,55-64,35-49K,2
+2270,Champions,1,"Mailed, never redeemed",5,5,4,2,Unknown,Unknown,Unknown
+2271,Lost Customers,7,Not mailed,1,3,1,61,Unknown,Unknown,Unknown
+2272,Loyal Customers,2,Not mailed,3,4,3,8,65+,25-34K,2
+2273,Hibernating,6,"Mailed, never redeemed",2,2,2,22,Unknown,Unknown,Unknown
+2274,Loyal Customers,2,"Mailed, never redeemed",5,2,5,1,Unknown,Unknown,Unknown
+2275,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+2276,Hibernating,6,Not mailed,2,2,2,13,Unknown,Unknown,Unknown
+2277,At Risk,5,"Mailed, never redeemed",2,4,4,17,Unknown,Unknown,Unknown
+2278,Potential Loyalists,3,"Mailed, never redeemed",5,2,2,2,Unknown,Unknown,Unknown
+2279,Potential Loyalists,3,"Mailed, never redeemed",5,3,2,1,25-34,50-74K,2
+2280,Champions,1,"Mailed, redeemed",4,5,5,3,35-44,15-24K,3
+2281,Champions,1,"Mailed, never redeemed",4,4,5,4,Unknown,Unknown,Unknown
+2282,Potential Loyalists,3,"Mailed, redeemed",3,3,2,6,55-64,175-199K,1
+2283,Hibernating,6,Not mailed,2,1,2,11,Unknown,Unknown,Unknown
+2284,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,250K+,2
+2285,Loyal Customers,2,Not mailed,4,3,3,4,Unknown,Unknown,Unknown
+2286,Hibernating,6,"Mailed, never redeemed",2,1,1,25,Unknown,Unknown,Unknown
+2287,Hibernating,6,Not mailed,2,2,2,13,Unknown,Unknown,Unknown
+2288,Loyal Customers,2,"Mailed, never redeemed",3,3,3,8,Unknown,Unknown,Unknown
+2289,Loyal Customers,2,"Mailed, never redeemed",5,3,3,2,Unknown,Unknown,Unknown
+2290,Potential Loyalists,3,Not mailed,4,3,2,3,Unknown,Unknown,Unknown
+2291,Potential Loyalists,3,Not mailed,3,3,1,9,Unknown,Unknown,Unknown
+2292,Loyal Customers,2,Not mailed,4,4,3,4,45-54,35-49K,5+
+2293,At Risk,5,"Mailed, never redeemed",1,2,4,38,Unknown,Unknown,Unknown
+2294,Loyal Customers,2,"Mailed, never redeemed",3,4,5,6,45-54,25-34K,4
+2295,Loyal Customers,2,"Mailed, never redeemed",3,3,5,8,35-44,35-49K,1
+2296,Champions,1,"Mailed, never redeemed",5,5,5,1,35-44,125-149K,2
+2297,Hibernating,6,Not mailed,2,2,2,11,Unknown,Unknown,Unknown
+2298,Loyal Customers,2,"Mailed, never redeemed",4,3,4,3,65+,50-74K,2
+2299,At Risk,5,"Mailed, never redeemed",1,3,3,29,Unknown,Unknown,Unknown
+2300,At Risk,5,"Mailed, never redeemed",2,4,5,15,45-54,50-74K,2
+2301,At Risk,5,"Mailed, never redeemed",2,4,4,23,Unknown,Unknown,Unknown
+2302,Loyal Customers,2,"Mailed, never redeemed",4,3,3,4,35-44,35-49K,3
+2303,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+2304,Lost Customers,7,Not mailed,1,1,1,76,Unknown,Unknown,Unknown
+2305,Loyal Customers,2,"Mailed, redeemed",3,4,5,9,45-54,50-74K,1
+2306,Lost Customers,7,Not mailed,1,1,1,309,Unknown,Unknown,Unknown
+2307,Champions,1,"Mailed, never redeemed",4,5,5,3,45-54,75-99K,3
+2308,Lost Customers,7,Not mailed,1,2,2,91,Unknown,Unknown,Unknown
+2309,Hibernating,6,Not mailed,2,1,1,14,Unknown,Unknown,Unknown
+2310,At Risk,5,"Mailed, never redeemed",2,3,3,13,Unknown,Unknown,Unknown
+2311,Hibernating,6,Not mailed,2,2,3,25,Unknown,Unknown,Unknown
+2312,Loyal Customers,2,"Mailed, never redeemed",3,5,5,10,45-54,250K+,2
+2313,Lost Customers,7,Not mailed,1,1,1,40,Unknown,Unknown,Unknown
+2314,Loyal Customers,2,"Mailed, redeemed",5,3,4,1,45-54,125-149K,2
+2316,Lost Customers,7,"Mailed, never redeemed",1,1,1,73,Unknown,Unknown,Unknown
+2317,Champions,1,"Mailed, redeemed",4,4,5,4,35-44,50-74K,5+
+2318,At Risk,5,"Mailed, never redeemed",1,5,5,28,19-24,Under 15K,1
+2319,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,9,Unknown,Unknown,Unknown
+2320,Hibernating,6,Not mailed,2,2,1,16,Unknown,Unknown,Unknown
+2321,Lost Customers,7,Not mailed,1,1,1,36,Unknown,Unknown,Unknown
+2322,Champions,1,"Mailed, redeemed",5,5,5,2,45-54,175-199K,1
+2323,Hibernating,6,Not mailed,2,2,2,20,Unknown,Unknown,Unknown
+2324,Champions,1,"Mailed, redeemed",5,4,4,2,35-44,50-74K,2
+2326,Loyal Customers,2,Not mailed,3,3,3,10,Unknown,Unknown,Unknown
+2327,Hibernating,6,"Mailed, never redeemed",2,2,2,23,Unknown,Unknown,Unknown
+2328,Loyal Customers,2,"Mailed, never redeemed",3,4,5,5,45-54,250K+,2
+2329,At Risk,5,"Mailed, never redeemed",1,3,3,69,Unknown,Unknown,Unknown
+2330,Champions,1,"Mailed, redeemed",5,3,5,1,45-54,50-74K,1
+2331,Loyal Customers,2,"Mailed, redeemed",3,3,5,6,35-44,35-49K,5+
+2332,Hibernating,6,Not mailed,2,1,1,21,Unknown,Unknown,Unknown
+2333,Potential Loyalists,3,Not mailed,3,1,1,10,Unknown,Unknown,Unknown
+2334,Champions,1,"Mailed, redeemed",4,5,5,4,35-44,50-74K,1
+2335,Loyal Customers,2,Not mailed,5,3,3,2,Unknown,Unknown,Unknown
+2336,At Risk,5,"Mailed, never redeemed",2,3,3,12,Unknown,Unknown,Unknown
+2337,Champions,1,"Mailed, never redeemed",5,5,5,1,65+,Under 15K,3
+2338,Loyal Customers,2,"Mailed, never redeemed",3,3,3,10,Unknown,Unknown,Unknown
+2340,At Risk,5,Not mailed,2,4,4,18,Unknown,Unknown,Unknown
+2341,Loyal Customers,2,"Mailed, redeemed",3,5,5,6,45-54,50-74K,1
+2342,Champions,1,"Mailed, redeemed",5,5,5,1,55-64,100-124K,1
+2343,Champions,1,"Mailed, never redeemed",5,5,4,1,19-24,50-74K,1
+2344,Loyal Customers,2,"Mailed, never redeemed",4,3,3,3,Unknown,Unknown,Unknown
+2345,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,Unknown,Unknown,Unknown
+2346,Hibernating,6,"Mailed, never redeemed",2,1,2,11,Unknown,Unknown,Unknown
+2347,Loyal Customers,2,"Mailed, redeemed",3,4,4,5,45-54,35-49K,2
+2348,New Customers,4,Not mailed,2,1,1,20,Unknown,Unknown,Unknown
+2349,Loyal Customers,2,Not mailed,3,3,3,6,Unknown,Unknown,Unknown
+2350,Lost Customers,7,"Mailed, never redeemed",1,2,2,177,Unknown,Unknown,Unknown
+2351,Champions,1,"Mailed, redeemed",5,5,5,2,45-54,75-99K,2
+2352,Hibernating,6,Not mailed,2,3,2,21,Unknown,Unknown,Unknown
+2353,Lost Customers,7,Not mailed,1,1,1,42,Unknown,Unknown,Unknown
+2354,Loyal Customers,2,"Mailed, never redeemed",4,3,4,4,Unknown,Unknown,Unknown
+2355,Lost Customers,7,Not mailed,1,1,1,45,Unknown,Unknown,Unknown
+2356,Lost Customers,7,"Mailed, never redeemed",1,3,2,33,Unknown,Unknown,Unknown
+2357,Lost Customers,7,Not mailed,1,2,1,31,Unknown,Unknown,Unknown
+2358,Loyal Customers,2,"Mailed, never redeemed",3,3,3,5,Unknown,Unknown,Unknown
+2359,Loyal Customers,2,"Mailed, never redeemed",3,5,4,8,45-54,25-34K,2
+2360,Champions,1,"Mailed, never redeemed",5,5,5,2,25-34,50-74K,1
+2361,Loyal Customers,2,"Mailed, never redeemed",3,4,5,9,25-34,35-49K,2
+2362,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+2363,Potential Loyalists,3,Not mailed,3,2,2,9,Unknown,Unknown,Unknown
+2364,Loyal Customers,2,"Mailed, redeemed",3,4,5,5,45-54,25-34K,2
+2366,Champions,1,"Mailed, redeemed",5,5,5,2,Unknown,Unknown,Unknown
+2367,Loyal Customers,2,"Mailed, never redeemed",3,4,4,9,45-54,Under 15K,2
+2368,Potential Loyalists,3,Not mailed,5,2,3,1,Unknown,Unknown,Unknown
+2369,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,Unknown,Unknown,Unknown
+2370,Loyal Customers,2,"Mailed, redeemed",3,5,5,6,25-34,Under 15K,2
+2371,Hibernating,6,"Mailed, never redeemed",2,3,2,25,Unknown,Unknown,Unknown
+2372,Loyal Customers,2,"Mailed, never redeemed",3,3,4,9,Unknown,Unknown,Unknown
+2373,At Risk,5,"Mailed, never redeemed",1,4,4,65,Unknown,Unknown,Unknown
+2374,Champions,1,"Mailed, redeemed",4,3,5,4,45-54,150-174K,2
+2375,Champions,1,"Mailed, redeemed",4,4,4,3,Unknown,Unknown,Unknown
+2376,Champions,1,"Mailed, never redeemed",5,5,4,1,45-54,35-49K,1
+2377,Potential Loyalists,3,"Mailed, never redeemed",4,3,2,3,Unknown,Unknown,Unknown
+2378,Champions,1,"Mailed, redeemed",4,5,5,3,25-34,50-74K,5+
+2379,Hibernating,6,"Mailed, never redeemed",2,2,2,14,Unknown,Unknown,Unknown
+2380,Champions,1,"Mailed, redeemed",4,5,5,3,45-54,50-74K,1
+2381,Loyal Customers,2,"Mailed, never redeemed",5,3,3,2,Unknown,Unknown,Unknown
+2382,Lost Customers,7,Not mailed,1,2,2,48,Unknown,Unknown,Unknown
+2383,Potential Loyalists,3,Not mailed,5,1,1,1,Unknown,Unknown,Unknown
+2384,Lost Customers,7,Not mailed,1,1,1,207,Unknown,Unknown,Unknown
+2385,At Risk,5,"Mailed, never redeemed",2,5,5,16,Unknown,Unknown,Unknown
+2386,Potential Loyalists,3,"Mailed, never redeemed",4,2,2,4,Unknown,Unknown,Unknown
+2387,Hibernating,6,Not mailed,2,1,2,18,Unknown,Unknown,Unknown
+2388,At Risk,5,"Mailed, never redeemed",2,3,3,22,Unknown,Unknown,Unknown
+2389,Potential Loyalists,3,Not mailed,3,3,2,5,Unknown,Unknown,Unknown
+2390,Hibernating,6,"Mailed, never redeemed",2,2,2,26,25-34,50-74K,2
+2391,Lost Customers,7,"Mailed, never redeemed",1,2,1,43,Unknown,Unknown,Unknown
+2392,Hibernating,6,Not mailed,2,2,3,13,Unknown,Unknown,Unknown
+2393,Loyal Customers,2,"Mailed, never redeemed",5,3,4,1,35-44,75-99K,1
+2394,Hibernating,6,"Mailed, never redeemed",2,3,2,19,Unknown,Unknown,Unknown
+2395,Loyal Customers,2,"Mailed, never redeemed",3,5,4,5,Unknown,Unknown,Unknown
+2396,Potential Loyalists,3,Not mailed,3,1,1,8,Unknown,Unknown,Unknown
+2397,Lost Customers,7,Not mailed,1,2,3,34,65+,125-149K,2
+2398,Loyal Customers,2,"Mailed, redeemed",3,3,3,5,Unknown,Unknown,Unknown
+2399,Lost Customers,7,Not mailed,1,1,1,203,Unknown,Unknown,Unknown
+2400,Champions,1,"Mailed, redeemed",5,5,5,2,35-44,25-34K,3
+2401,Hibernating,6,Not mailed,2,3,2,14,Unknown,Unknown,Unknown
+2402,Hibernating,6,Not mailed,2,2,3,18,Unknown,Unknown,Unknown
+2403,Lost Customers,7,Not mailed,1,1,1,48,Unknown,Unknown,Unknown
+2404,Potential Loyalists,3,Not mailed,4,1,1,3,Unknown,Unknown,Unknown
+2405,Loyal Customers,2,"Mailed, never redeemed",3,5,4,9,25-34,15-24K,1
+2406,Champions,1,"Mailed, redeemed",5,4,4,1,25-34,125-149K,3
+2407,Champions,1,"Mailed, redeemed",4,5,5,4,45-54,100-124K,2
+2408,Potential Loyalists,3,Not mailed,5,2,3,1,Unknown,Unknown,Unknown
+2409,Lost Customers,7,Not mailed,1,1,1,153,Unknown,Unknown,Unknown
+2410,Loyal Customers,2,"Mailed, never redeemed",5,3,3,1,Unknown,Unknown,Unknown
+2411,At Risk,5,"Mailed, never redeemed",1,3,3,66,65+,Under 15K,2
+2412,Champions,1,"Mailed, never redeemed",4,5,5,4,Unknown,Unknown,Unknown
+2413,Lost Customers,7,Not mailed,1,1,1,32,Unknown,Unknown,Unknown
+2414,Lost Customers,7,Not mailed,1,1,1,50,Unknown,Unknown,Unknown
+2415,Potential Loyalists,3,"Mailed, never redeemed",5,2,2,1,Unknown,Unknown,Unknown
+2416,Loyal Customers,2,"Mailed, never redeemed",3,4,4,6,Unknown,Unknown,Unknown
+2417,Lost Customers,7,Not mailed,1,1,1,226,Unknown,Unknown,Unknown
+2418,Loyal Customers,2,Not mailed,5,4,3,2,Unknown,Unknown,Unknown
+2419,Lost Customers,7,"Mailed, never redeemed",1,3,2,46,Unknown,Unknown,Unknown
+2420,Loyal Customers,2,"Mailed, redeemed",5,3,4,1,45-54,15-24K,3
+2421,Champions,1,"Mailed, redeemed",5,3,5,1,45-54,150-174K,5+
+2422,Lost Customers,7,Not mailed,1,1,1,209,Unknown,Unknown,Unknown
+2423,Lost Customers,7,"Mailed, never redeemed",1,2,3,27,Unknown,Unknown,Unknown
+2424,Loyal Customers,2,"Mailed, never redeemed",3,4,4,9,Unknown,Unknown,Unknown
+2425,Loyal Customers,2,"Mailed, never redeemed",3,3,3,9,Unknown,Unknown,Unknown
+2426,Loyal Customers,2,"Mailed, never redeemed",3,4,3,10,19-24,Under 15K,1
+2427,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,50-74K,3
+2428,Hibernating,6,Not mailed,2,1,1,21,Unknown,Unknown,Unknown
+2429,At Risk,5,"Mailed, never redeemed",1,3,3,35,Unknown,Unknown,Unknown
+2430,Loyal Customers,2,"Mailed, redeemed",3,3,3,8,Unknown,Unknown,Unknown
+2431,Hibernating,6,Not mailed,2,2,2,12,Unknown,Unknown,Unknown
+2432,Champions,1,"Mailed, never redeemed",4,5,5,4,19-24,35-49K,1
+2433,Lost Customers,7,Not mailed,1,2,2,32,Unknown,Unknown,Unknown
+2434,Hibernating,6,Not mailed,2,1,2,17,Unknown,Unknown,Unknown
+2435,Loyal Customers,2,Not mailed,5,2,4,2,45-54,50-74K,5+
+2436,Lost Customers,7,Not mailed,1,1,1,54,Unknown,Unknown,Unknown
+2437,At Risk,5,"Mailed, never redeemed",2,3,4,18,35-44,125-149K,5+
+2438,Champions,1,"Mailed, never redeemed",4,5,3,3,Unknown,Unknown,Unknown
+2439,Hibernating,6,"Mailed, never redeemed",2,2,1,25,Unknown,Unknown,Unknown
+2440,Loyal Customers,2,"Mailed, never redeemed",4,4,3,4,Unknown,Unknown,Unknown
+2441,Loyal Customers,2,"Mailed, redeemed",3,4,2,5,Unknown,Unknown,Unknown
+2442,Potential Loyalists,3,Not mailed,3,2,2,8,Unknown,Unknown,Unknown
+2443,At Risk,5,"Mailed, redeemed",1,4,3,197,Unknown,Unknown,Unknown
+2445,Champions,1,"Mailed, never redeemed",5,4,5,1,45-54,35-49K,1
+2446,Champions,1,"Mailed, never redeemed",5,5,5,2,35-44,125-149K,2
+2447,Loyal Customers,2,"Mailed, never redeemed",3,4,5,5,35-44,25-34K,2
+2448,Champions,1,"Mailed, redeemed",5,5,5,1,45-54,50-74K,2
+2449,Loyal Customers,2,Not mailed,3,5,5,6,35-44,175-199K,5+
+2450,Loyal Customers,2,"Mailed, never redeemed",3,3,3,8,Unknown,Unknown,Unknown
+2451,Champions,1,"Mailed, redeemed",4,5,5,3,Unknown,Unknown,Unknown
+2452,Champions,1,"Mailed, never redeemed",5,4,4,1,Unknown,Unknown,Unknown
+2453,Champions,1,"Mailed, never redeemed",5,4,4,1,45-54,50-74K,1
+2454,Hibernating,6,Not mailed,2,2,1,11,Unknown,Unknown,Unknown
+2455,Loyal Customers,2,"Mailed, redeemed",3,4,5,10,45-54,25-34K,2
+2456,Hibernating,6,"Mailed, never redeemed",2,3,2,13,Unknown,Unknown,Unknown
+2457,Potential Loyalists,3,"Mailed, redeemed",3,3,2,10,Unknown,Unknown,Unknown
+2458,Potential Loyalists,3,Not mailed,5,2,2,1,Unknown,Unknown,Unknown
+2459,Champions,1,"Mailed, never redeemed",5,5,5,2,Unknown,Unknown,Unknown
+2460,Potential Loyalists,3,Not mailed,3,2,2,10,Unknown,Unknown,Unknown
+2461,Hibernating,6,Not mailed,2,1,2,13,Unknown,Unknown,Unknown
+2462,Champions,1,"Mailed, redeemed",5,5,5,1,Unknown,Unknown,Unknown
+2463,Lost Customers,7,Not mailed,1,1,1,155,Unknown,Unknown,Unknown
+2464,Lost Customers,7,Not mailed,1,2,2,36,Unknown,Unknown,Unknown
+2465,Loyal Customers,2,Not mailed,5,4,3,1,65+,15-24K,2
+2466,Champions,1,"Mailed, never redeemed",4,4,4,3,Unknown,Unknown,Unknown
+2467,Champions,1,"Mailed, redeemed",5,5,5,1,35-44,75-99K,3
+2468,Champions,1,"Mailed, never redeemed",4,4,4,3,Unknown,Unknown,Unknown
+2469,Potential Loyalists,3,Not mailed,4,1,1,3,Unknown,Unknown,Unknown
+2470,Hibernating,6,"Mailed, never redeemed",2,3,2,21,Unknown,Unknown,Unknown
+2471,Potential Loyalists,3,Not mailed,5,2,2,2,Unknown,Unknown,Unknown
+2472,Potential Loyalists,3,"Mailed, never redeemed",3,2,3,8,Unknown,Unknown,Unknown
+2473,Lost Customers,7,Not mailed,1,1,1,47,Unknown,Unknown,Unknown
+2474,Potential Loyalists,3,"Mailed, never redeemed",5,2,1,2,Unknown,Unknown,Unknown
+2475,Champions,1,"Mailed, redeemed",5,4,5,1,Unknown,Unknown,Unknown
+2476,Lost Customers,7,Not mailed,1,1,2,169,Unknown,Unknown,Unknown
+2477,Hibernating,6,"Mailed, never redeemed",2,1,2,17,Unknown,Unknown,Unknown
+2478,Loyal Customers,2,"Mailed, redeemed",3,4,3,9,Unknown,Unknown,Unknown
+2479,Champions,1,"Mailed, never redeemed",5,4,5,1,25-34,150-174K,2
+2480,Lost Customers,7,Not mailed,1,2,2,106,Unknown,Unknown,Unknown
+2481,Champions,1,"Mailed, redeemed",5,4,5,2,Unknown,Unknown,Unknown
+2482,Potential Loyalists,3,"Mailed, never redeemed",3,2,2,10,Unknown,Unknown,Unknown
+2483,Loyal Customers,2,"Mailed, never redeemed",5,4,3,1,45-54,75-99K,1
+2484,Loyal Customers,2,"Mailed, never redeemed",3,4,5,10,Unknown,Unknown,Unknown
+2485,Hibernating,6,"Mailed, never redeemed",2,3,2,19,Unknown,Unknown,Unknown
+2486,Champions,1,"Mailed, never redeemed",5,4,4,2,35-44,25-34K,1
+2487,Lost Customers,7,Not mailed,1,1,2,87,Unknown,Unknown,Unknown
+2488,Champions,1,"Mailed, redeemed",5,4,5,2,45-54,35-49K,1
+2489,Loyal Customers,2,"Mailed, redeemed",3,4,5,5,35-44,50-74K,2
+2490,Potential Loyalists,3,Not mailed,3,2,1,5,Unknown,Unknown,Unknown
+2491,Lost Customers,7,Not mailed,1,3,1,80,Unknown,Unknown,Unknown
+2492,At Risk,5,Not mailed,2,3,3,20,Unknown,Unknown,Unknown
+2493,At Risk,5,"Mailed, never redeemed",1,4,3,107,Unknown,Unknown,Unknown
+2494,Potential Loyalists,3,"Mailed, redeemed",4,2,3,3,35-44,50-74K,2
+2495,Potential Loyalists,3,Not mailed,3,1,1,6,Unknown,Unknown,Unknown
+2496,At Risk,5,"Mailed, redeemed",2,3,4,16,45-54,75-99K,3
+2497,Champions,1,"Mailed, never redeemed",5,5,5,2,45-54,35-49K,1
+2498,Loyal Customers,2,"Mailed, never redeemed",3,5,4,5,25-34,50-74K,2
+2499,Loyal Customers,2,"Mailed, never redeemed",3,3,4,9,25-34,Under 15K,3
+2500,Champions,1,"Mailed, redeemed",5,4,5,1,Unknown,Unknown,Unknown

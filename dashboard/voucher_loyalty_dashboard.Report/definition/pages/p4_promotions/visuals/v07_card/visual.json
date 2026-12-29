@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "v07_card",
+  "position": {
+    "x": 772,
+    "y": 92,
+    "z": 700,
+    "width": 240,
+    "height": 86,
+    "tabOrder": 700
+  },
+  "visual": {
+    "visualType": "card",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Coupon Discount"
+                }
+              },
+              "queryRef": "_Measures.Coupon Discount",
+              "nativeQueryRef": "Coupon Discount"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

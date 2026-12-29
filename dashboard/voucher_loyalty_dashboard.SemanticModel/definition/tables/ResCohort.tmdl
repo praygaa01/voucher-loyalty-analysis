@@ -1,0 +1,45 @@
+table ResCohort
+	lineageTag: a4434f10-8f21-4102-b759-b43c0be1ddab
+
+	column cohort
+		dataType: string
+		lineageTag: 1a8a61d5-a0b8-4b4a-8a43-ababd591106c
+		summarizeBy: none
+		sourceColumn: cohort
+		sortByColumn: cohort_order
+
+	column cohort_order
+		dataType: int64
+		isHidden
+		lineageTag: 274931f0-0502-4851-9af1-be41f1f7809a
+		summarizeBy: none
+		sourceColumn: cohort_order
+
+	column months_since
+		dataType: int64
+		lineageTag: 4fa42e64-2a8c-46a4-8e43-6152f64a6476
+		summarizeBy: none
+		sourceColumn: months_since
+
+	column active
+		dataType: int64
+		lineageTag: 52408663-8860-47fe-81f3-ad80f708e8f7
+		summarizeBy: none
+		sourceColumn: active
+
+	column cohort_size
+		dataType: int64
+		lineageTag: 6ccae857-086b-4178-9a5c-9fe0d26fcd09
+		summarizeBy: none
+		sourceColumn: cohort_size
+
+	partition ResCohort = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "res_cohort.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"cohort", type text}, {"cohort_order", Int64.Type}, {"months_since", Int64.Type}, {"active", Int64.Type}, {"cohort_size", Int64.Type}}, "en-US")
+				in
+				    Typed
+

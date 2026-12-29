@@ -1,0 +1,39 @@
+table ResPromoRetention
+	lineageTag: c4c4e4c6-8af2-425b-a703-cce8f506e3cc
+
+	column period
+		dataType: string
+		lineageTag: 6b69dfa2-3d41-4b83-b99b-4634fde637dc
+		summarizeBy: none
+		sourceColumn: period
+		sortByColumn: period_order
+
+	column period_order
+		dataType: int64
+		isHidden
+		lineageTag: b0120448-1c29-4e75-8857-3463460280e1
+		summarizeBy: none
+		sourceColumn: period_order
+
+	column group
+		dataType: string
+		lineageTag: 2d45317e-3ba4-43f6-a473-31fa61c68aef
+		summarizeBy: none
+		sourceColumn: group
+
+	column retention
+		dataType: double
+		lineageTag: 6abce122-d671-414c-b0ca-572c927bd701
+		summarizeBy: none
+		sourceColumn: retention
+
+	partition ResPromoRetention = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "res_promo_retention.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"period", type text}, {"period_order", Int64.Type}, {"group", type text}, {"retention", type number}}, "en-US")
+				in
+				    Typed
+

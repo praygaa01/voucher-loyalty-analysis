@@ -1,0 +1,72 @@
+table FactBasket
+	lineageTag: 60587619-500a-41c1-8786-91e764bdfe64
+
+	column basket_id
+		dataType: int64
+		isHidden
+		lineageTag: a4bfde8a-ac38-4d05-9195-3218fa653611
+		summarizeBy: none
+		sourceColumn: basket_id
+
+	column household_id
+		dataType: int64
+		isHidden
+		lineageTag: 29778162-1caf-4bfd-87de-a337a163a772
+		summarizeBy: none
+		sourceColumn: household_id
+
+	column date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: ed35e1f1-5aa5-48a1-8153-f908227ae70e
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column revenue
+		dataType: double
+		lineageTag: 1a6895ed-6ff7-4b59-a3d8-d606fad2c710
+		summarizeBy: none
+		sourceColumn: revenue
+
+	column items
+		dataType: int64
+		lineageTag: ff3df1ea-4d0c-4ac5-9e87-5ba2dffb4dbb
+		summarizeBy: none
+		sourceColumn: items
+
+	column loyalty_discount
+		dataType: double
+		lineageTag: d16f559b-4383-470f-b300-e0dd24e6cd80
+		summarizeBy: none
+		sourceColumn: loyalty_discount
+
+	column coupon_discount
+		dataType: double
+		lineageTag: 786f12ee-d419-4473-9893-d43ba88ae260
+		summarizeBy: none
+		sourceColumn: coupon_discount
+
+	column basket_type
+		dataType: string
+		lineageTag: 861d3c1e-63c9-4994-8b28-3d37e2dc397d
+		summarizeBy: none
+		sourceColumn: basket_type
+
+	column campaign_period
+		dataType: string
+		lineageTag: 23423a17-98a7-45bc-8c90-05d1c29497b2
+		summarizeBy: none
+		sourceColumn: campaign_period
+
+	partition FactBasket = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_basket.csv"), [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"basket_id", Int64.Type}, {"household_id", Int64.Type}, {"date", type date}, {"revenue", type number}, {"items", Int64.Type}, {"loyalty_discount", type number}, {"coupon_discount", type number}, {"basket_type", type text}, {"campaign_period", type text}}, "en-US")
+				in
+				    Typed
+

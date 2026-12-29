@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "v01_textbox",
+  "position": {
+    "x": 16,
+    "y": 8,
+    "z": 100,
+    "width": 892,
+    "height": 76,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Promotional effectiveness: is the spending incremental?",
+                    "textStyle": {
+                      "fontSize": "18pt",
+                      "color": "#1F2937",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Estimated lift: +$0.69 per household per week, 95% interval -$0.59 to +$1.98. No clear evidence of extra spending.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#6B7280",
+                      "fontWeight": "normal"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

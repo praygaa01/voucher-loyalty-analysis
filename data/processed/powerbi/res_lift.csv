@@ -1,0 +1,4 @@
+comparison,step,usd_per_week,ci_low,ci_high
+"1. Before launch, all households",1,34.81,32.53,37.09
+"2. During campaign, matched",2,7.48,5.85,9.22
+"3. Change since launch, matched (lift)",3,0.69,-0.59,1.98

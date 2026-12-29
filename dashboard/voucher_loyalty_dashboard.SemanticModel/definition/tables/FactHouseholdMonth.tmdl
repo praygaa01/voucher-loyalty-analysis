@@ -1,0 +1,47 @@
+table FactHouseholdMonth
+	lineageTag: 9bbb8456-4b83-4a99-84b7-35e77ca0b4dc
+
+	column household_id
+		dataType: int64
+		isHidden
+		lineageTag: a125bbd6-a741-4005-ab3a-067db9b1c598
+		summarizeBy: none
+		sourceColumn: household_id
+
+	column month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b74de2c0-f8b3-47a6-88e0-2ecd4d4ffbe9
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column trips
+		dataType: int64
+		lineageTag: 1b2eaa4b-95f0-4dc8-987b-fce9bea7823c
+		summarizeBy: none
+		sourceColumn: trips
+
+	column repeat_buyer
+		dataType: int64
+		lineageTag: af06d430-ee24-4119-8521-0d40a23a8ff2
+		summarizeBy: none
+		sourceColumn: repeat_buyer
+
+	column retained_next_month
+		dataType: int64
+		lineageTag: 3b46e4e9-3bb4-4e02-a431-51eecbca69a3
+		summarizeBy: none
+		sourceColumn: retained_next_month
+
+	partition FactHouseholdMonth = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_household_month.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"household_id", Int64.Type}, {"month", type date}, {"trips", Int64.Type}, {"repeat_buyer", Int64.Type}, {"retained_next_month", Int64.Type}}, "en-US")
+				in
+				    Typed
+

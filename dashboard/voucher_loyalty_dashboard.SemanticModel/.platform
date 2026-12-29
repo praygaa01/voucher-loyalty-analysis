@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "voucher_loyalty_dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4d25a1af-d763-4faf-9701-7a9e536e6f39"
+  }
+}

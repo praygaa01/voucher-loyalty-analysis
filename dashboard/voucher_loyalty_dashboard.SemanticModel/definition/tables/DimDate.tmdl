@@ -1,0 +1,59 @@
+table DimDate
+	lineageTag: 13f04583-d5ff-410e-8291-9cc8e50c6a7c
+
+	column date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: ef65254c-12a9-40f7-99ed-b75f81707f0d
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column month_no
+		dataType: int64
+		isHidden
+		lineageTag: 2453e8e5-e2ba-4441-a671-c26863596103
+		summarizeBy: none
+		sourceColumn: month_no
+
+	column month_name
+		dataType: string
+		lineageTag: 6aa01c63-0bc5-47a1-9c86-8c1e8e80e7e6
+		summarizeBy: none
+		sourceColumn: month_name
+		sortByColumn: month_no
+
+	column week_start
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 88767aa7-8a90-46d6-9eaf-19495dadb963
+		summarizeBy: none
+		sourceColumn: week_start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column weekday
+		dataType: string
+		lineageTag: fa9ff70c-55c7-4423-9259-b3215426da5e
+		summarizeBy: none
+		sourceColumn: weekday
+		sortByColumn: weekday_no
+
+	column weekday_no
+		dataType: int64
+		isHidden
+		lineageTag: 684b3d80-2caf-4502-9cd6-bdd8a82c0c91
+		summarizeBy: none
+		sourceColumn: weekday_no
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_date.csv"), [Delimiter = ",", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"date", type date}, {"month_no", Int64.Type}, {"month_name", type text}, {"week_start", type date}, {"weekday", type text}, {"weekday_no", Int64.Type}}, "en-US")
+				in
+				    Typed
+

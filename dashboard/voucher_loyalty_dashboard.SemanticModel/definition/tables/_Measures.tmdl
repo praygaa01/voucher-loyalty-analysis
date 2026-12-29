@@ -1,0 +1,152 @@
+table _Measures
+	lineageTag: afe2c7c2-283a-4298-929b-bd07224b9e95
+
+	/// Adds up what the retailer received for all baskets in the current filter.
+	measure 'Total Revenue' = SUM ( FactBasket[revenue] )
+		formatString: \$#,0
+		displayFolder: 1 Sales
+		lineageTag: b0eb042e-428d-466f-84b3-c50d23a7c66f
+
+	/// One row per shopping trip, so counting rows counts trips.
+	measure Transactions = COUNTROWS ( FactBasket )
+		formatString: #,0
+		displayFolder: 1 Sales
+		lineageTag: f9d43dbc-df78-45a9-ac4f-8a7fd7878a23
+
+	/// Each household is counted once, however often it shops.
+	measure Customers = DISTINCTCOUNT ( FactBasket[household_id] )
+		formatString: #,0
+		displayFolder: 1 Sales
+		lineageTag: 4041dd10-1afa-49d0-a1d0-33f08a7eb551
+
+	/// Revenue per trip. DIVIDE returns blank instead of an error when there are no trips.
+	measure 'Avg Transaction Value' = DIVIDE ( [Total Revenue], [Transactions] )
+		formatString: \$#,0.00
+		displayFolder: 1 Sales
+		lineageTag: 4d3e3382-fe2e-4341-b966-3d8a73274554
+
+	/// Average item count per trip. Fuel volume is excluded.
+	measure 'Avg Items per Basket' = AVERAGE ( FactBasket[items] )
+		formatString: #,0.0
+		displayFolder: 1 Sales
+		lineageTag: e22a2552-bd0c-4472-91f7-881d69943c04
+
+	/// Observed spending per household in the period. This is not a forecast of lifetime value.
+	measure 'Revenue per Customer' = DIVIDE ( [Total Revenue], [Customers] )
+		formatString: \$#,0
+		displayFolder: 2 Customers
+		lineageTag: 609ba317-a7bb-4a34-905f-fa308d8f554d
+
+	/// Purchase frequency.
+	measure 'Trips per Customer' = DIVIDE ( [Transactions], [Customers] )
+		formatString: #,0.0
+		displayFolder: 2 Customers
+		lineageTag: 85149848-fcbb-45dc-8eb2-fe3d470aab8f
+
+	/// This segment's revenue divided by revenue of all households. ALL removes the household filter for the denominator.
+	measure 'Revenue Share' = DIVIDE ( [Total Revenue], CALCULATE ( [Total Revenue], ALL ( DimHousehold ) ) )
+		formatString: 0.0%
+		displayFolder: 2 Customers
+		lineageTag: 594673e0-50f6-4d17-88de-78bb0637b8db
+
+	/// Of the households active in a month, the share that also bought in the next month. December is blank because January 2018 is not in the data.
+	measure 'Monthly Retention Rate' = AVERAGE ( FactHouseholdMonth[retained_next_month] )
+		formatString: 0.0%
+		displayFolder: 3 Retention
+		lineageTag: 309ab25a-3121-4aa0-a328-934ad083fd68
+
+	/// Share of active households with two or more trips in the month.
+	measure 'Repeat Purchase Rate' = AVERAGE ( FactHouseholdMonth[repeat_buyer] )
+		formatString: 0.0%
+		displayFolder: 3 Retention
+		lineageTag: 522a5860-873a-4170-8f05-80aec1ebb019
+
+	/// Households still buying N months after their first purchase, divided by the cohort's starting size.
+	measure 'Cohort Retention' = DIVIDE ( SUM ( ResCohort[active] ), SUM ( ResCohort[cohort_size] ) )
+		formatString: 0%
+		displayFolder: 3 Retention
+		lineageTag: c4fd9d47-31d6-4d03-9388-74f0100d6571
+
+	/// Retention after weighting mailed and unmailed households to look alike. Calculated in Python.
+	measure 'Adjusted Retention' = AVERAGE ( ResPromoRetention[retention] )
+		formatString: 0.0%
+		displayFolder: 3 Retention
+		lineageTag: 924fc96d-d248-43b4-b1f6-2fb2defeba62
+
+	/// One row per household per campaign received.
+	measure Mailings = COUNTROWS ( FactMailing )
+		formatString: #,0
+		displayFolder: 4 Vouchers
+		lineageTag: da65c3f8-fb37-4fa0-9596-0e9faf0c9c6b
+
+	/// Share of mailings where the household used at least one voucher. It follows segment and campaign filters but not the month filter, because a mailing has no single month.
+	measure 'Voucher Redemption Rate' = DIVIDE ( SUM ( FactMailing[redeemed] ), [Mailings] )
+		formatString: 0.0%
+		displayFolder: 4 Vouchers
+		lineageTag: cd0d4036-10fe-421b-a502-af07e877ae63
+
+	/// Number of campaign vouchers used.
+	measure Redemptions = SUM ( FactMailing[redemptions] )
+		formatString: #,0
+		displayFolder: 4 Vouchers
+		lineageTag: 931494e0-8a3e-4ce9-8546-fcc192f9ea4b
+
+	/// CALCULATE recounts the trips, keeping only those with a voucher.
+	measure 'Voucher Transaction Share' = DIVIDE ( CALCULATE ( [Transactions], FactBasket[basket_type] = "Voucher used" ), [Transactions] )
+		formatString: 0.0%
+		displayFolder: 4 Vouchers
+		lineageTag: c2ce1a45-0396-49f0-a664-0b0fef688dca
+
+	/// Total value of coupon discounts.
+	measure 'Coupon Discount' = SUM ( FactBasket[coupon_discount] )
+		formatString: \$#,0
+		displayFolder: 4 Vouchers
+		lineageTag: dcae8e48-62e7-4fe0-bbee-dc1680fc957e
+
+	/// Total value of loyalty-card price cuts.
+	measure 'Loyalty Card Discount' = SUM ( FactBasket[loyalty_discount] )
+		formatString: \$#,0
+		displayFolder: 4 Vouchers
+		lineageTag: 81e21376-06e2-4ba0-87f7-3421cc97edc5
+
+	/// USD per household per week. Read one comparison at a time: the rows must not be added together.
+	measure 'Spending Difference' = SUM ( ResLift[usd_per_week] )
+		formatString: \$#,0.00
+		displayFolder: 5 Incrementality
+		lineageTag: b048b980-be14-4e87-b533-2d5a9f915a8d
+
+	/// Lower end of the 95% confidence interval.
+	measure 'CI Low' = SUM ( ResLift[ci_low] )
+		formatString: \$#,0.00
+		displayFolder: 5 Incrementality
+		lineageTag: ade34f42-9bd6-455f-884c-9efe0a4118c6
+
+	/// Upper end of the 95% confidence interval.
+	measure 'CI High' = SUM ( ResLift[ci_high] )
+		formatString: \$#,0.00
+		displayFolder: 5 Incrementality
+		lineageTag: 7662a7b2-8a18-42cd-b2b7-06b6a1292e71
+
+	/// Weighted weekly spending around campaign launch.
+	measure 'Weekly Spend' = AVERAGE ( ResEventStudy[spend] )
+		formatString: \$#,0.00
+		displayFolder: 5 Incrementality
+		lineageTag: 94befa06-dcba-443c-a636-2994e009e371
+
+	/// Split of redemptions between existing and new buyers of the product.
+	measure 'Share of Redemptions' = SUM ( ResAlreadyBuying[redemption_share] )
+		formatString: 0%
+		displayFolder: 5 Incrementality
+		lineageTag: ab1991d9-6340-4bcc-a810-49de441307bd
+
+	column placeholder
+		dataType: string
+		isHidden
+		lineageTag: 5f8c1194-49e6-496f-91eb-8263fdc84d6e
+		summarizeBy: none
+		sourceColumn: placeholder
+
+	partition _Measures = m
+		mode: import
+		source = #table(type table [placeholder = text], {{""}})
+

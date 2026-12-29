@@ -1,0 +1,45 @@
+table ResLift
+	lineageTag: c60293c6-55b7-49a8-9928-fcc08ea3508f
+
+	column comparison
+		dataType: string
+		lineageTag: dcbdcd59-fbd7-4a4a-b198-686076fbdfca
+		summarizeBy: none
+		sourceColumn: comparison
+		sortByColumn: step
+
+	column step
+		dataType: int64
+		isHidden
+		lineageTag: a2516373-361e-4464-bd39-20b2beb25792
+		summarizeBy: none
+		sourceColumn: step
+
+	column usd_per_week
+		dataType: double
+		lineageTag: 9ee7e526-e291-4e46-af10-8c05914b14d6
+		summarizeBy: none
+		sourceColumn: usd_per_week
+
+	column ci_low
+		dataType: double
+		lineageTag: c4faca51-d3d4-4938-843d-54c393928514
+		summarizeBy: none
+		sourceColumn: ci_low
+
+	column ci_high
+		dataType: double
+		lineageTag: ef8438d4-2426-4c04-b89f-638d0f78a456
+		summarizeBy: none
+		sourceColumn: ci_high
+
+	partition ResLift = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "res_lift.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"comparison", type text}, {"step", Int64.Type}, {"usd_per_week", type number}, {"ci_low", type number}, {"ci_high", type number}}, "en-US")
+				in
+				    Typed
+

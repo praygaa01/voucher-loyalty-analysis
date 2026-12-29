@@ -1,0 +1,4 @@
+coupon_scope,redemptions,already_buying,new_buyers_repurchased,new_buyers_observed
+All coupons,1770,0.6169491525423729,0.24512534818941503,359
+Broad coupon (over 100 products),538,0.9089219330855018,0.3181818181818182,22
+Specific coupon (up to 100 products),1232,0.48944805194805197,0.2403560830860534,337

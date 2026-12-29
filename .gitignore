@@ -1,0 +1,19 @@
+# Raw data is downloaded by src/download_data.py
+data/raw/*.parquet
+# Rebuilt by src/run_all.py
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+# Python
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+# Power BI local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+# OS
+Thumbs.db
+desktop.ini
+# Personal notes and leftovers, not for the public repository
+docs/portfolio_text.md
+pbi_test.zip
