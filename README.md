@@ -109,7 +109,7 @@ DuckDB was chosen over PostgreSQL because it needs no server, reads Parquet dire
 Requires Python 3.10 or newer.
 
 ```powershell
-git clone <your-repository-url>
+git clone https://github.com/praygaa01/voucher-loyalty-analysis.git
 cd voucher-loyalty-analysis
 python -m venv .venv
 .venv\Scripts\activate
